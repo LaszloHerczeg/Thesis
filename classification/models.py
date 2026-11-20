@@ -1,10 +1,8 @@
 from django.db import models
 
-from case.models import Category
-
 class ClassificationMode(models.TextChoices):
-    RULE = "rule_based", "Rule-based classification"
-    LLM = "llm", "LLM classification"
+    RULE = "rule", "Rule-based classification"
+    LLM = "llm", "LLM-based classification"
 
 class Rule(models.Model):
     category = models.ForeignKey('case.Category', on_delete=models.CASCADE)
@@ -43,6 +41,9 @@ class BaseClassification(models.Model):
         abstract = True
 
     def get_chart_data(self):
+        # because of circular imports
+        from case.models import Category
+
         if self.mode == ClassificationMode.LLM:
             return {}
         ids = [int(cid) for cid in self.points]
@@ -56,7 +57,8 @@ class BaseClassification(models.Model):
 
 
 class Classification(BaseClassification):
-    case = models.ForeignKey('case.Case', on_delete=models.CASCADE)
+    case = models.ForeignKey('case.Case', on_delete=models.CASCADE, related_name="classifications")
 
     def __str__(self):
-        return f"Case: {self.case} - Predicted category {self.predicted_category.name} - Created at: {self.created_at}"
+        category = self.predicted_category or "nincs kategória"
+        return f"Case: {self.case} - Predicted category {category} - Created at: {self.created_at}"

@@ -23,6 +23,9 @@
                     <li> <a href="{% url 'index' %}">Home</a> </li>
                     <li> <a href="{% url 'case:create_case' %}">New Case</a> </li>
                     <li> <a href="{% url 'account:lawyer_list' %}">Lawyers</a> </li>
+                {% if user.is_superuser %}
+                    <li> <a href="{% url 'evaluation:evalrun_list' %}">Tests</a> </li>
+                {% endif %}
                     <li> <a href="{% url 'about' %}">About</a> </li>
                     {% if user.is_authenticated %}
                         <li class="nav-account">

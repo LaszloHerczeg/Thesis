@@ -20,7 +20,7 @@
     </form>
   </div>
 
-  <p class="result-count">{{ page_obj.paginator.count }} posts</p>
+  <p class="result-count">{{ page_obj.paginator.count }} cases</p>
 
   {% if case_list %}
     <table class="case-list-table">
@@ -40,7 +40,7 @@
       {% for case in case_list %}
 
         <tr class="clickable-row">
-          <td> <a class="case-detail-link" id="{{ case.id }}" href="{{ url }}">{{ case|truncatechars:20 }}</a></td>
+          <td> <a class="case-detail-link" id="{{ case.id }}" href="{{ case.get_absolute_url }}">{{ case|truncatechars:20 }}</a></td>
           <td tabindex="-1">
             {% if not case.predicted_category %}
               {{ case.status }}
@@ -50,9 +50,8 @@
           </td>
           <td tabindex="-1"> {{ case.created_at }}</td>
         </tr>
-        </table>
-
       {% endfor %}
+    </table>
   {% else %}
     <p>You have no cases yet. Click <a class="screening-link" href="{% url 'case:create_case' %}">here</a> to submit </p>
   {% endif %}

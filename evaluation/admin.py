@@ -5,8 +5,8 @@ from evaluation.models import EvalRun, EvalCase, EvalClassification
 # Register your models here.
 @admin.register(EvalRun)
 class EvalRunAdmin(admin.ModelAdmin):
-    list_display = ("id", "mode", "created_at", "duration", "accuracy_display")
-    readonly_fields = ("created_at", "duration")
+    list_display = ("id", "mode", "created_at", "duration", "accuracy_display", 'pair')
+    readonly_fields = ("created_at", "duration", 'pair')
 
     @admin.display(description="Accuracy", ordering="accuracy")
     def accuracy_display(self, obj):

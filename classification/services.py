@@ -6,7 +6,7 @@ import anthropic
 from classification.lookups import create_ambiguous_keyword_dictionary, get_rules
 from case.models import Case, Category
 from classification.models import Classification, ClassificationMode
-from docs.Taxonómia.creating_legal_keywords import load_model, word_runs, ngrams_of_runs
+from classification.lemmatization import load_model, ngrams_of_runs, word_runs
 
 from classification.prompt import build_prompt_and_schema
 from config import settings
@@ -35,18 +35,18 @@ def pick_confident_category(points: Counter):
     """Return the top category if it wins clearly, otherwise return None"""
     ranked = points.most_common(2)
     if not ranked:
-        return None
+        return None, Case.FailureReason.LOW_SCORE
 
     winner, top_score = ranked[0]
     second_score = ranked[1][1] if len(ranked) > 1 else 0
 
     if top_score < MIN_WINNING_SCORE:
         print("top_score < MIN_WINNING_SCORE")
-        return None
+        return None, Case.FailureReason.LOW_SCORE
     if top_score < second_score * MIN_DIFF_RATIO:
         print("top_score < second_score * MIN_DIFF_RATIO")
-        return None
-    return winner
+        return None, Case.FailureReason.NO_CLEAR_WINNER
+    return winner, None
 
 
 def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, **extra_fields):
@@ -61,12 +61,15 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
 
     for ngram, count in ngrams.items():
         for category_id, (weight, rule_id) in RULES.get(ngram, {}).items():
+            cat = Category.objects.get(pk=category_id)
+            print(f'ngram: {ngram}, category: {cat.name}, weight: {weight}')
             points[category_id] += weight * count
             top_keywords[category_id][ngram]+= weight * count
             rules_applied.append(rule_id)
 
     for key, value in points.items():
-        print(f"{key}: {value}")
+        cat = Category.objects.get(pk=key)
+        print(f"{cat.name}: {value}")
 
     if allow_questions:
         unresolved = [
@@ -76,14 +79,14 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
         ]
         if unresolved:
             if not is_test:
-                return Case.Status.MORE_INFORMATION_NEEDED, None, unresolved
+                return Case.Status.MORE_INFORMATION_NEEDED, None, unresolved, None
             # During test, we create an EvalClassification object signaling that a follow-up question was needed and return it
             category_id = points.most_common(1)[0][0] if points else None
             classification = EvalClassification.objects.create(
                 case=case,
                 predicted_category=None,
                 mode=ClassificationMode.RULE,
-                points={str(cid): p for cid, p in points.items()},
+                points={str(cid): float(p) for cid, p in points.items()},
                 top_keywords=[
                     {"keyword": kw, "count": ngrams[kw], "points": float(p)}
                     for kw, p in top_keywords[category_id].most_common(5)
@@ -92,25 +95,22 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
                 **extra_fields,
             )
             classification.rules_applied.set(rules_applied)
-            return Case.Status.MORE_INFORMATION_NEEDED, classification, []
+            return Case.Status.MORE_INFORMATION_NEEDED, classification, [], None
 
 
-    category_id = pick_confident_category(points)
+    category_id, failure_reason = pick_confident_category(points)
 
     if category_id is None:
         classification = Model.objects.create(
             case=case,
-            predicted_category=category_id,
+            predicted_category=None,
             mode=ClassificationMode.RULE,
-            points={str(cid): p for cid, p in points.items()},
-            top_keywords=[
-                {"keyword": kw, "count": ngrams[kw], "points": float(p)}
-                for kw, p in top_keywords[category_id].most_common(5)
-            ],
+            points={str(cid): float(p) for cid, p in points.items()},
+            top_keywords=None,
             **extra_fields,
         )
         classification.rules_applied.set(rules_applied)
-        return Case.Status.NOT_SUPPORTED, classification, []
+        return Case.Status.NOT_SUPPORTED, classification, [], failure_reason
 
     category = Category.objects.get(pk=category_id)
 
@@ -118,7 +118,7 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
         case=case,
         predicted_category=category,
         mode=ClassificationMode.RULE,
-        points={str(cid): p for cid, p in points.items()},
+        points={str(cid): float(p) for cid, p in points.items()},
         top_keywords=[
             {"keyword": kw, "count": ngrams[kw], "points": float(p)}
             for kw, p in top_keywords[category_id].most_common(5)
@@ -128,7 +128,7 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
 
     classification.rules_applied.set(rules_applied)
 
-    return Case.Status.DONE, classification, []
+    return Case.Status.DONE, classification, [], failure_reason
 
 def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
     Model = EvalClassification if is_test else Classification
@@ -152,6 +152,7 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
     contact = json.loads(text)
     print(contact)
     if contact["predicted_category"] == "Egyéb":
+
         classification = Model.objects.create(
             case=case,
             predicted_category=None,
@@ -159,7 +160,7 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
             reasoning=contact["reasoning"],
             **extra_fields
         )
-        return Case.Status.NOT_SUPPORTED, classification, []
+        return Case.Status.NOT_SUPPORTED, classification, [], Case.FailureReason.LLM_OTHER
 
     category = Category.objects.get(name=contact["predicted_category"])
 
@@ -172,24 +173,32 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
         **extra_fields
     )
 
-    return Case.Status.DONE, classification, []
+    return Case.Status.DONE, classification, [], None
 
 
-def process_case(case, mode, **extra_fields):
+def process_case(case, **extra_fields):
     try:
-        if mode == "rule":
-            status, classification, unresolved = classify_rule(case, **extra_fields)
+        if case.mode == ClassificationMode.RULE:
+            status, classification, unresolved, failure_reason = classify_rule(case, **extra_fields)
         else:
-            status, classification, unresolved = classify_llm(case)
-    except Exception as e:
+            status, classification, unresolved, failure_reason = classify_llm(case, **extra_fields)
+    except (anthropic.APIConnectionError, anthropic.RateLimitError, anthropic.InternalServerError) as e:
+        case.failure_reason = Case.FailureReason.TEMPORARY
         case.status = Case.Status.FAILED
         case.error = str(e)
-        case.save(update_fields=["status", "error"])
+        case.save(update_fields=["status", "error", "failure_reason"])
+        return Case.Status.FAILED, None, []
+    except Exception as e:
+        case.failure_reason = Case.FailureReason.INTERNAL
+        case.status = Case.Status.FAILED
+        case.error = str(e)
+        case.save(update_fields=["status", "error", "failure_reason"])
         return Case.Status.FAILED, None, []
 
     case.status = status
+    case.failure_reason = failure_reason
     if classification is not None:
         case.predicted_category = classification.predicted_category
-    case.save(update_fields=["status", "predicted_category"])
+    case.save(update_fields=["status", "predicted_category", "failure_reason"])
     return status, classification, unresolved
 

@@ -6,7 +6,7 @@ from django.db import IntegrityError, transaction
 from django.shortcuts import render, redirect
 from django.views.generic import ListView, DetailView
 
-from account.forms import UserForm, RegisterForm
+from account.forms import UserForm, RegisterForm, LawyerSearchForm
 from account.models import User, Lawyer
 
 
@@ -87,12 +87,29 @@ class LawyerListView(ListView):
     paginate_by = 20
 
     def get_queryset(self):
-        return (
-            Lawyer.objects
-            .select_related("user")
-            .prefetch_related("specialty", "language")
-            .order_by("user__last_name", "user__first_name")
-        )
+        queryset = Lawyer.objects.select_related("user").prefetch_related("specialty", "language").order_by("user__last_name", "user__first_name")
+        form = LawyerSearchForm(self.request.GET)
+
+        if form.is_valid():
+            query = form.cleaned_data.get("query")
+            field = form.cleaned_data.get("field")
+
+            if query:
+                if field == 'specialty':
+                    queryset = queryset.filter(specialty__name__icontains=query)
+                if field == 'city':
+                    queryset = queryset.filter(city__icontains=query)
+                if field == 'language':
+                    queryset = queryset.filter(language__name__icontains=query)
+                if field == 'max_price':
+                    queryset = queryset.filter(price__lte=query)
+
+        return queryset
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context["form"] = LawyerSearchForm(self.request.GET)
+        return context
 
 class LawyerDetailView(DetailView):
     model = Lawyer

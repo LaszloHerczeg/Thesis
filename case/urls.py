@@ -12,12 +12,14 @@ urlpatterns = [
     # ex:case/new
     path("new/", views.create_case, name="create_case"),
 
+    path("<uuid:case_pk>/edit/", views.edit_case, name="edit_case"),
+
+    path("<uuid:case_pk>/retry/", views.retry_case, name="retry_case"),
+
     # ex:case/result/rule/1
     path("<uuid:case_pk>/results/<int:classification_pk>", views.classification_result, name="classification_result"),
 
-    path("<uuid:case_pk>/fail", views.classification_fail, name="classification_fail"),
-
-    path("<uuid:case_pk>/not-supported", views.classification_not_supported, name="classification_not_supported"),
+    path("<uuid:case_pk>/fallback", views.classification_fallback, name="classification_fallback"),
 
     path("<uuid:case_pk>/clarify", views.clarify, name="clarify"),
 ]

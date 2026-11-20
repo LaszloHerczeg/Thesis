@@ -13,8 +13,8 @@ def _load_rules():
 
     e.g.:
     rules = {
-        "expression1": {"category1_id": 0.8, "category2_id": 0.5},
-        "expression2": {"category1_id": 0.3},
+        "expression1": {"category1_id": (0.8, 1), "category2_id": (0.5, 2)},
+        "expression2": {"category1_id": (0.3, 3)},
     }
     """
     rules =  {}

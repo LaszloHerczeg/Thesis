@@ -9,6 +9,16 @@
     {{ page_obj.paginator.count }} lawyer{{ page_obj.paginator.count|pluralize }}
 </p>
 
+ <div class="search">
+  <form method="get" action="{% url 'account:lawyer_list' %}">
+    {{ form.query.label }}
+    {{ form.query }}
+    {{ form.field.label }}
+    {{ form.field }}
+    <button type="submit" aria-label="Search">🔍</button>
+  </form>
+</div>
+
 {% if lawyer_list %}
 <table class="lawyer-table" id="lawyer-list">
     <thead>
@@ -36,7 +46,7 @@
     </tbody>
 </table>
 {% else %}
-<p>No lawyers are listed yet.</p>
+<p>Nem található a keresési feltételeknek megfelelő ügyvéd.</p>
 {% endif %}
 
 {% if is_paginated %}
