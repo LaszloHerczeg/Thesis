@@ -1,7 +1,8 @@
 from django import forms
 
 from account.models import Language
-from case.models import Case
+from case.models import Case, MAX_DESCRIPTION_LENGTH, MIN_DESCRIPTION_LENGTH
+from classification.models import ClassificationMode
 
 FORMAT_CHOICES = [
     ('either', 'Either'),
@@ -17,7 +18,7 @@ MODE_CHOICES = [
 NONE = "none"
 
 
-class SearchForm(forms.Form):
+class CaseSearchForm(forms.Form):
     query = forms.CharField(label='Search:',
                             required=False,
                             widget=forms.TextInput(attrs={'placeholder': 'Search...'},
@@ -32,8 +33,8 @@ class CaseForm(forms.ModelForm):
     description = forms.CharField(
         label='Description:',
         required=True,
-        min_length=30,
-        max_length=5000,
+        min_length=MIN_DESCRIPTION_LENGTH,
+        max_length=MAX_DESCRIPTION_LENGTH,
         widget=forms.Textarea(
             attrs={
                 'placeholder': 'Placeholder example case description...',
@@ -75,14 +76,14 @@ class CaseForm(forms.ModelForm):
 
     mode = forms.ChoiceField(
         label='Mode:',
-        choices=MODE_CHOICES,
-        initial='rule',
+        choices=ClassificationMode.choices,
+        initial=ClassificationMode.RULE,
         widget=forms.RadioSelect(),
     )
 
     class Meta:
         model = Case
-        fields = ['description', 'city', 'language', 'format', 'hourly_rate']
+        fields = ['description', 'city', 'language', 'format', 'hourly_rate', 'mode']
 
 
 

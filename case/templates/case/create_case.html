@@ -2,7 +2,11 @@
 {% load static %}
 
 {% block title %}
-    Placeholder title
+  {% if is_edit %} }}
+    Ügy szerkesztése
+  {% else %}
+    Úgy ügy
+  {% endif %}
 {% endblock %}
 
 {% block content %}

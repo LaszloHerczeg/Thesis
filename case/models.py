@@ -3,6 +3,10 @@ import uuid
 from django.db import models
 from django.urls import reverse
 
+from classification.models import ClassificationMode
+
+MAX_DESCRIPTION_LENGTH = 5000
+MIN_DESCRIPTION_LENGTH = 30
 
 class Category(models.Model):
     name = models.CharField(max_length=100)
@@ -22,12 +26,21 @@ class BaseCase(models.Model):
         MORE_INFORMATION_NEEDED = 'more_information_needed', 'More information needed'
         NOT_SUPPORTED = 'not_supported', 'Not supported'
         FAILED = 'failed', 'Failed'
+    class FailureReason(models.TextChoices):
+        LOW_SCORE = 'low_score'
+        NO_CLEAR_WINNER = 'no_clear_winner'
+        DONT_KNOW = "dont_know"
+        LLM_OTHER = "llm_other"
+        TEMPORARY = "temporary"
+        INTERNAL = "internal"
 
-    description = models.TextField(max_length=500)
+    description = models.TextField(max_length=MAX_DESCRIPTION_LENGTH)
     status = models.CharField(choices=Status.choices, max_length=50, default='in_progress')
     error = models.TextField(blank=True, null=True)
+    failure_reason = models.TextField(max_length=20, choices=FailureReason.choices, blank=True, null=True)
     predicted_category = models.ForeignKey(Category, on_delete=models.CASCADE, blank=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True)
+    mode = models.CharField(max_length=10, choices=ClassificationMode.choices, default=ClassificationMode.RULE)
 
     class Meta:
         abstract = True

@@ -67,3 +67,14 @@ class LoginForm(forms.Form):
     def clean_password(self):
         password = self.cleaned_data["password"]
         return password
+
+class LawyerSearchForm(forms.Form):
+    query = forms.CharField(label='Search:',
+                            required=False,
+                            widget=forms.TextInput(attrs={'placeholder': 'Search...'},
+                            ))
+    field = forms.ChoiceField(label="Search in:",
+                              required=True,
+                              widget=forms.Select(),
+                              choices=[('specialty', 'Speciality'), ('city', 'City'), ('language', 'Language'), ('max_price', 'Maximum Price')],
+                              )

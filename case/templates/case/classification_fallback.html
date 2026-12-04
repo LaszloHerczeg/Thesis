@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Placeholder title
+{% endblock %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+
+<p>{{ reason }}</p>
+
+{% if tips %}
+<h2>Javaslatok</h2>
+<ul>
+    {% for tip in tips %}
+    <li>{{ tip }}</li>
+    {% endfor %}
+</ul>
+{% endif %}
+
+<div class="form-actions">
+    <a href="{% url 'case:edit_case' case_pk=case.pk %}" class="button">Ügy szerkesztése</a>
+
+    {% if can_retry %}
+    <form method="post" action="{% url 'case:retry_case' case_pk=case.pk %}">
+        {% csrf_token %}
+        <button type="submit" class="button-quiet">Újrapróbálás változtatás nélkül</button>
+    </form>
+    {% endif %}
+</div>
+{% endblock %}

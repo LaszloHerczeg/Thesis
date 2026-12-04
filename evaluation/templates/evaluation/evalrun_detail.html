@@ -7,6 +7,30 @@
 
 
 {% block content %}
+{% if avg.rule and avg.llm %}
+  <table class="table-evalrun-avg">
+  <tr class="table-evalrun-avg-head">
+    <th>Mode</th>
+    <th>Accuracy</th>
+    <th>Duration</th>
+    <th>Count</th>
+  </tr>
+  <tr class="table-evalrun-avg-body">
+    <td>{{ avg.rule.mode }}</td>
+    <td>{{ avg.rule.avg_accuracy|floatformat:2 }}</td>
+    <td>{{ avg.rule.avg_duration|floatformat:2 }}</td>
+    <td>{{ avg.rule.count }}</td>
+  </tr>
+  <tr class="table-evalrun-avg-body">
+    <td>{{ avg.llm.mode }}</td>
+    <td>{{ avg.llm.avg_accuracy|floatformat:2 }}</td>
+    <td>{{ avg.llm.avg_duration|floatformat:2 }}</td>
+    <td>{{ avg.llm.count }}</td>
+  </tr>
+  </table>
+{% else %}
+  <p>Nincs korábbi mérés az adatbázisban. Több sikeres teszt futtatása után itt jelenik meg az átlaguk.</p>
+{% endif %}
 
 <table class="table-evalrun">
   <tr class="table-evalrun-head">
@@ -33,7 +57,7 @@
         <th>Follow-up asked</th>
         <th>Duration</th>
     </tr>
-    {% for row in results_rule %}
+    {% for row in erun_rule.results %}
         <tr class="table-evalclassification-body {% if row.passed %}row-pass{% else %}row-fail{% endif %}">
             <td>{{ row.key }}</td>
             <td>{{ row.expected }}</td>
@@ -70,7 +94,7 @@
         <th>Reasoning</th>
         <th>Duration</th>
     </tr>
-    {% for row in results_llm %}
+    {% for row in erun_llm.results %}
         <tr class="table-evalclassification-body {% if row.passed %}row-pass{% else %}row-fail{% endif %}">
             <td>{{ row.key }}</td>
             <td>{{ row.expected }}</td>

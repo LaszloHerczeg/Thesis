@@ -1,0 +1,20 @@
+Q:
+The target dir is in DATA_DIR/txt/<law_type>
+Change the code, so the reference is not a folder added as an argument but all the other folder except the chosen <law_type> folder.
+As an example:
+There are 4 folders in the txt directory named 1,2,3 and 4. If I chose folder 1 as the target, the management command pulls all the data from folder 2,3 and 4, and these 3 folders are the reference folder combined
+
+A:
+The command now takes only the target folder, and every other folder under DATA_DIR/txt/ is combined into the reference. The updated file is extract_keywords.py; I only syntax-checked it, since it needs your Django project and HuSpaCy model to run.
+
+python manage.py extract_keywords csaladjog
+python manage.py extract_keywords csaladjog -o step1_teljes.csv --excel-hu
+
+What changed in behaviour:
+
+reference argument removed. With folders 1, 2, 3 and 4 and target 1, the documents of 2, 3 and 4 are pooled, so N_r is their total document count and r counts documents across all three.
+Empty reference folders are skipped with a warning instead of stopping the run. The command only fails if none of the other folders has any .txt files, or if the target is the only folder.
+Summary lists each reference folder with its document count, so you can see what went into the reference.
+Warnings show folder/file.txt instead of just the file name, since the same file name can now appear in several reference folders.
+
+Any non-hidden folder under txt/ counts as a reference, so a stray folder there (a backup, a test set) would be pulled in. If you need to leave some out, an --exclude option would be a small addition.

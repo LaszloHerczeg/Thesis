@@ -45,10 +45,10 @@ Határozat éve szerint csökkenő
 37. bérleti díj megfizetése és egyéb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Debreceni%20Ítélőtábla&ugyszam=Gf.30466/2017/5&azonosito=AHK4T__22540817)
 38. bérleti díjtartozás (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Kúria&ugyszam=Pfv.20651/2017/7&azonosito=AHK4T__22644366)
 39. bérleti díj és járulékai megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Kúria&ugyszam=Pfv.21670/2017/10&azonosito=AHK4T__22972092)
-40. helyiség kiürítése, bérleti díj, használati díj és járulékai (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Pesti%20Központi%20Kerületi%20Bíróság&ugyszam=G.304278/2013/84&azonosito=AHK4T__24761334)
-41. bérleti díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Miskolci%20Járásbíróság&ugyszam=P.21726/2016/25&azonosito=AHK4T__25676810)
-42. bérleti/használati díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Debreceni%20Törvényszék&ugyszam=G.40061/2017/12&azonosito=AHK4T__22239703)
-43. bérleti díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Gf.40564/2016/5&azonosito=AHK4T__20516849)
+40. (ELKÜLÖNÍTVE)helyiség kiürítése, bérleti díj, használati díj és járulékai (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Pesti%20Központi%20Kerületi%20Bíróság&ugyszam=G.304278/2013/84&azonosito=AHK4T__24761334)
+41. (ELKÜLÖNÍTVE)bérleti díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Miskolci%20Járásbíróság&ugyszam=P.21726/2016/25&azonosito=AHK4T__25676810)
+42. (ELKÜLÖNÍTVE)bérleti/használati díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Debreceni%20Törvényszék&ugyszam=G.40061/2017/12&azonosito=AHK4T__22239703)
+43. (ELKÜLÖNÍTVE)bérleti díj megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Gf.40564/2016/5&azonosito=AHK4T__20516849)
 44. 
 
 

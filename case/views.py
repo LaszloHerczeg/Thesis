@@ -4,18 +4,76 @@ from django.db import transaction
 from django.http import HttpResponse
 from django.shortcuts import render, redirect, get_object_or_404
 from django.views import generic
-from case.forms import SearchForm, CaseForm, ClarifyForm
-from case.models import Case, Category
+from django.views.decorators.http import require_POST
+
+from case.forms import CaseSearchForm, CaseForm, ClarifyForm
+from case.models import Case, Category, BaseCase
 from classification.services import classify_rule, AMBIGUOUS, classify_llm, process_case
 from classification.models import ClassificationMode, ClassificationMode, Classification
 from matching.models import Recommendation
 from matching.services import matching
 
+FALLBACK_TEXTS: dict[str, dict] = {
+    Case.FailureReason.LOW_SCORE: {
+        'title': 'Nem sikerült besorolni az ügyet',
+        'reason': 'A leírásban kevés olyan kifejezést találtunk, amely egy adott jogi területre utalna. Kérjük bővítse a leírást!',
+        'tips': ["Mi történt pontosan az érintettel?",
+                 "Kik az ügy érintettei (pl. munkáltató, bérbeadó, házastárs)?",
+                 "Mit szeretne elérni?"],
+        'can_retry': False
+    },
+    Case.FailureReason.NO_CLEAR_WINNER: {
+    'title': 'Nem sikerült besorolni az ügyet',
+    'reason': 'A leírásban több jogi területre jellemző elemeket is találtunk. Kérjük pontosítsa, hogy mi az ügy fő kérdése!',
+    'tips': ['Kérjük, a fő problémát részletesen fejtse ki!',
+             'Ha több különböző ügyben is keres segítséget, azokat külön-külön adja be!'],
+    'can_retry': False
+    },
+    Case.FailureReason.DONT_KNOW: {
+        'title': 'Nem sikerült besorolni az ügyet',
+        'reason': 'A leírásban olyan kifejezés található, mely több jogi kategóriához is tartozhat.',
+        'tips': ['Használjon pontosabb kifejezéseket (pl. tartozás helyett munkabértartozás)!'],
+        'can_retry': False
+    },
+    Case.FailureReason.LLM_OTHER: {
+        'title': 'Nem támogatott kategória',
+        'reason': 'A leírás alapján az ügy nem tartozik semelyik általunk kezelt jogi kategóriába sem.',
+        'tips': ['Kérjük keressen fel egy jogi szakembert. Ebben segítségére lehet ingyenesen elérhető ügyvédkatalógusunk.'],
+        'can_retry': False
+    },
+    Case.FailureReason.TEMPORARY: {
+        'title': 'Nem sikerült besorolni az ügyet',
+        'reason': 'A kategorizálás átmeneti technikai hiba miatt nem sikerült',
+        'tips': ['Kérjük próbálja meg pár perc múlva újra!',
+                 'Ha a hiba továbbra is fennáll, válassza a szabályalapú besorolást vagy vegye fel a kapcsolatot velünk!'],
+        'can_retry': True,
+    },
+    Case.FailureReason.INTERNAL: {
+        'title': 'Hiba történt',
+        'reason': 'A besorolás során váratlan hiba történt.',
+        'tips': ['Kérjük, próbálja meg pár perc múlva újra!',
+                 'Ha a hiba továbbra is fennáll, vegye fel a kapcsolatot velünk!'],
+        'can_retry': True,
+    }
+}
+
+def redirect_after_processing(request, case, status, classification, unresolved):
+    if status in (Case.Status.NOT_SUPPORTED, Case.Status.FAILED):
+        return redirect("case:classification_fallback", case_pk=case.pk)
+
+    if status == Case.Status.MORE_INFORMATION_NEEDED:
+        request.session["clarify_rule"] = {
+            "case_pk": str(case.pk),
+            "keywords": {kw: AMBIGUOUS[kw] for kw in unresolved},
+        }
+        return redirect("case:clarify", case_pk=case.pk)
+
+    return redirect("case:classification_result", case_pk=case.pk, classification_pk=classification.pk,)
 
 class CaseListView(LoginRequiredMixin, generic.ListView):
     # TODO: implement time filter
     model = Case
-    paginate_by = 6
+    paginate_by = 20
     context_object_name = "case_list"
     template_name = "case/case_list.html"
 
@@ -25,7 +83,7 @@ class CaseListView(LoginRequiredMixin, generic.ListView):
         # If cilent, they can only see their cases
         if not self.request.user.has_perm("case.view_all_cases"):
             queryset = queryset.filter(user=self.request.user)
-        form = SearchForm(self.request.GET)
+        form = CaseSearchForm(self.request.GET)
 
         if form.is_valid():
             query = form.cleaned_data.get("query")
@@ -42,7 +100,7 @@ class CaseListView(LoginRequiredMixin, generic.ListView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context["form"] = SearchForm(self.request.GET)
+        context["form"] = CaseSearchForm(self.request.GET)
         return context
 
 
@@ -86,21 +144,10 @@ def create_case(request):
                 # category is set to None based on the model
                 case.save()
                 form.save_m2m()
-                mode = form.cleaned_data["mode"]
 
-            status, classification, unresolved = process_case(case, mode)
-            if status == Case.Status.NOT_SUPPORTED:
-                return redirect("case:classification_not_supported", case_pk=case.pk)
-            elif status == Case.Status.MORE_INFORMATION_NEEDED:
-                request.session["clarify_rule"] = {
-                    "case_pk": str(case.pk),
-                    "keywords": {kw: AMBIGUOUS[kw] for kw in unresolved},
-                }
-                return redirect("case:clarify", case_pk=case.pk)
-            elif status == Case.Status.FAILED:
-                return redirect("case:classification_fail", case_pk=case.pk)
+            status, classification, unresolved = process_case(case)
 
-            return redirect("case:classification_result", case_pk=case.pk, classification_pk=classification.pk)
+            return redirect_after_processing(request, case, status, classification, unresolved)
 
     else:
         form = CaseForm()
@@ -123,11 +170,6 @@ def classification_result(request, case_pk, classification_pk, ):
                    'recommendation_list': recommendation_list,
                    "chart_data": chart_data})
 
-
-@login_required()
-def classification_fail(request, case_pk):
-    return HttpResponse("Classification failed")
-
 @login_required()
 def classification_not_supported(request, case_pk):
     return HttpResponse("Case not supported")
@@ -143,16 +185,49 @@ def clarify(request, case_pk):
 
     if request.method == "POST" and form.is_valid():
         chosen = form.chosen_phrases()
+        answered_none = len(chosen) < len(form.cleaned_data)
         del request.session["clarify_rule"]
 
-        status, classification, _ = process_case(case,"rule", extra_phrases=chosen, allow_questions=False)
+        status, classification, _ = process_case(case, extra_phrases=chosen, allow_questions=False)
 
-        if status == Case.Status.FAILED:
-            return redirect("case:classification_fail", case_pk=case.pk)
+        if status == Case.Status.NOT_SUPPORTED and answered_none:
+            case.failure_reason = Case.FailureReason.DONT_KNOW
+            case.save(update_fields=["failure_reason"])
 
-        if case.status == Case.Status.NOT_SUPPORTED:
-            return redirect("case:classification_not_supported", case_pk=case.pk)
-
-        return redirect("case:classification_result", case_pk=case.pk, classification_pk=classification.pk)
+        return redirect_after_processing(request, case, status, classification, [])
 
     return render(request, "case/clarify.html", {"form": form})
+
+@login_required()
+def classification_fallback(request, case_pk):
+    case = get_object_or_404(Case, pk=case_pk, user=request.user)
+    fallback_text = FALLBACK_TEXTS.get(case.failure_reason, FALLBACK_TEXTS[Case.FailureReason.INTERNAL])
+    return render(request, "case/classification_fallback.html", {"case": case, **fallback_text})
+
+@login_required
+@require_POST
+def retry_case(request, case_pk):
+    case = get_object_or_404(Case, pk=case_pk, user=request.user)
+    status, classification, unresolved = process_case(case)
+    return redirect_after_processing(request, case, status, classification, unresolved)
+
+@login_required
+def edit_case(request, case_pk):
+    case = get_object_or_404(Case, pk=case_pk, user=request.user)
+
+    if request.method == "POST":
+        form = CaseForm(request.POST, instance=case)
+        if form.is_valid():
+            with transaction.atomic():
+                case = form.save(commit=False)
+                case.status = Case.Status.IN_PROGRESS
+                case.predicted_category = None
+                case.save()
+                form.save_m2m()
+
+            status, classification, unresolved = process_case(case)
+            return redirect_after_processing(request, case, status, classification, unresolved)
+    else:
+        form = CaseForm(instance=case)
+
+    return render(request, "case/create_case.html", {"form": form, "is_edit": True})

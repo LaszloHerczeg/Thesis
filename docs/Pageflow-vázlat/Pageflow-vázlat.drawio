@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Ügyfél" id="MMcvR90pKDNwneFoa8Jt">
-    <mxGraphModel dx="1372" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1372" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -15,6 +15,15 @@
         </mxCell>
         <mxCell id="as2WBNN4_--mqvV4Drhh-35" edge="1" parent="1" source="as2WBNN4_--mqvV4Drhh-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="as2WBNN4_--mqvV4Drhh-15" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ecc6Fwt1OrL7W_epKIO_-3" edge="1" parent="1" source="as2WBNN4_--mqvV4Drhh-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ecc6Fwt1OrL7W_epKIO_-1">
+          <mxGeometry relative="1" x="0.0213" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="240" />
+              <mxPoint x="10" y="240" />
+              <mxPoint x="10" y="750" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="as2WBNN4_--mqvV4Drhh-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kezdőoldal" vertex="1">
           <mxGeometry height="60" width="120" x="360" y="270" as="geometry" />
@@ -279,6 +288,9 @@
         </mxCell>
         <mxCell id="Et5O9LiFYKS7aScl0yPv-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="Konfiguráció beállítása" vertex="1">
           <mxGeometry height="60" width="120" x="1190" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ecc6Fwt1OrL7W_epKIO_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ügyvédkatalógus" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="720" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

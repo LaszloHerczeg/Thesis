@@ -1,0 +1,329 @@
+\documentclass[a4paper,12pt]{report}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\def\magyarOptions{defaults=hu-min}
+\usepackage[english,magyar]{babel}
+\usepackage{amsthm, amssymb,amsmath,hyperref}
+\usepackage{enumerate, graphicx, xcolor}
+
+\usepackage{chngcntr}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+\counterwithout{equation}{chapter}
+%\usepackage{pgf,tikz,float}
+%\usepackage{tikzlings}
+%\usepackage{tikzducks}
+%\usetikzlibrary{arrows}
+\usepackage[nobysame]{amsrefs}
+%\usepackage{amsmath}
+
+\usepackage{geometry}
+ \geometry{
+ a4paper,
+ total={160mm,247mm}, 
+ left=25mm,
+ top=25mm,
+ }
+
+
+\newtheorem{theo}{tétel}[section]
+\newtheorem{defin}[theo]{definíció}
+\newtheorem{lemma}[theo]{lemma}
+\newtheorem{all}[theo]{állítás}
+\newtheorem{kov}[theo]{következmény}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theo]{definíció}
+
+\theoremstyle{remark}
+\newtheorem{megj}[theo]{megjegyzés}
+
+
+
+
+\date{today}
+
+\linespread{1.3}
+
+
+
+\begin{document}
+\thispagestyle{empty}
+
+
+\pagenumbering{roman}
+
+%Elso  oldal 
+\thispagestyle{empty}
+
+\begin{center}
+\vspace*{0.2cm} {\Large\bf Szegedi Tudományegyetem}
+\vspace{0.3cm}
+
+{\Large\bf Természettudományi és Informatikai Kar}
+\vspace{0.3cm}
+
+{\Large\bf XXXXXXX Intézet, XXXXXXXXX Tanszék}
+\vspace{3cm}
+
+
+
+{\Large SZAKDOLGOZAT/DIPLOMAMUNKA}
+% BSc és tanárszak esetén, szakdolg., MSc esetén diplomamunka
+
+\vspace*{1.5cm}
+
+{\LARGE\bf A szakdolgozat címe}
+
+opcionálisan, formázatlanul
+A szakdolgozat angol címe 
+
+
+
+\vspace*{4cm}
+
+{\large
+\begin{tabular}{c@{\hspace{2cm}}c}
+\emph{Készítette:}     &\emph{Témavezető:}\\
+\bf{Végzős Edömér}  &\bf{Dr. Kiváló Kitti}\\
+XXXXXX BSc hallgató    & egyetemi docens\\
+&
+\end{tabular}
+}
+
+\vspace*{1,5cm}
+
+{\Large Szeged\\ \vspace{2mm} 20XX}
+\end{center}
+
+%masodik oldal osszefogalalo
+\begin{abstract}
+A dolgozat tartalmának rövid (max. 1 oldal) összefoglalása. A következő részekből áll: rövid irodalmi összefoglaló, a dolgozat elkészítéséhez használt módszerek, eredmények, konklúzió
+
+{\bf Kulcsszavak:} a dolgozat tartalmára specifikusan jellemző 4-6 szó, egymástól vesszővel elválasztva
+\end{abstract}
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+Short summary of the thesis.
+
+{\bf Keywords:} ...
+\end{abstract}
+\end{otherlanguage}
+
+
+\newpage
+
+
+\pagebreak
+
+\tableofcontents
+\pagebreak
+%\listoffigures
+%\pagebreak
+
+
+
+
+\chapter{Bevezetés}
+\pagenumbering{arabic}
+
+(a fejezet új oldalon kezdve)
+
+Tartalmazza a problémafelvetést, a témaválasztás indoklását és a munka célját.
+
+A célkitűzések részletes megfogalmazása külön fejezetben az irodalmi áttekintés után legyen.
+\section{Témaválasztás és motiváció}
+
+\section{Szakdolgozat szerkezete}
+
+
+
+
+\chapter{Kutatási háttér}
+
+(a fejezet új oldalon kezdve) 
+
+
+Alfejezetekre osztható.
+
+\section{Hasonló megoldások}
+
+
+
+\section{Felhasznált technológiák és algoritmusok}
+Szakirodalmi feldolgozás esetén nem releváns!
+
+
+Alfejezetekre osztható. 
+
+Olyan részleteséggel kell megírni, hogy mások számára megismételhetőek legyenek.
+
+
+
+
+A dolgozat témájához kapcsolódó korábbi eredmények ismertetése, a rendelkezésre álló szakirodalmi adatok összefoglalása, elemzése. 
+A felhasznált irodalmat a szövegben hivatkozni kell (zárójelben) vagy [kapcsos zárójelben]. A hivatkozás történhet csak számozással \cite{ALE3} vagy az első szerző nevével és a megjelenés évszámával pl. (több szerző esetén:  Gipsz és mtsi 1963 \cite{WSB}; két szerző esetén: Monroe és O’Donell, 2001 \cite{MD}). A hivatkozott irodalmat a dolgozat végén az irodalomjegyzékben össze kell gyűjteni olyan módon, hogy mások számára is fellelhető legyen!
+
+Tartalmazhat szakirodalmi ábrákat. Ezeket középre kell rendezni és hivatkozni kell rájuk a szövegben (lásd \ref{fig:korok}.). A hivatkozások, akár irodalmi, akár ábrahivatkozás, részei a mondatnak!
+
+\begin{figure}
+\centering
+\includegraphics[height=7 cm]{b4918.png}
+\caption{ \label{fig:korok} Az ábra címe (az ábraaláírást mindig az ábra alá kell elhelyezni!)
+Szükség esetén az ábra eredetére vonatkozó hivatkozás.
+}
+\end{figure}
+
+\chapter{Célkitűzések}
+
+Ebből látszik, hogy a korábbi eredményekhez képest mit szeretnének csinálni.
+
+
+
+\chapter{Megvalósítás}
+
+\section{Módszertan}
+
+\section{Követelmények és szerepkörök}
+A rendszer használati eseteit bemutató \ref{fig:usecase}. ábra a mellékletben található (\pageref{fig:usecase}. oldal).
+
+
+\section{Rendszerarchitektúra}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Architektúra ábra.png}
+    \caption{Architektúra ábra}
+    \label{fig:architektúra}
+\end{figure}
+
+
+\section{Adatmodell}
+
+\section{Szövegfeldolgozás, ügybesorolás és ajánlás}
+
+\section{Az ügyek életciklusa}
+
+\section{Felhasználói felület}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Pageflow-vázlat.png}
+    \caption{Pageflow diagram}
+    \label{fig:pageflow}
+\end{figure}
+
+\section{Biztonság és adatvédelem}
+
+\chapter{Tesztelés}
+
+\chapter{Összegzés}
+
+
+(új oldalon kezdve)
+
+A dolgozat eredményeinek összefoglalása, következtetések levonása.
+
+Az összefoglalásban egyértelműen jelezve legyen a hallgató saját szerepe/eredményei.
+
+\section{Továbbfejlesztési lehetőségek}
+
+
+
+
+
+\newpage
+\begin{bibdiv}
+\begin{biblist}
+ \addcontentsline{toc}{chapter}{Irodalomjegyzék}
+
+
+\bib{ALE3}{article}{
+author={A. L. Edmonds},
+title={The geometry of an equifacetal simplex},
+journal={Indiana University Reprint},
+date={2003},
+}
+
+
+\bib{AC64}{book}{
+author={N. Altshiller-Court},
+title={Modern Pure Solid Geometry},
+publisher={Chelsea Publishing Co., N. Y.},
+date={1964},
+}
+
+
+\bib{WSB}{article}{
+author={J. Gipsz},
+author={M. Kalányos},
+author={Z. Kovács},
+title={The Chasm},
+journal={Doom II.},
+volume={76},
+date={1963},
+pages={661–669}
+}
+
+\bib{MD}{article}{
+author={J. Monroe},
+author={M. O'Donnel},
+title={The kiss},
+journal={Amer. Math. Monthly},
+volume={76},
+date={1969},
+pages={661–663}
+}
+\end{biblist}
+\end{bibdiv}
+
+
+\chapter*{Köszönetnyilvánítás}
+\phantomsection
+ \addcontentsline{toc}{chapter}{Köszönetnyilvánítás}
+
+(nem kötelező elem), (új oldalon kezdve) 
+
+Ebben a fejezetben lehet köszönetet mondani mindazoknak, akik segítették a dolgozat elkészülését. Itt lehet megemlíteni továbbá a munkát támogató pályázatokat, ösztöndíjakat, stb.
+
+\chapter*{Nyilatkozat}
+\phantomsection
+ \addcontentsline{toc}{chapter}{Nyilatkozat}
+
+{\it A szöveg kötött, kérjük ezt használni!}
+
+Alulírott, Végzős Edömér, xxxx szakos hallgató, kijelentem, hogy a szakdolgozatban ismertetettek saját munkám eredményei, és minden felhasznált, nem saját munkából származó eredmény esetén hivatkozással jelöltem annak forrását. 
+
+
+\begin{flushleft}
+\vspace*{1cm}
+Szeged, \today
+\end{flushleft}
+
+\begin{flushright}
+ \vspace*{1cm}
+ \makebox[7cm]{\rule{6cm}{.4pt}}\\
+ \makebox[7cm]{\emph{Végzős Edömér}}
+\end{flushright}
+
+\pagebreak
+
+
+\chapter*{Mellékletek}
+\phantomsection
+ \addcontentsline{toc}{chapter}{Mellékletek}
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth, height=0.85\textheight]{use case-vázlat.png}
+\caption{ \label{fig:usecase} Use case diagram.
+}
+\end{figure}
+
+
+\end{document}
+
+
+

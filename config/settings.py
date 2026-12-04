@@ -89,6 +89,14 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+        'OPTIONS': {
+            # wait longer before "database is locked" OperationalError
+            'timeout': 20,
+            # make transaction wait until timeout before raising OperationalError
+            'transaction_mode': 'IMMEDIATE',
+            # enable extra durability of synchronous writes and change the cache size
+            "init_command": "PRAGMA synchronous=3; PRAGMA cache_size=2000;",
+        }
     }
 }
 

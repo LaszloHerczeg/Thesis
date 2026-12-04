@@ -5,7 +5,6 @@ from matching.models import Recommendation
 
 
 def matching(case, classification):
-    # TODO: set an order if the prices match
     recommendation_pk_list = []
     if classification.is_matching_made:
         recommendation_list  = Recommendation.objects.filter(case=case, classification=classification)

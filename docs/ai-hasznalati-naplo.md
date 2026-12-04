@@ -170,14 +170,13 @@ A jövőben vagy átdolgozom a megközelítést vagy más megoldást választok 
 - **Mit kezdtem vele:** Az egységes kinézet miatt legeneráltattam a 3 oldal html fájljait, illetve a profil view-ja nagyon kezdetleges volt, ezért generáltattam egy osztály-alapú view-t. Claude észrevett egy syntax hibát a stylesheet-ben, ezért azt is legeneráltattam. A jövőben a stylesheet szinte biztosan, de a végleges design kialakításakor valószínűleg az html kódok is változni fognak.
 - **Átvett tartalom:** Teljes
 
-### ÉÉÉÉ.HH.NN — [rövid cím]
+### 2026.11.12 — [Extract keywords management command automatizálása]
 
-- **Eszköz:**
-- **Kategória:** `megértés` / `ötletelés` / `kód` / `szövegezés` /
-  `fordítás` / `irodalomkutatás`
-- **Fájl:**
-- **Mit kezdtem vele:**
-- **Átvett tartalom:**
+- **Eszköz:** Claude Fable 5.2 medium
+- **Kategória:** `kód` 
+- **Fájl:** 2026.11.12/
+- **Mit kezdtem vele:** Korábban az egy mappában szereplő txt-ben lévő fájlokat tekintette referenciának. A kényelmesebb működés érdekében most már a megadott target mappán kívül minden más mappát referenciamappának vesz és automatikusan beolvassa azok tartalmát is.
+- **Átvett tartalom:** Teljes
 
 ### ÉÉÉÉ.HH.NN — [rövid cím]
 

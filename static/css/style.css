@@ -396,6 +396,35 @@ input[type="submit"]:hover,
 
 .form-actions a { font-size: 0.95rem; }
 
+main a.button {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    background-color: var(--brass);
+    border: 1px solid var(--brass);
+    border-radius: var(--radius);
+    padding: 0.6rem 1.4rem;
+}
+
+main a.button:hover {
+    color: var(--ink);
+    background-color: var(--brass-bright);
+    border-color: var(--brass-bright);
+}
+
+.form-actions button.button-quiet {
+    color: var(--text-dim);
+    background-color: var(--ink-raised);
+    border-color: var(--rule);
+}
+
+.form-actions button.button-quiet:hover {
+    color: var(--text);
+    background-color: var(--ink-raised);
+    border-color: var(--brass);
+}
 
 /* 9. Messages / alerts ===================================================== */
 
@@ -873,7 +902,8 @@ main form table td:first-child {
 /* Evaluation results */
 /* Both tables: every edge shown, text centered */
 .table-evalrun,
-.table-evalclassification {
+.table-evalclassification,
+.table-evalrun-avg{
     border-collapse: collapse;
     border: 1px solid #333;
     margin-bottom: 1.5rem;
@@ -882,7 +912,9 @@ main form table td:first-child {
 .table-evalrun th,
 .table-evalrun td,
 .table-evalclassification th,
-.table-evalclassification td {
+.table-evalclassification td,
+.table-evalrun-avg th,
+.table-evalrun-avg td{
     border: 1px solid #333;
     padding: 6px 12px;
     text-align: center;
@@ -891,7 +923,8 @@ main form table td:first-child {
 
 /* Header rows */
 .table-evalrun-head th,
-.table-evalclassification-head th {
+.table-evalclassification-head th,
+.table-evalrun-avg-head th {
     background-color: var(--ink-raised);
     font-weight: bold;
 }

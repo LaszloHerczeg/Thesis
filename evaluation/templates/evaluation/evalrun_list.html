@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+  Placeholder title
+{% endblock %}
+
+{% block content %}
+  <h1>
+    Placeholder title
+  </h1>
+  <form method="post" action="{% url 'evaluation:create_evalrun' %}">
+    {% csrf_token %}
+    <button type="submit">Run evaluation</button>
+  </form>
+
+  <div class="search">
+    <form method="get" action="{% url 'evaluation:evalrun_list' %}">
+      {{ form.query.label }}
+      {{ form.query }}
+      {{ form.field.label }}
+      {{ form.field }}
+      <button type="submit" aria-label="Search">🔍</button>
+    </form>
+  </div>
+
+  <p class="result-count">{{ page_obj.paginator.count }} test runs</p>
+
+  {% if eruns %}
+    <table class="evalrun-list-table">
+      <tr>
+        <th>Id</th>
+        <th>Mode</th>
+        <th>Pair Id</th>
+        <th>Created at</th>
+      </tr>
+
+      {% for erun in eruns %}
+
+        <tr class="clickable-row">
+          <td> <a class="evalrun-detail-link" id="{{ erun.id }}" href="{{ erun.get_absolute_url }}">#{{ erun.id }}</a></td>
+          <td tabindex="-1">{{ erun.mode }}</td>
+          {% if erun.pair %}
+          <td tabindex="-1">#{{ erun.pair.id }}</td>
+          {% else %}
+          <td tabindex="-1">None</td>
+          {% endif %}
+          <td tabindex="-1"> {{ erun.created_at }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>You have no test runs yet. Click <a class="screening-link" href="{% url 'evaluation:create_evalrun' %}">here</a> to run one </p>
+  {% endif %}
+
+
+
+  <nav class="pagination" aria-label="Test run pages">
+        <span class="step-links">
+            <span class="page-prev">
+                {% if page_obj.has_previous %}
+                  {% if page_obj.previous_page_number > 1 %}
+                    <a href="?page=1&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; first</a>
+                  {% endif %}
+                  <a
+                    href="?page={{ page_obj.previous_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; previous</a>
+                {% endif %}
+            </span>
+
+            <span class="current">
+                Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+            </span>
+
+            <span class="page-next">
+                {% if page_obj.has_next %}
+                  <a
+                    href="?page={{ page_obj.next_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">next &raquo;</a>
+                  {% if page_obj.next_page_number < page_obj.paginator.num_pages %}
+                    <a
+                      href="?page={{ page_obj.paginator.num_pages }}&query={{ request.GET.query }}&field={{ request.GET.field }}">last &raquo;</a>
+                  {% endif %}
+                {% endif %}
+            </span>
+        </span>
+  </nav>
+{% endblock %}
