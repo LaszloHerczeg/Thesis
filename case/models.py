@@ -8,6 +8,12 @@ from classification.models import ClassificationMode
 MAX_DESCRIPTION_LENGTH = 5000
 MIN_DESCRIPTION_LENGTH = 30
 
+
+class FormatChoices(models.TextChoices):
+    EITHER = 'either', 'Személyes/Online'
+    IN_PERSON = 'in_person', 'Személyes'
+    ONLINE = 'online', 'Online'
+
 class Category(models.Model):
     name = models.CharField(max_length=100)
     description = models.TextField(max_length=500)
@@ -21,16 +27,16 @@ class Category(models.Model):
 
 class BaseCase(models.Model):
     class Status(models.TextChoices):
-        IN_PROGRESS = 'in_progress', 'In Progress'
-        DONE = 'done', 'Done'
-        MORE_INFORMATION_NEEDED = 'more_information_needed', 'More information needed'
-        NOT_SUPPORTED = 'not_supported', 'Not supported'
-        FAILED = 'failed', 'Failed'
+        IN_PROGRESS = 'in_progress', 'Folyamatban'
+        DONE = 'done', 'Besorolva'
+        MORE_INFORMATION_NEEDED = 'more_information_needed', 'Több információ szükséges'
+        NOT_SUPPORTED = 'not_supported', 'Nem támogatott'
+        FAILED = 'failed', 'Sikertelen'
     class FailureReason(models.TextChoices):
         LOW_SCORE = 'low_score'
         NO_CLEAR_WINNER = 'no_clear_winner'
         DONT_KNOW = "dont_know"
-        LLM_OTHER = "llm_other"
+        LLM_NOT_SUPPORTED = "llm_other"
         TEMPORARY = "temporary"
         INTERNAL = "internal"
 
@@ -50,7 +56,7 @@ class Case(BaseCase):
     user = models.ForeignKey('account.User', on_delete=models.CASCADE)
     city = models.CharField(max_length=100)
     language = models.ManyToManyField('account.Language', blank=True)
-    format = models.CharField(max_length=100)
+    format = models.CharField(choices=FormatChoices.choices, max_length=50, default=FormatChoices.EITHER)
     hourly_rate = models.DecimalField(max_digits=8, decimal_places=2, null=True, blank=True)
 
 

@@ -15,23 +15,23 @@ class UserForm(forms.ModelForm):
         self.fields["email"].required = True
 
 class RegisterForm(forms.Form):
-    username = forms.CharField(label='Username', max_length=100)
-    first_name = forms.CharField(label='First Name', max_length=100, required=False)
-    last_name = forms.CharField(label='Last Name', max_length=100, required=False)
+    username = forms.CharField(label='Felhasználónév', max_length=100)
+    last_name = forms.CharField(label='Vezetéknév', max_length=100, required=False)
+    first_name = forms.CharField(label='Keresztnév', max_length=100, required=False)
     email = forms.EmailField(label='Email')
-    password = forms.CharField(widget=forms.PasswordInput, label='Password', help_text=password_validators_help_text_html)
-    password_confirmation = forms.CharField(widget=forms.PasswordInput, label='Confirm Password', help_text="Enter the same password as before, for verification.")
+    password = forms.CharField(widget=forms.PasswordInput, label='Jelszó', help_text=password_validators_help_text_html)
+    password_confirmation = forms.CharField(widget=forms.PasswordInput, label='Jelszó megerősítése', help_text="Kérjük, adja meg a jelszót még egyszer.")
 
     def clean_username(self):
         username = self.cleaned_data["username"]
         if User.objects.filter(username__iexact=username).exists():
-            raise forms.ValidationError("Username already exists.")
+            raise forms.ValidationError("Ez a felhasználónév már foglalt.")
         return username
 
     def clean_email(self):
         email = self.cleaned_data["email"]
         if User.objects.filter(email__iexact=email).exists():
-            raise forms.ValidationError("An account with this email already exists.")
+            raise forms.ValidationError("Ezzel az e-mail-címmel már létezik fiók.")
         return email
 
     def clean(self):
@@ -40,7 +40,7 @@ class RegisterForm(forms.Form):
         password_confirmation = cleaned_data.get("password_confirmation")
 
         if password and password_confirmation and password != password_confirmation:
-            self.add_error("password_confirmation", "Passwords do not match.")
+            self.add_error("password_confirmation", "A két jelszó nem egyezik.")
 
         if password:
             user = User(
@@ -57,8 +57,8 @@ class RegisterForm(forms.Form):
         return cleaned_data
 
 class LoginForm(forms.Form):
-    username = forms.CharField(label='Username', max_length=100)
-    password = forms.CharField(widget=forms.PasswordInput, label='Password')
+    username = forms.CharField(label='Felhasználónév', max_length=100)
+    password = forms.CharField(widget=forms.PasswordInput, label='Jelszó')
 
     def clean_username(self):
         username = self.cleaned_data["username"]
@@ -69,12 +69,12 @@ class LoginForm(forms.Form):
         return password
 
 class LawyerSearchForm(forms.Form):
-    query = forms.CharField(label='Search:',
+    query = forms.CharField(label='',
                             required=False,
-                            widget=forms.TextInput(attrs={'placeholder': 'Search...'},
+                            widget=forms.TextInput(attrs={'placeholder': 'Keresett kifejezés'},
                             ))
-    field = forms.ChoiceField(label="Search in:",
+    field = forms.ChoiceField(label="Keresés ebben:",
                               required=True,
                               widget=forms.Select(),
-                              choices=[('specialty', 'Speciality'), ('city', 'City'), ('language', 'Language'), ('max_price', 'Maximum Price')],
+                              choices=[('name', 'Név'), ('specialty', 'Szakterület'), ('city', 'Város'), ('language', 'Nyelv'), ('max_price', 'Maximális ár')],
                               )

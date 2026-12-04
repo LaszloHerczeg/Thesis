@@ -1,9 +1,7 @@
-from django.contrib.admin.views.decorators import staff_member_required
 from django.contrib.auth.mixins import UserPassesTestMixin
-from django.db import transaction
 from django.db.models import Avg, Count
 from django.http import Http404
-from django.shortcuts import render, redirect
+from django.shortcuts import redirect
 from django.views.decorators.http import require_POST
 from django.views.generic import ListView, DetailView
 
@@ -54,12 +52,17 @@ class EvalRunListView(UserPassesTestMixin, ListView):
 
             if query:
                 if field == "mode":
-                    queryset = queryset.filter(mode__icontains=query)
+                    q = query.lower()
+                    matching_modes = [
+                        value for value, label in ClassificationMode.choices
+                        if q in str(label).lower() or q in value.lower()
+                    ]
+                    queryset = queryset.filter(mode__in=matching_modes)
 
                 elif field == "classifier_version":
                     queryset = queryset.filter(classifier_version__icontains=query)
 
-        return queryset
+        return queryset.order_by("-created_at")
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)

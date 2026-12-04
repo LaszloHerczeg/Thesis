@@ -6,6 +6,12 @@ class User(AbstractUser):
     def __str__(self):
         return f'User: {self.username}'
 
+    def get_full_name(self):
+        return f"{self.last_name} {self.first_name}".strip()
+
+    def get_short_name(self):
+        return self.first_name
+
 class Language(models.Model):
     name = models.CharField(max_length=50, unique=True)
     def __str__(self):
@@ -20,6 +26,9 @@ class Lawyer(models.Model):
     city = models.CharField(max_length=100)
     price = models.DecimalField(max_digits=10, decimal_places=2)
     is_online = models.BooleanField(default=False)
+    is_in_person = models.BooleanField(default=False)
+
+
     def __str__(self):
         return f'Lawyer: {self.user.username}'
 
@@ -31,4 +40,4 @@ class Lawyer(models.Model):
 
     @property
     def full_name(self):
-        return f'{self.user.first_name} {self.user.last_name}'.strip()
+        return f'{self.user.last_name} {self.user.first_name}'.strip()

@@ -13,8 +13,6 @@ from config import settings
 from evaluation.models import EvalClassification
 
 # RULE-BASED
-NLP, STOPWORDS = load_model()
-RULES = get_rules()
 AMBIGUOUS = create_ambiguous_keyword_dictionary()
 MIN_WINNING_SCORE = 2000
 MIN_DIFF_RATIO = 2 # winner needs at least double the score than the second lace
@@ -26,10 +24,10 @@ client = anthropic.Anthropic(
     max_retries=1,
 )
 
-def extract_ngrams(text):
+def extract_ngrams(nlp,stopwords, text):
     text = " ".join(text.split())          # collapsing multiple spaces or tabs into one space
-    doc = NLP(text)
-    return ngrams_of_runs(word_runs(doc), STOPWORDS)   # Counter: {"szülői felügyelet": 2, ...}
+    doc = nlp(text)
+    return ngrams_of_runs(word_runs(doc), stopwords)   # Counter: {"szülői felügyelet": 2, ...}
 
 def pick_confident_category(points: Counter):
     """Return the top category if it wins clearly, otherwise return None"""
@@ -50,9 +48,11 @@ def pick_confident_category(points: Counter):
 
 
 def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, **extra_fields):
+    RULES = get_rules()
+    nlp, stopwords = load_model()
     Model = EvalClassification if is_test else Classification
 
-    ngrams = extract_ngrams(case.description)
+    ngrams = extract_ngrams(nlp, stopwords, case.description)
     ngrams.update(extra_phrases)
 
     points = Counter()
@@ -61,8 +61,6 @@ def classify_rule(case, extra_phrases=(), allow_questions=True, is_test=False, *
 
     for ngram, count in ngrams.items():
         for category_id, (weight, rule_id) in RULES.get(ngram, {}).items():
-            cat = Category.objects.get(pk=category_id)
-            print(f'ngram: {ngram}, category: {cat.name}, weight: {weight}')
             points[category_id] += weight * count
             top_keywords[category_id][ngram]+= weight * count
             rules_applied.append(rule_id)
@@ -151,8 +149,7 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
     text = next(block.text for block in response.content if block.type == "text")
     contact = json.loads(text)
     print(contact)
-    if contact["predicted_category"] == "Egyéb":
-
+    if contact["predicted_category"] == "több információ szükséges":
         classification = Model.objects.create(
             case=case,
             predicted_category=None,
@@ -160,7 +157,17 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
             reasoning=contact["reasoning"],
             **extra_fields
         )
-        return Case.Status.NOT_SUPPORTED, classification, [], Case.FailureReason.LLM_OTHER
+        return Case.Status.MORE_INFORMATION_NEEDED, classification, [], None
+
+    if contact["predicted_category"] == "nem támogatott":
+        classification = Model.objects.create(
+            case=case,
+            predicted_category=None,
+            mode=ClassificationMode.LLM,
+            reasoning=contact["reasoning"],
+            **extra_fields
+        )
+        return Case.Status.NOT_SUPPORTED, classification, [], Case.FailureReason.LLM_NOT_SUPPORTED
 
     category = Category.objects.get(name=contact["predicted_category"])
 

@@ -1,10 +1,13 @@
-<div>
-<p>Top keywords</p>
-{% for kw in classification.top_keywords %}
-  {{ kw.keyword }}: {{ kw.count }} × → {{ kw.points }} pont
-{% endfor %}
-</div>
+{% if classification.top_keywords %}
+  <div>
+    <p>Legfontosabb kulcsszavak:</p>
+    {% for kw in classification.top_keywords %}
+      {{ kw.keyword }}: {{ kw.count }} × → {{ kw.points|floatformat:-2 }} pont
+    {% endfor %}
+  </div>
+{% endif %}
 
+{% if chart_data %}
   <canvas id="scoreChart" height="120"></canvas>
 
 {{ chart_data|json_script:"chart-data" }}
@@ -25,3 +28,4 @@
     },
   });
 </script>
+{% endif %}

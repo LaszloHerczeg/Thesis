@@ -3,6 +3,7 @@ from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import IntegrityError, transaction
+from django.db.models import Q
 from django.shortcuts import render, redirect
 from django.views.generic import ListView, DetailView
 
@@ -41,7 +42,7 @@ def profile_edit(request):
         form = UserForm(request.POST, instance=request.user)
         if form.is_valid():
             form.save()
-            messages.success(request, "Your details have been saved.")
+            messages.success(request, "Adatait sikeresen mentettük.")
             return redirect("account:profile")
     else:
         form = UserForm(instance=request.user)
@@ -69,10 +70,10 @@ def registration(request):
                     )
 
             except IntegrityError:
-                form.add_error("username", "Username already exists.")
+                form.add_error("username", "Ez a felhasználónév már foglalt.")
             else:
                 login(request, user)
-                messages.success(request, f"Successfully logged in, {username}!")
+                messages.success(request, f"Üdvözöljük, {username}! Sikeresen regisztrált és bejelentkezett.")
                 return redirect("index")
 
     else:
@@ -87,7 +88,7 @@ class LawyerListView(ListView):
     paginate_by = 20
 
     def get_queryset(self):
-        queryset = Lawyer.objects.select_related("user").prefetch_related("specialty", "language").order_by("user__last_name", "user__first_name")
+        queryset = Lawyer.objects.select_related("user").prefetch_related("specialty", "language").order_by("first_name", "user__last_name")
         form = LawyerSearchForm(self.request.GET)
 
         if form.is_valid():
@@ -95,15 +96,21 @@ class LawyerListView(ListView):
             field = form.cleaned_data.get("field")
 
             if query:
+                query = query.strip()
+                if field == 'name':
+                    for word in query.split():
+                        queryset = queryset.filter(Q(user__first_name__icontains=word) | Q(user__last_name__icontains=word)).distinct()
                 if field == 'specialty':
-                    queryset = queryset.filter(specialty__name__icontains=query)
+                    for word in query.split():
+                        queryset = queryset.filter(specialty__name__icontains=word).distinct()
                 if field == 'city':
-                    queryset = queryset.filter(city__icontains=query)
+                    for word in query.split():
+                        queryset = queryset.filter(city__icontains=word)
                 if field == 'language':
-                    queryset = queryset.filter(language__name__icontains=query)
+                    for word in query.split():
+                        queryset = queryset.filter(language__name__icontains=word).distinct()
                 if field == 'max_price':
                     queryset = queryset.filter(price__lte=query)
-
         return queryset
 
     def get_context_data(self, **kwargs):

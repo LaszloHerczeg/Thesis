@@ -91,7 +91,7 @@ class CreateCaseViewTest(TestCase):
         case = Case.objects.get() #Raises either DoesNotExist or MultipleObjectsReturner error if it does not have exactly 1 Case objects
 
         self.assertEqual(response.status_code, 302)
-        self.assertRedirects(response, reverse("case:classification_not_supported", kwargs={"case_pk": case.pk}), fetch_redirect_response=False)
+        self.assertRedirects(response, reverse("case:classification_fallback", kwargs={"case_pk": case.pk}), fetch_redirect_response=False)
         self.assertEqual(case.user, self.user)
         # clarify rule data is not stored in the session
         self.assertFalse("clarify_rule" in self.client.session)
@@ -111,7 +111,7 @@ class CreateCaseViewTest(TestCase):
         case = Case.objects.get() #Raises either DoesNotExist or MultipleObjectsReturner error if it does not have exactly 1 Case objects
 
         self.assertEqual(response.status_code, 302)
-        self.assertRedirects(response, reverse("case:classification_fail", kwargs={"case_pk": case.pk}), fetch_redirect_response=False)
+        self.assertRedirects(response, reverse("case:classification_fallback", kwargs={"case_pk": case.pk}), fetch_redirect_response=False)
         self.assertEqual(case.user, self.user)
         # clarify rule data is not stored in the session
         self.assertFalse("clarify_rule" in self.client.session)

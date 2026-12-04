@@ -1,8 +1,8 @@
 from django.db import models
 
 class ClassificationMode(models.TextChoices):
-    RULE = "rule", "Rule-based classification"
-    LLM = "llm", "LLM-based classification"
+    RULE = "rule", "Szabályalapú besorolás"
+    LLM = "llm", "LLM-alapú besorolás"
 
 class Rule(models.Model):
     category = models.ForeignKey('case.Category', on_delete=models.CASCADE)
@@ -60,5 +60,5 @@ class Classification(BaseClassification):
     case = models.ForeignKey('case.Case', on_delete=models.CASCADE, related_name="classifications")
 
     def __str__(self):
-        category = self.predicted_category or "nincs kategória"
-        return f"Case: {self.case} - Predicted category {category} - Created at: {self.created_at}"
+        category = self.predicted_category or "none"
+        return f"Case: {self.case} - Predicted category: {category} - Created at: {self.created_at}"

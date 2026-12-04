@@ -1,11 +1,44 @@
 # Öröklés
 
 ## Öröklési mintaügyek
-Tárgycímke: Öröklési jogi ügyek
+Tárgycímke: Öröklési jogi ügyek / Törvényes öröklés
+Következő rész: 2014-től csökkenő évszámmal
 
-1. hagyatéki hitelezői igény (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Kúria&ugyszam=Pfv.21106/2024/8&azonosito=fa5b9b02-d397-4ce8-9134-7b77f33014fd)
-2. öröklési igény (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.23082/2022/38&azonosito=76c38ab0-43f5-46cb-b44a-92c1194472a4)
-3. hagyatéki hitelezői igény megfizetése (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20094/2025/4&azonosito=9af348b1-49e0-47da-8404-e7ac7660e8fc)
+1. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Szegedi%20Ítélőtábla&ugyszam=Pf.20018/2025/4&azonosito=380976c7-285e-4af0-815e-150945ef9d4a)
+2. végrendelet érvénytelensége (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Budapest%20Környéki%20Törvényszék&ugyszam=P.20680/2023/13&azonosito=742cf8b4-3729-4997-ac91-dc0b67dce322)
+3. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20835/2022/6&azonosito=66336294-d6c2-4d47-b497-8f6d0ed1ce16)
+4. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Kúria&ugyszam=Pfv.20472/2023/12&azonosito=21a0a0e7-706d-4c00-a1c4-68e12d000acc)
+5. Végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Budapest%20Környéki%20Törvényszék&ugyszam=P.20534/2020/109&azonosito=2ce17519-e428-45fe-86bc-63d42d3ba996)
+6. végrendelet érvénytelenségének megállapítása és egyéb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.21319/2021/40&azonosito=f9abbf96-38e8-463e-86f4-927b782123c2)
+7. végrendelet érvénytelensége (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.20831/2021/11&azonosito=7272c103-34c0-4aed-a4a1-e33f7c05a7ed)
+8. végrendelet érvénytelensége és járulékai (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Győri%20Ítélőtábla&ugyszam=Pf.20172/2020/5&azonosito=67d46c58-e8cd-45ee-87ba-15ae13819a68)
+9. Végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Kúria&ugyszam=Pfv.20978/2019/6&azonosito=AHK4T__26648515)
+10. végrendelet létre nem jöttének megállapítása és egyéb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20933/2019/8&azonosito=AHK4T__25142832)
+11. írásbeli magánvégrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Győri%20Ítélőtábla&ugyszam=Pf.20081/2020/8&azonosito=ed978dd8-285a-4b6c-9917-7b1d50d2cb58)
+12. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Pesti%20Központi%20Kerületi%20Bíróság&ugyszam=P.86238/2018/29&azonosito=AHK4T__26771254)
+13. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Pesti%20Központi%20Kerületi%20Bíróság&ugyszam=P.86238/2018/29&azonosito=AHK4T__26771254)
+14. végrendelet létre nem jöttének megállapítása és egyéb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.21157/2019/6&azonosito=AHK4T__25079106)
+15. végrendelet érvénytelenségének megállapítása és egyéb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.22423/2017/42&azonosito=AHK4T__25130202)
+16. végrendelet érvénytelenségének megállapítás (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20676/2018/15&azonosito=AHK4T__23127160)
+17. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Győri%20Törvényszék&ugyszam=P.20399/2017/17&azonosito=AHK4T__23793846)
+18.  végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20839/2018/8&azonosito=AHK4T__23012515)
+19. végrendelet érvénytelenségének megállapítása  (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Budapest%20Környéki%20Törvényszék&ugyszam=P.21823/2016/33&azonosito=AHK4T__22953477)
+20. végrendelet érvénytelenségének megállapítása és járulékai (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Mátészalkai%20Járásbíróság&ugyszam=P.20174/2018/24&azonosito=AHK4T__26476369)
+21. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.22082/2015/122&azonosito=AHK4T__23018176)
+22. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Ítélőtábla&ugyszam=Pf.20205/2017/4&azonosito=AHK4T__24375491)
+23. végrendelet érvénytelenségének megállapítása és stb (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Ceglédi%20Járásbíróság&ugyszam=P.20286/2015/104&azonosito=AHK4T__24566101)
+24. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.22082/2015/122&azonosito=AHK4T__23018176)
+25. végrendelet érvénytelenségének a megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.26063/2011/73&azonosito=AHK4T__21082753)
+26. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.20740/2015/75&azonosito=AHK4T__22272595)
+27.  végrendelet érvényességének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Salgótarjáni%20Járásbíróság&ugyszam=P.21151/2014/30&azonosito=AHK4T__21883881)
+28. végrendelet érvénytelenségének megállapítása (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.20250/2013/33&azonosito=AHK4T__18459604)
+
+
+ 
+
+Hasonló ügykategória: öröklési szerződés érvénytelenségének megállapítása 
+0. (https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Szegedi%20Ítélőtábla&ugyszam=Pf.21543/2016/4&azonosito=AHK4T__20241768)
+00. https://eakta.birosag.hu/anonimizalt-hatarozat-pdf/?birosagName=Fővárosi%20Törvényszék&ugyszam=P.21368/2011/70&azonosito=AHK4T__20155984
 
 
 

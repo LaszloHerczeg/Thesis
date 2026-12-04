@@ -1,18 +1,13 @@
 {% extends "base.html" %}
 
-<title>
-    {% block title %}
-        PLaceholder title
-    {% endblock %}
-</title>
+{% block title %}Ügy részletei{% endblock %}
 
 {% block content %}
-  {# TODO: show all the attributes #}
   <table class="case-detail-table">
 
   <tr class="case-detail-table-user">
     <td class="case-detail-table-first-column">
-      User:
+      Felhasználó:
     </td>
     <td class="case-detail-table-second-column">
       {{ case.user.username }}
@@ -21,7 +16,7 @@
 
   <tr class="case-detail-table-description">
     <td class="case-detail-table-first-column">
-      Description:
+      Leírás:
     </td>
     <td class="case-detail-table-second-column">
       {{ case.description }}
@@ -30,11 +25,11 @@
 
   <tr class="case-detail-table-category">
     <td class="case-detail-table-first-column">
-      Category:
+      Kategória:
     </td>
     <td class="case-detail-table-second-column">
       {% if not case.predicted_category %}
-        {{ case.status }}
+        {{ case.get_status_display }}
       {% else %}
         {{ case.predicted_category }}
       {% endif %}
@@ -43,25 +38,25 @@
 
   <tr class="case-detail-table-created-at">
     <td class="case-detail-table-first-column">
-      Uploaded at:
+      Beküldve:
     </td>
     <td class="case-detail-table-second-column">
-      {# TODO: adjust time row #}
-      <time datetime="{{ case.created_at|date:'c' }}">{{ case.created_at|date:"j F Y" }}</time>
+      <time datetime="{{ case.created_at|date:'c' }}">{{ case.created_at|date:"Y. F j." }}</time>
     </td>
   </tr>
 
   </table>
 
   <div>
-  {% if classification %}
-<h1>Top keywords</h1>
+  {% if classification.top_keywords %}
+<h1>Fő kulcsszavak</h1>
 {% for kw in classification.top_keywords %}
-  <p>{{ kw.keyword }}: {{ kw.count }} × → {{ kw.points }} pont</p>
+  <p>{{ kw.keyword }}: {{ kw.count }} × → {{ kw.points|floatformat:-2 }} pont</p>
 {% endfor %}
   {% endif %}
 </div>
 
+  {% if chart_data %}
   <canvas id="scoreChart" height="120"></canvas>
 
 {{ chart_data|json_script:"chart-data" }}
@@ -74,7 +69,7 @@
     type: "bar",
     data: {
       labels: data.labels,
-      datasets: [{ label: "Score", data: data.values }],
+      datasets: [{ label: "Pontszám", data: data.values }],
     },
     options: {
       plugins: { legend: { display: false } },
@@ -82,5 +77,6 @@
     },
   });
 </script>
+  {% endif %}
 
 {% endblock %}

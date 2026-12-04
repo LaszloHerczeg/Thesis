@@ -1,22 +1,21 @@
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.db import transaction
-from django.http import HttpResponse
 from django.shortcuts import render, redirect, get_object_or_404
 from django.views import generic
 from django.views.decorators.http import require_POST
 
 from case.forms import CaseSearchForm, CaseForm, ClarifyForm
-from case.models import Case, Category, BaseCase
-from classification.services import classify_rule, AMBIGUOUS, classify_llm, process_case
-from classification.models import ClassificationMode, ClassificationMode, Classification
+from case.models import Case
+from classification.services import AMBIGUOUS, process_case
+from classification.models import ClassificationMode, Classification
 from matching.models import Recommendation
 from matching.services import matching
 
 FALLBACK_TEXTS: dict[str, dict] = {
     Case.FailureReason.LOW_SCORE: {
         'title': 'Nem sikerült besorolni az ügyet',
-        'reason': 'A leírásban kevés olyan kifejezést találtunk, amely egy adott jogi területre utalna. Kérjük bővítse a leírást!',
+        'reason': 'A leírásban kevés olyan kifejezést találtunk, amely egy adott jogi területre utalna vagy nem támogatott a kategória. Kérjük bővítse a leírást!',
         'tips': ["Mi történt pontosan az érintettel?",
                  "Kik az ügy érintettei (pl. munkáltató, bérbeadó, házastárs)?",
                  "Mit szeretne elérni?"],
@@ -35,7 +34,7 @@ FALLBACK_TEXTS: dict[str, dict] = {
         'tips': ['Használjon pontosabb kifejezéseket (pl. tartozás helyett munkabértartozás)!'],
         'can_retry': False
     },
-    Case.FailureReason.LLM_OTHER: {
+    Case.FailureReason.LLM_NOT_SUPPORTED: {
         'title': 'Nem támogatott kategória',
         'reason': 'A leírás alapján az ügy nem tartozik semelyik általunk kezelt jogi kategóriába sem.',
         'tips': ['Kérjük keressen fel egy jogi szakembert. Ebben segítségére lehet ingyenesen elérhető ügyvédkatalógusunk.'],
@@ -96,7 +95,7 @@ class CaseListView(LoginRequiredMixin, generic.ListView):
                 elif field == "category":
                     queryset = queryset.filter(predicted_category__name__icontains=query)
 
-        return queryset
+        return queryset.order_by("-created_at")
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
@@ -169,10 +168,6 @@ def classification_result(request, case_pk, classification_pk, ):
                    'classification': classification,
                    'recommendation_list': recommendation_list,
                    "chart_data": chart_data})
-
-@login_required()
-def classification_not_supported(request, case_pk):
-    return HttpResponse("Case not supported")
 
 @login_required()
 def clarify(request, case_pk):

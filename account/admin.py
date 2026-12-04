@@ -40,7 +40,7 @@ class UserAdmin(BaseUserAdmin):
 
 @admin.register(Lawyer)
 class LawyerAdmin(admin.ModelAdmin):
-    list_display = ('user', 'city', 'price', 'is_online', 'specialties', 'languages')
+    list_display = ('user', 'city', 'price', 'is_online', 'is_in_person', 'specialties', 'languages')
     list_filter = ('city', 'specialty', 'language')
     search_fields = ('user__username', 'city')
     filter_horizontal = ('specialty', 'language')
