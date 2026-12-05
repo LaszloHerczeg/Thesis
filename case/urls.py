@@ -3,7 +3,7 @@ from django.urls import path
 from case import views
 
 app_name = "case"
-# TODO: fix urls
+
 urlpatterns = [
     # ex:/case
     path("", views.CaseListView.as_view(), name="case_list"),

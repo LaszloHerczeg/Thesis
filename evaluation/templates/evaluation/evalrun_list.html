@@ -2,16 +2,16 @@
 {% load static %}
 
 {% block title %}
-  Placeholder title
+  Tesztfuttatások
 {% endblock %}
 
 {% block content %}
   <h1>
-    Placeholder title
+    Tesztfuttatások
   </h1>
   <form method="post" action="{% url 'evaluation:create_evalrun' %}">
     {% csrf_token %}
-    <button type="submit">Run evaluation</button>
+    <button type="submit">Teszt futtatása</button>
   </form>
 
   <div class="search">
@@ -20,64 +20,68 @@
       {{ form.query }}
       {{ form.field.label }}
       {{ form.field }}
-      <button type="submit" aria-label="Search">🔍</button>
+      <button type="submit" aria-label="Keresés">🔍</button>
     </form>
   </div>
 
-  <p class="result-count">{{ page_obj.paginator.count }} test runs</p>
+  <p class="result-count">{{ page_obj.paginator.count }} tesztfuttatás</p>
 
   {% if eruns %}
     <table class="evalrun-list-table">
       <tr>
-        <th>Id</th>
-        <th>Mode</th>
-        <th>Pair Id</th>
-        <th>Created at</th>
+        <th>Azonosító</th>
+        <th>Mód</th>
+        <th>Párja</th>
+        <th>Pontosság (%)</th>
+        <th>Futási idő (mp)</th>
+        <th>Futtatva</th>
       </tr>
 
       {% for erun in eruns %}
 
         <tr class="clickable-row">
           <td> <a class="evalrun-detail-link" id="{{ erun.id }}" href="{{ erun.get_absolute_url }}">#{{ erun.id }}</a></td>
-          <td tabindex="-1">{{ erun.mode }}</td>
+          <td tabindex="-1">{{ erun.get_mode_display }}</td>
           {% if erun.pair %}
           <td tabindex="-1">#{{ erun.pair.id }}</td>
           {% else %}
-          <td tabindex="-1">None</td>
+          <td tabindex="-1">—</td>
           {% endif %}
+          <td tabindex="-1">{{ erun.accuracy_percent|floatformat:-2 }}</td>
+          <td tabindex="-1">{{ erun.duration|floatformat:-2 }}</td>
           <td tabindex="-1"> {{ erun.created_at }}</td>
         </tr>
       {% endfor %}
     </table>
   {% else %}
-    <p>You have no test runs yet. Click <a class="screening-link" href="{% url 'evaluation:create_evalrun' %}">here</a> to run one </p>
+    <p>Még nincs tesztfuttatás. Új tesztet <a class="screening-link" href="{% url 'evaluation:create_evalrun' %}">itt</a> indíthat.</p>
   {% endif %}
 
 
 
-  <nav class="pagination" aria-label="Test run pages">
+  <nav class="pagination" aria-label="Tesztfuttatások oldalai">
         <span class="step-links">
             <span class="page-prev">
                 {% if page_obj.has_previous %}
                   {% if page_obj.previous_page_number > 1 %}
-                    <a href="?page=1&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; first</a>
+                    <a href="?page=1&query={{ request.GET.query|urlencode }}&field={{ request.GET.field|urlencode }}">&laquo; első</a>
                   {% endif %}
                   <a
-                    href="?page={{ page_obj.previous_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; previous</a>
+                    href="?page={{ page_obj.previous_page_number }}&query={{ request.GET.query|urlencode }}&field={{ request.GET.field|urlencode }}">&laquo; előző</a>
                 {% endif %}
             </span>
 
             <span class="current">
-                Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}. oldal
             </span>
 
             <span class="page-next">
                 {% if page_obj.has_next %}
                   <a
-                    href="?page={{ page_obj.next_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">next &raquo;</a>
+                    href="?page={{ page_obj.next_page_number }}&query={{ request.GET.query|urlencode }}&field={{ request.GET.field|urlencode }}">következő &raquo;</a>
                   {% if page_obj.next_page_number < page_obj.paginator.num_pages %}
                     <a
-                      href="?page={{ page_obj.paginator.num_pages }}&query={{ request.GET.query }}&field={{ request.GET.field }}">last &raquo;</a>
+                      href="?page={{ page_obj.paginator.num_pages }}&query={{ request.GET.query|urlencode }}&field={{ request.GET.field|urlencode }}">utolsó &raquo;</a>
                   {% endif %}
                 {% endif %}
             </span>

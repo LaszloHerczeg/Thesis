@@ -1,7 +1,5 @@
 from django.db import models
-
 from classification.models import Classification
-
 
 class Recommendation(models.Model):
     case = models.ForeignKey('case.Case', on_delete=models.CASCADE, related_name='recommendation')

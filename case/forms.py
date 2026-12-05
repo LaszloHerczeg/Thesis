@@ -1,71 +1,60 @@
 from django import forms
+from django.db import models
 
 from account.models import Language
-from case.models import Case, MAX_DESCRIPTION_LENGTH, MIN_DESCRIPTION_LENGTH
+from case.models import Case, MAX_DESCRIPTION_LENGTH, MIN_DESCRIPTION_LENGTH, FormatChoices
 from classification.models import ClassificationMode
-
-FORMAT_CHOICES = [
-    ('either', 'Either'),
-    ('in_person', 'In person'),
-    ('online', 'Online')
-]
-
-MODE_CHOICES = [
-    ('rule', 'Rule-based'),
-    ('llm', 'LLM-based')
-]
 
 NONE = "none"
 
-
 class CaseSearchForm(forms.Form):
-    query = forms.CharField(label='Search:',
+    query = forms.CharField(label='',
                             required=False,
-                            widget=forms.TextInput(attrs={'placeholder': 'Search...'},
+                            widget=forms.TextInput(attrs={'placeholder': 'Keresett kifejezés...'},
                             ))
-    field = forms.ChoiceField(label="Search in:",
+    field = forms.ChoiceField(label="Keresés ebben:",
                               required=True,
                               widget=forms.Select(),
-                              choices=[('description', 'Description'), ('category', 'Category')],
+                              choices=[('description', 'Leírás'), ('category', 'Kategória')],
                               )
 
 class CaseForm(forms.ModelForm):
     description = forms.CharField(
-        label='Description:',
+        label='Az ügy leírása:',
         required=True,
         min_length=MIN_DESCRIPTION_LENGTH,
         max_length=MAX_DESCRIPTION_LENGTH,
         widget=forms.Textarea(
             attrs={
-                'placeholder': 'Placeholder example case description...',
+                'placeholder': 'Például: Albérletből költöztem ki, a lakást rendben adtam át, de a bérbeadó nem fizeti vissza a kauciót.',
                 'rows':6
             }
         )
     )
 
     city = forms.CharField(
-        label='City:',
+        label='Város:',
         required=False,
         max_length=100,
-        widget=forms.TextInput(attrs={'placeholder': 'e.g. Budapest'}),
+        widget=forms.TextInput(attrs={'placeholder': 'pl. Budapest'}),
     )
 
     language = forms.ModelMultipleChoiceField(
-        label='Language:',
+        label='Nyelv:',
         required=False,
         queryset=Language.objects.all(),
         widget=forms.CheckboxSelectMultiple(),
     )
 
     format = forms.ChoiceField(
-        label='Format:',
-        choices=FORMAT_CHOICES,
-        initial='either',
+        label='Konzultáció formája:',
+        choices=FormatChoices.choices,
+        initial=FormatChoices.EITHER,
         widget=forms.RadioSelect(),
     )
 
     hourly_rate = forms.DecimalField(
-        label='Max hourly rate (Ft):',
+        label='Maximális óradíj (Ft):',
         required=False,
         min_value=0,
         max_digits=8,
@@ -75,7 +64,7 @@ class CaseForm(forms.ModelForm):
     )
 
     mode = forms.ChoiceField(
-        label='Mode:',
+        label='Besorolás módja:',
         choices=ClassificationMode.choices,
         initial=ClassificationMode.RULE,
         widget=forms.RadioSelect(),

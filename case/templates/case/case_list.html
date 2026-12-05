@@ -2,12 +2,12 @@
 {% load static %}
 
 {% block title %}
-  Placeholder title
+  Ügyeim
 {% endblock %}
 
 {% block content %}
   <h1>
-    Placeholder title
+    Ügyeim
   </h1>
 
   <div class="search">
@@ -16,24 +16,24 @@
       {{ form.query }}
       {{ form.field.label }}
       {{ form.field }}
-      <button type="submit" aria-label="Search">🔍</button>
+      <button type="submit" aria-label="Keresés">🔍</button>
     </form>
   </div>
 
-  <p class="result-count">{{ page_obj.paginator.count }} cases</p>
+  <p class="result-count">{{ page_obj.paginator.count }} ügy</p>
 
   {% if case_list %}
     <table class="case-list-table">
       <tr>
         <th>
-          Case
+          Ügy
         </th>
         <th>
-          Category
+          Kategória
         </th>
 
         <th>
-          Uploaded at
+          Beküldve
         </th>
       </tr>
 
@@ -43,7 +43,7 @@
           <td> <a class="case-detail-link" id="{{ case.id }}" href="{{ case.get_absolute_url }}">{{ case|truncatechars:20 }}</a></td>
           <td tabindex="-1">
             {% if not case.predicted_category %}
-              {{ case.status }}
+              {{ case.get_status_display }}
             {% else %}
               {{ case.predicted_category }}
             {% endif %}
@@ -53,38 +53,33 @@
       {% endfor %}
     </table>
   {% else %}
-    <p>You have no cases yet. Click <a class="screening-link" href="{% url 'case:create_case' %}">here</a> to submit </p>
+    <p>Még nincs beküldött ügye. Új ügyet <a class="screening-link" href="{% url 'case:create_case' %}">itt</a> adhat be.</p>
   {% endif %}
 
 
-
-
-
-
-
-  <nav class="pagination" aria-label="Cases pages">
+  <nav class="pagination" aria-label="Ügylista oldalai">
         <span class="step-links">
             <span class="page-prev">
                 {% if page_obj.has_previous %}
                   {% if page_obj.previous_page_number > 1 %}
-                    <a href="?page=1&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; first</a>
+                    <a href="?page=1&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; első</a>
                   {% endif %}
                   <a
-                    href="?page={{ page_obj.previous_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; previous</a>
+                    href="?page={{ page_obj.previous_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">&laquo; előző</a>
                 {% endif %}
             </span>
 
             <span class="current">
-                Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}. oldal
             </span>
 
             <span class="page-next">
                 {% if page_obj.has_next %}
                   <a
-                    href="?page={{ page_obj.next_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">next &raquo;</a>
+                    href="?page={{ page_obj.next_page_number }}&query={{ request.GET.query }}&field={{ request.GET.field }}">következő &raquo;</a>
                   {% if page_obj.next_page_number < page_obj.paginator.num_pages %}
                     <a
-                      href="?page={{ page_obj.paginator.num_pages }}&query={{ request.GET.query }}&field={{ request.GET.field }}">last &raquo;</a>
+                      href="?page={{ page_obj.paginator.num_pages }}&query={{ request.GET.query }}&field={{ request.GET.field }}">utolsó &raquo;</a>
                   {% endif %}
                 {% endif %}
             </span>

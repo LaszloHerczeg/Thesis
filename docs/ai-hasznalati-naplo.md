@@ -178,14 +178,13 @@ A jövőben vagy átdolgozom a megközelítést vagy más megoldást választok 
 - **Mit kezdtem vele:** Korábban az egy mappában szereplő txt-ben lévő fájlokat tekintette referenciának. A kényelmesebb működés érdekében most már a megadott target mappán kívül minden más mappát referenciamappának vesz és automatikusan beolvassa azok tartalmát is.
 - **Átvett tartalom:** Teljes
 
-### ÉÉÉÉ.HH.NN — [rövid cím]
+### 2026.12.02 — [Magyar nyelvű prompt generálása LLM-alapú besoroláshoz]
 
-- **Eszköz:**
-- **Kategória:** `megértés` / `ötletelés` / `kód` / `szövegezés` /
-  `fordítás` / `irodalomkutatás`
-- **Fájl:**
-- **Mit kezdtem vele:**
-- **Átvett tartalom:**
+- **Eszköz:** Haiku 5.5. High
+- **Kategória:** `szövegezés`
+- **Fájl:** 2026.12.02 / Prompt generálása
+- **Mit kezdtem vele:** Pontosabb prompt generálása az LLM-alapú besoroláshoz. A visszakérdezés funkció nincs implementálva, ezért a follow_up_questions rész csak placeholder-ként van ott. A jövőben a prompt bővítésre és inkrementálisan javításra kerül a tapasztalatok és az eredmények alapján.
+- **Átvett tartalom:** Teljes
 
 ### ÉÉÉÉ.HH.NN — [rövid cím]
 

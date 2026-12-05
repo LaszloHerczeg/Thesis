@@ -13,8 +13,8 @@ from classification.services import classify_rule, MIN_WINNING_SCORE
 FAKE_RULES = {
     "kw1": {"1": (1000, 1),},
     "kw2": {"2": (400, 2)},
-    "kw3": {"3": (500, 3),},
-    "kw0": {"0": (10, 4)},
+    "kw3": {"2": (500, 3),},
+    "kw0": {"1": (10, 4)},
 }
 
 
@@ -60,15 +60,16 @@ class ClassifyRuleTestCase(TestCase):
         # Rule for ambiguous word
         cls.rule0 = Rule.objects.create(pk=4, category=cls.category1, expression='kw0', weight=10)
 
-    @patch('classification.services.RULES', FAKE_RULES)
+    @patch("classification.services.get_rules", return_value=FAKE_RULES)
     @patch("classification.services.AMBIGUOUS", FAKE_AMBIGUOUS)
     @patch("classification.services.extract_ngrams")
-    def test_rule_category1(self, mock_extract_ngrams):
+    def test_rule_category1(self, mock_extract_ngrams, mock_get_rules):
 
         mock_extract_ngrams.return_value = FAKE_NGRAMS_1
 
-        status, classification, unresolved = classify_rule(self.case)
+        status, classification, unresolved, _ = classify_rule(self.case)
 
+        self.assertEqual(_, None)
         self.assertEqual(Case.Status.DONE, status)
         self.assertEqual(Classification.objects.count(), 1)
         self.assertCountEqual(classification.rules_applied.values_list("pk", flat=True), [self.rule1.pk, self.rule2.pk])
@@ -76,43 +77,46 @@ class ClassifyRuleTestCase(TestCase):
         self.assertEqual(classification.predicted_category.pk, self.category1.pk)
         self.assertEqual(unresolved, [])
 
-    @patch('classification.services.RULES', FAKE_RULES)
+    @patch("classification.services.get_rules", return_value=FAKE_RULES)
     @patch("classification.services.AMBIGUOUS", FAKE_AMBIGUOUS)
     @patch("classification.services.extract_ngrams")
-    def test_rule_more_information_needed(self, mock_extract_ngrams):
+    def test_rule_more_information_needed(self, mock_extract_ngrams, mock_get_rules):
 
         mock_extract_ngrams.return_value = FAKE_NGRAMS_2
 
-        status, classification, unresolved = classify_rule(self.case)
+        status, classification, unresolved, _ = classify_rule(self.case)
 
+        self.assertEqual(_, None)
         self.assertEqual(Case.Status.MORE_INFORMATION_NEEDED, status)
         self.assertEqual(Classification.objects.count(), 0)
         self.assertEqual(classification, None)
         self.assertEqual(unresolved, ["kw0"])
 
-    @patch('classification.services.RULES', FAKE_RULES)
+    @patch("classification.services.get_rules", return_value=FAKE_RULES)
     @patch("classification.services.AMBIGUOUS", FAKE_AMBIGUOUS)
     @patch("classification.services.extract_ngrams")
-    def test_rule_not_supported_min_score(self, mock_extract_ngrams):
+    def test_rule_not_supported_min_score(self, mock_extract_ngrams, mock_get_rules):
 
         mock_extract_ngrams.return_value = FAKE_NGRAMS_3
 
-        status, classification, unresolved = classify_rule(self.case)
+        status, classification, unresolved, failure_reason = classify_rule(self.case)
 
+        self.assertEqual(failure_reason, Case.FailureReason.LOW_SCORE)
         self.assertEqual(Case.Status.NOT_SUPPORTED, status)
         self.assertEqual(Classification.objects.count(), 1)
         self.assertEqual(classification.predicted_category, None)
         self.assertEqual(unresolved, [])
 
-    @patch('classification.services.RULES', FAKE_RULES)
+    @patch("classification.services.get_rules", return_value=FAKE_RULES)
     @patch("classification.services.AMBIGUOUS", FAKE_AMBIGUOUS)
     @patch("classification.services.extract_ngrams")
-    def test_rule_not_supported_small_diff(self, mock_extract_ngrams):
+    def test_rule_not_supported_small_diff(self, mock_extract_ngrams, mock_get_rules):
 
         mock_extract_ngrams.return_value = FAKE_NGRAMS_4
 
-        status, classification, unresolved = classify_rule(self.case)
+        status, classification, unresolved, failure_reason = classify_rule(self.case)
 
+        self.assertEqual(failure_reason, Case.FailureReason.NO_CLEAR_WINNER)
         self.assertEqual(Case.Status.NOT_SUPPORTED, status)
         self.assertCountEqual(classification.rules_applied.values_list("pk", flat=True), [self.rule1.pk, self.rule2.pk])
         self.assertEqual(Classification.objects.count(), 1)

@@ -2,6 +2,7 @@ import csv
 import io
 from pathlib import Path
 from typing import Any
+import math
 
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
@@ -85,6 +86,10 @@ class Command(BaseCommand):
                                  "data/filtered csv/<law_type>/ (default: step2_filtered.csv)")
         parser.add_argument("--min-docs", type=int, default=3,
                             help="Minimum number of target documents, d (default: 3)")
+        parser.add_argument("--min-doc-ratio", type=float, default=0.15,
+                            help="Minimum share of target documents, d / N_d "
+                                 "(default: 0.15). The effective threshold is "
+                                 "max(--min-docs, ceil(ratio * N_d)).")
         parser.add_argument("--min-log-ratio", type=float, default=1.0,
                             help="Minimum log_ratio (default: 1.0)")
         parser.add_argument("-y", "--yes", action="store_true",
@@ -112,8 +117,20 @@ class Command(BaseCommand):
 
         rows, delimiter = read_csv(in_path)
 
+        # Effective document threshold: proportional to the number of target
+        # documents (N_d), but never below --min-docs.
+        min_docs = options["min_docs"]
+        try:
+            n_d = int(rows[0]["N_d"])
+        except (IndexError, KeyError, TypeError, ValueError):
+            n_d = None
+            self.stderr.write("  WARNING: N_d not found in the input, "
+                              "using --min-docs only.")
+        if n_d:
+            min_docs = max(min_docs, math.ceil(options["min_doc_ratio"] * n_d))
+
         kept = []
-        word_counter = 0
+        score_sum = 0
 
         for row in rows:
             try:
@@ -123,18 +140,19 @@ class Command(BaseCommand):
             except (TypeError, ValueError):
                 self.stderr.write(f"  WARNING: skipping unreadable row: {row}")
                 continue
-            if d >= options["min_docs"] and log_ratio >= options["min_log_ratio"]:
-                kept.append((row["lemma"], total_d))
-                word_counter += total_d
+            if d >= min_docs and log_ratio >= options["min_log_ratio"]:
+                score = total_d * log_ratio
+                kept.append((row["lemma"], score))
+                score_sum += score
 
-        kept.sort(key=lambda item: (-item[1], item[0]))  # total_d descending
+        kept.sort(key=lambda item: (-item[1], item[0]))  # score descending
 
         # Normalize total_d to occurrences per PER_N_WORDS kept occurrences.
         # Keep the decimal separator consistent with the input file.
         decimal_comma = delimiter == ";"
         out_rows = []
         for lemma, total_d in kept:
-            value = f"{total_d * PER_N_WORDS / word_counter:.2f}"
+            value = f"{total_d * PER_N_WORDS / score_sum:.2f}"
             if decimal_comma:
                 value = value.replace(".", ",")
             out_rows.append((lemma, value))
@@ -147,7 +165,9 @@ class Command(BaseCommand):
         if rows:
             self.stdout.write(f"Target documents:     {rows[0].get('N_d', '?')}")
             self.stdout.write(f"Reference documents:  {rows[0].get('N_r', '?')}")
-        self.stdout.write(f"Thresholds:           d >= {options['min_docs']}, "
+        self.stdout.write(f"Thresholds:           d >= {min_docs} "
+                          f"(--min-docs {options['min_docs']}, "
+                          f"--min-doc-ratio {options['min_doc_ratio']}), "
                           f"log_ratio >= {options['min_log_ratio']}")
         self.stdout.write(f"Lemmas before filter: {len(rows)}")
         self.stdout.write(f"Lemmas after filter:  {len(kept)}")

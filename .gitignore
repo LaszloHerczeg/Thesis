@@ -9,6 +9,8 @@ kerdesek.txt
 # Django
 db.sqlite3
 db.sqlite3-journal
+db_backup.sqlite3
+db_backup.sqlite3-journal
 /media/
 /staticfiles/
 *.log

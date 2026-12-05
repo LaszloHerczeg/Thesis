@@ -185,7 +185,7 @@ ANTHROPIC_API_KEY=<ANTHROPIC_API_KEY>
 ### 4. Adatbázis és tesztadatok
 ```bash
 python manage.py migrate
-python manage.py loaddata fixtures/demo_data2.json
+python manage.py loaddata fixtures/demo2_data.json
 ```
 
 A betöltendő adatbázisban a besorolási szabályok is benne vannak.

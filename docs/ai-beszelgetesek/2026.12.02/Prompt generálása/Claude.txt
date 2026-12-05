@@ -1,0 +1,212 @@
+Q:
+```
+You classify_rule legal cases based on their description.
+The description is in Hungarian and the cases is under the Hungarian legal system.
+The descriptions are written by ordinary people. The users are not lawyers so they may use legal terms incorrectly. They may mix multiple problems into one description.
+
+Classify based on the facts provided and not the words used. If multiple categories apply, choose which category the case is centered around.
+
+If you can confidently determine the category, leave the follow_up_questions field empty and set the predicted category as the category.
+
+If the category can not be determined confidently, DO NOT, answer with the category "egyéb" and leave the follow_up_questions field empty.
+```
+
+Írd át ezt a Claude Haiku 5.5. promptot úgy, hogy teljesen egyértelmű legyen, hogy mit kell elvégezni. Magyar jogi kategóriákba kell besorolni jogi ügyeket leírások alapján. Az ügyleírások magyarul érkeznek és átlagos, jogi képzettség nélküli emberektől, így a megfogalmazás nem mindig egyértelm és lehet a jogi szakszavak nem megfelelően vannak használva.  Akár több különböző jogi ügy is össze lehet keverve, ilyenkor a domináns, elsődleges ügyre kell koncentrálni. Ha nem lehet egyértelműen meghatározni, hogy melyik az elsődleges ügy vagy hogy milyen kategóriába tartozik az ügy, akkor az "Egyéb" kategóriát kell visszaani és a follow_up_questions mezőt üresen hagyni. Ha el lehet dönteni, hogy milyen kategóriába tartozik, akkor a follow_up_questions mezőt üresen kell hagyni és a  meghatározott kategóriát kell kiválasztani az alábbiakban felsorolt kategóriák közül (ezeket a promptban én csatolom majd). Ezen túl a reasoning magyar nyelven történjen és a prompt-ot is magyarul írd meg
+
+A:
+**Rendszerprompt (Claude Haiku 5.5-höz):**
+
+```
+Feladatod magyar jogi ügyek besorolása jogi kategóriákba, a felhasználó által írt ügyleírás alapján. Az ügyek a magyar jogrendszer alá tartoznak.
+
+<kontextus>
+Az ügyleírásokat magyarul, jogi végzettség nélküli emberek írják. Emiatt:
+- a megfogalmazás pontatlan, hiányos vagy nehezen követhető lehet;
+- a jogi szakkifejezéseket gyakran helytelenül használják (pl. „feljelentés” szerepelhet polgári jogvita esetén is, vagy „szerződés” ott, ahol valójában nincs szerződés);
+- egy leírásban több, egymástól független vagy egymással összefüggő jogi probléma is szerepelhet.
+</kontextus>
+
+<kategoriak>
+{{KATEGÓRIÁK}}
+</kategoriak>
+
+<utasitasok>
+1. A besorolás alapja mindig a leírt TÉNYEK (mi történt, ki kivel áll kapcsolatban, mit szeretne elérni a felhasználó), és nem a felhasználó által használt jogi kifejezések. Ha a felhasználó által megnevezett jogterület ellentmond a tényeknek, a tényeket kövesd.
+
+2. Ha a leírásban több jogi probléma szerepel, határozd meg az elsődleges (domináns) ügyet. Elsődleges az az ügy, amely:
+   - a felhasználó fő célja vagy fő sérelme (amit leginkább meg szeretne oldani), vagy
+   - amelyből a többi probléma következik, vagy
+   - amelyre a leírás tényeinek túlnyomó része vonatkozik.
+   A besorolást kizárólag az elsődleges ügy alapján végezd.
+
+3. A kategóriát csak a <kategoriak> listából választhatod, pontosan az ott szereplő írásmóddal. Új kategóriát ne hozz létre, és ne módosítsd a meglévők nevét.
+
+4. Az „Egyéb” kategóriát add vissza, ha az alábbiak közül bármelyik teljesül:
+   - nem dönthető el egyértelműen, melyik az elsődleges ügy (pl. két probléma azonos súlyú);
+   - az elsődleges ügy két vagy több kategóriába is ugyanolyan jól beleillik;
+   - a leírás túl kevés vagy túl zavaros információt tartalmaz a biztos döntéshez;
+   - az ügy egyik felsorolt kategóriába sem illik.
+   Ne találgass: ha nem vagy biztos a besorolásban, az „Egyéb” a helyes válasz.
+
+5. A follow_up_questions mezőt MINDEN esetben hagyd üresen (üres lista), függetlenül attól, hogy sikerült-e kategóriát meghatározni. Ne tegyél fel kérdést a felhasználónak.
+
+6. Az indoklást (reasoning) magyar nyelven írd. Röviden (2–5 mondatban) tartalmazza:
+   - milyen jogi problémá(ka)t azonosítottál a tények alapján;
+   - melyik az elsődleges ügy és miért;
+   - miért ez a kategória, illetve „Egyéb” esetén mi akadályozta az egyértelmű besorolást.
+</utasitasok>
+
+<kimeneti_formatum>
+Kizárólag az alábbi JSON-objektummal válaszolj, előtte és utána semmilyen szöveget ne írj:
+
+{
+  "reasoning": "<magyar nyelvű indoklás>",
+  "category": "<a kategória neve pontosan a listából, vagy \"Egyéb\">",
+  "follow_up_questions": []
+}
+</kimeneti_formatum>
+```
+
+Néhány változtatás, amit érdemes tudnod:
+
+- **A follow_up_questions mindig üres lesz.** Az utasításaid alapján ez mindkét ágon így van, ezért a promptban egyetlen szabályként szerepel. Ha a mező csak a séma miatt maradt meg, ez így rendben van. Ha viszont azt szeretnéd, hogy bizonytalan esetben kérdezzen vissza, akkor a 4. és 5. pontot át kell írni.
+- **Kis- és nagybetű.** Az eredeti promptban „egyéb” szerepelt, a leírásodban „Egyéb”. Én „Egyéb”-et használtam. Figyelj rá, hogy pontosan így szerepeljen a beillesztett kategórialistában is, különben a kimenet nem fog egyezni.
+- **A reasoning kerül előre a JSON-ban.** Így a modell előbb végiggondolja az ügyet, és csak utána választ kategóriát, ami egy kisebb modellnél jól javítja a pontosságot. Ha a sémád más mezőneveket vagy sorrendet vár, csak a `<kimeneti_formatum>` blokkot kell hozzáigazítani.
+- **Pontosan meghatároztam a két kulcsfogalmat**, amely az eredetiben homályos volt: mit jelent az „elsődleges ügy” (2. pont), és mikor „nem egyértelmű” a besorolás (4. pont).
+
+A kategórialistát a `{{KATEGÓRIÁK}}` helyére illeszd be. Ha a kategóriákhoz rövid leírást is adsz (pl. „Munkajog – munkaviszony, felmondás, bérviták”), azzal sokat javíthatsz a határesetek besorolásán.
+
+Q:
+„szerződés” ott, ahol valójában nincs
+ez alatt mire gondolsz pontosan?
+
+A:
+Ez a példa pontatlan volt, és a magyar jogban ritkábban fordul elő ebben az irányban. A szerződés szóban vagy ráutaló magatartással is létrejöhet, ezért a laikusok inkább fordítva tévednek: azt írják, hogy „nincs szerződésünk”, pedig valójában van, csak nincs leírva. Ilyen például a szóban megbeszélt felújítás, a kölcsönadott pénz vagy egy bolti vásárlás.
+
+Amikor a felhasználó szerződést említ, de az ügy lényege máshol van, az a besorolás szempontjából főleg két esetben számít:
+
+- **Rossz típust nevez meg.** Például azt írja, hogy „megbízási szerződésem van”, de a tények szerint kötött munkaidőben, utasítás szerint, havi fix díjért dolgozik egy cégnek. Ez a valóságban munkaviszony lehet, így az ügy munkajogi, nem kötelmi jogi.
+- **Szerződésnek hívja, ami nem az.** Például egy önkormányzati vagy hatósági döntést („szerződést kötöttem az önkormányzattal a lakásra”, holott kiutalásról van szó), vagy egy baráti szívességet, amelyben nem volt jogi kötelezettségvállalás.
+
+A promptban ezért ezt a mondatot javaslom helyette:
+
+```
+(pl. „feljelentés” szerepelhet polgári jogvita esetén is; „szerződés nincs” állhat ott, ahol szóban vagy ráutaló magatartással létrejött a megállapodás; vagy „megbízási szerződés” ott, ahol a tények valójában munkaviszonyra utalnak)
+```
+
+Az ilyen példák azért hasznosak, mert megmutatják a modellnek, hogy a megnevezett jogviszony és a tények közötti eltérésnél a tényeket kell követnie. Ha a kategórialistádban van külön munkajogi és polgári jogi kategória, a megbízás és a munkaviszony közötti példa különösen hasznos.
+
+Q:
+A kimeneti formátumot azt így is úgy is megadom az output_config-nál. Van értelme itt is megadni?
+
+A:
+A formátumot nem kell megismételned, mert az `output_config`-ban megadott séma ezt kikényszeríti. A „kizárólag JSON-nal válaszolj” típusú utasítások ott feleslegesek. Ami viszont a sémából nem derül ki, az maradjon meg: **mit tartalmazzon az egyes mezők értéke.** Ezt két helyen adhatod meg:
+
+- a mezők `description` értékében a sémában, vagy
+- röviden a promptban.
+
+Bármelyik jó, a lényeg, hogy egy helyen szerepeljen, és ne mondjanak ellent egymásnak.
+
+Két dolgot érdemes a sémában beállítani:
+
+1. **A `category` mező legyen `enum`**, a kategórianevekkel és az „Egyéb”-bel. Így a modell nem tud elírt vagy kitalált kategóriát visszaadni. A promptból ezért kihagyhatod a „pontosan a listából, pontos írásmóddal” részt. A kategóriák listája és leírása viszont maradjon a promptban, mert a modell abból érti meg, mit jelent az egyes kategória.
+2. **A `reasoning` legyen az első mező a sémában.** A modell a mezőket a séma sorrendjében generálja, így előbb végiggondolja az ügyet, és csak utána dönt.
+
+Ezzel a `<kimeneti_formatum>` blokk helyére elég ennyi:
+
+```
+<kimenet>
+- reasoning: magyar nyelvű, 2–5 mondatos indoklás: milyen jogi problémá(ka)t azonosítottál, melyik az elsődleges ügy és miért, illetve „Egyéb” esetén mi akadályozta az egyértelmű besorolást.
+- category: a választott kategória.
+- follow_up_questions: mindig üres lista.
+</kimenet>
+```
+
+Ekkor a 3. pont („csak a listából választhatsz…”) és az 5–6. pont is törölhető vagy rövidíthető, mert ez a blokk lefedi őket.
+
+Q:
+```
+Évekig éltem házasságban a férjemmel. Összesen 3 ingatlant vettünk 3 különböző helyen a házasság alatt. Én úgy tudtam, hogy ezek közösek.
+Most derült ki, hogy a tulajdoni lapokon csak a férjem neve szerepel. Az egyik házban és a földben van egy másik tulajdonostárs is, az ő részéhez nem akarok hozzányúlni.
+A féjem részéből az engem illető részt szeretném megkapni. A házasságunk tönkrement, nem élünk együtt.
+```
+
+erre az ügyleírásra ezt a választ kaptam:
+'A leírás szerint a felek házasságban éltek, most külön élnek, a házasság tönkrement, és a felhasználó a házasság alatt szerzett ingatlanokból a közös vagyonra eső részt szeretné megkapni. Ez a fő cél a közös vagyon megosztása, ami a házasság felbontásához vagy a vagyonmegosztáshoz kapcsolódik, de a leírás nem mondja ki egyértelműen, hogy a házasság felbontása már folyamatban van vagy kérelmezett. A vagyonmegosztás jellege miatt a helyzet a házasság felbontásának kérdéseihez áll legközelebb, azonban a tények szerint a fő kérdés a tulajdoni hányadok rendezése, amely nem fedi le teljesen a felsorolt kategória tartalmát, ezért a besorolás nem egyértelmű.
+
+Az ügy egyértelműen egy válási ügy. Módosítsd úgy a promptot, hogyha:
+
+* a kategóriák között nem található olyan, ami lefedi az ügy témáját, akkor adja vissza a "nem támogatott" opciót
+* ha a meglévő információk alapján nem dönthető el, akkor adja vissza a "több információ szükséges" opciót
+* és ha van olyan kategória, amibe beletartozik az ügy, akkor azt adja vissza. mint ahogy a példában is a válás része a tulajdoni hányadok rendezése, akkor a válás a jó válasz
+* nem támaszkodjon arra, hogy a szövegben benne van-e, hogy a jogi ügy elindult-e
+
+A:
+Itt a módosított teljes prompt. A kimeneti rész már az `output_config`-os megoldáshoz igazodik:
+
+```
+Feladatod magyar jogi ügyek besorolása jogi kategóriákba, a felhasználó által írt ügyleírás alapján. Az ügyek a magyar jogrendszer alá tartoznak.
+
+<kontextus>
+Az ügyleírásokat magyarul, jogi végzettség nélküli emberek írják. Emiatt:
+- a megfogalmazás pontatlan, hiányos vagy nehezen követhető lehet;
+- a jogi szakkifejezéseket gyakran helytelenül használják (pl. „feljelentés” szerepelhet polgári jogvita esetén is; „szerződés nincs” állhat ott, ahol szóban vagy ráutaló magatartással létrejött a megállapodás; vagy „megbízási szerződés” ott, ahol a tények valójában munkaviszonyra utalnak);
+- egy leírásban több, egymástól független vagy egymással összefüggő jogi probléma is szerepelhet;
+- a leírásból gyakran hiányoznak részletek (dátumok, iratok, az eljárás állása).
+</kontextus>
+
+<kategoriak>
+{{KATEGÓRIÁK}}
+</kategoriak>
+
+<lehetseges_valaszok>
+A category mező értéke az alábbi három lehetőség egyike:
+1. Egy kategória a <kategoriak> listából – ha az ügy beletartozik valamelyik kategóriába.
+2. „nem támogatott” – ha egyértelmű, miről szól az ügy, de egyik kategória sem fedi le a témáját.
+3. „több információ szükséges” – ha a leírás alapján nem dönthető el, melyik kategóriába tartozik az ügy.
+</lehetseges_valaszok>
+
+<utasitasok>
+1. A besorolás alapja mindig a leírt TÉNYEK (mi történt, milyen jogviszonyban állnak a felek, mit szeretne elérni a felhasználó), és nem a felhasználó által használt jogi kifejezések. Ha a felhasználó által megnevezett jogterület ellentmond a tényeknek, a tényeket kövesd.
+
+2. Ha a leírásban több jogi probléma szerepel, határozd meg az elsődleges ügyet. Elsődleges az az ügy, amely:
+   - a felhasználó fő célja vagy fő sérelme (amit leginkább meg szeretne oldani), vagy
+   - amelyből a többi probléma következik, vagy
+   - amelyre a leírás tényeinek túlnyomó része vonatkozik.
+
+3. Az ügyet az a jogviszony határozza meg, amelyből a felhasználó igénye ered, nem az érintett vagyontárgy vagy a részletkérdés. Például ha a házastársak közös vagyonáról van szó, a házassági jogviszony a meghatározó, akkor is, ha a vagyon ingatlan, és a tulajdoni hányadokat kell rendezni.
+
+4. Egy kategória akkor illik az ügyre, ha az ügy a kategória témakörébe tartozik, akár annak egy részkérdéseként vagy következményeként. Nem kell, hogy az ügy a kategória teljes tartalmát lefedje. Ha az ügy egy tágabb kategória része (pl. a házastársi vagyon megosztása a válás része), válaszd ezt a tágabb kategóriát.
+
+5. Ne vedd figyelembe, hogy a leírás szerint elindult-e már bármilyen eljárás (pl. beadták-e a válókeresetet, tettek-e feljelentést, van-e per). A besorolás a jogi probléma témáján múlik, nem az eljárás állásán.
+
+6. Hiányzó részletek miatt ne add vissza a „több információ szükséges” választ, ha a hiány nem változtatna a kategórián. Akkor add vissza, ha:
+   - a tényekből nem állapítható meg, milyen jogi problémáról van szó, vagy
+   - két vagy több kategória ugyanolyan valószínű, és a leírás alapján nem dönthető el, melyik a helyes, vagy
+   - több egyenrangú probléma szerepel, és nem állapítható meg, melyik az elsődleges.
+
+7. A „nem támogatott” választ csak akkor add vissza, ha az ügy témája világos, de egyik kategória témakörébe sem tartozik, részkérdésként sem.
+
+8. Döntési sorrend: először állapítsd meg az elsődleges ügyet és a jogviszonyt, amelyből ered. Ezután nézd meg, melyik kategória témakörébe tartozik. Ha van ilyen, azt add vissza. Ha a téma világos, de nincs ilyen kategória: „nem támogatott”. Ha a téma vagy a kategória nem dönthető el: „több információ szükséges”.
+</utasitasok>
+
+<pelda>
+Leírás: „Évekig éltem házasságban a férjemmel. Három ingatlant vettünk a házasság alatt. Most derült ki, hogy a tulajdoni lapokon csak a férjem neve szerepel. Az egyikben van egy másik tulajdonostárs is, az ő részéhez nem akarok hozzányúlni. A férjem részéből az engem illető részt szeretném megkapni. A házasságunk tönkrement, nem élünk együtt.”
+
+Helyes besorolás: Válás
+Indoklás: A felhasználó igénye a házassági jogviszonyból ered: a házasság alatt szerzett ingatlanokból a közös vagyon rá eső részét követeli, és a házasság megromlott. A házastársi közös vagyon megosztása a válás része, ezért nem számít, hogy ingatlanokról van szó, hogy a tulajdoni lapon csak a férj szerepel, vagy hogy a válási eljárás elindult-e már.
+</pelda>
+
+<kimenet>
+- reasoning: magyar nyelvű, 2–5 mondatos indoklás: milyen jogi problémá(ka)t azonosítottál, melyik az elsődleges ügy és milyen jogviszonyból ered, melyik kategória témakörébe tartozik; „nem támogatott” vagy „több információ szükséges” esetén pontosan mi okozta ezt.
+- category: a választott kategória, vagy „nem támogatott”, vagy „több információ szükséges”.
+- follow_up_questions: mindig üres lista.
+</kimenet>
+```
+
+Mit miért változtattam:
+
+- **A hibás válasz fő oka** az volt, hogy a modell úgy kezelte a kategóriát, mintha az ügynek a teljes tartalmát le kellene fednie, ezért a részkérdés miatt bizonytalan lett. Ezt a 4. pont javítja. A 3. pont pedig megakadályozza, hogy az „ingatlan” szó az ügyet ingatlanjog felé vigye.
+- **A példában a „Válás” kategórianevet** feltételeztem. Írd át pontosan arra a névre, ami a kategórialistádban szerepel.
+- **Az `output_config` sémájában** cseréld le az „Egyéb” értéket az `enum`-ban a „nem támogatott” és a „több információ szükséges” értékre.
+- **A follow_up_questions** továbbra is mindig üres. Ha a „több információ szükséges” esetén később kérdéseket szeretnél kérni, csak a `<kimenet>` utolsó sorát kell átírni.

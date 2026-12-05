@@ -6,14 +6,13 @@ from classification.models import Rule
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 
-
 def _load_rules():
     """
     Loads rules from db into a dictionary
 
     e.g.:
     rules = {
-        "expression1": {"category1_id": (0.8, 1), "category2_id": (0.5, 2)},
+        "expression1": {"category1_id": (0.8 (weight), 1 (rule_id)), "category2_id": (0.5, 2)},
         "expression2": {"category1_id": (0.3, 3)},
     }
     """
@@ -27,7 +26,7 @@ def _load_rules():
         rules.setdefault(expression, {})[category_id] = (weight, rule_id)
     return rules
 
-@lru_cache(maxsize=1)
+@lru_cache(maxsize=None)
 def get_rules():
     return _load_rules()
 

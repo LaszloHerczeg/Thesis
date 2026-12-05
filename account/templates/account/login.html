@@ -1,20 +1,24 @@
 {% extends "base.html" %}
 
+{% block title %}
+Bejelentkezés
+{% endblock %}
+
 {% block content %}
     <h1>
-        Login
+        Bejelentkezés
     </h1>
 
 {% if form.errors %}
-    <p>Your username and password didn't match. Please try again.</p>
+    <p>A felhasználónév és a jelszó nem egyezik. Kérjük, próbálkozzon újra.</p>
 {% endif %}
 
 {% if next %}
     {% if user.is_authenticated %}
-    <p>Your account doesn't have access to this page. To proceed,
-    please log in with an account that has access.</p>
+    <p>A fiókjának nincs hozzáférése ehhez az oldalhoz. A folytatáshoz
+    kérjük, jelentkezzen be egy olyan fiókkal, amely rendelkezik hozzáféréssel.</p>
     {% else %}
-    <p>Please log in to see this page.</p>
+    <p>Az oldal megtekintéséhez kérjük, jelentkezzen be.</p>
     {% endif %}
 {% endif %}
 
@@ -31,11 +35,11 @@
 </tr>
 </table>
 
-<input type="submit" value="login">
+<input type="submit" value="Bejelentkezés">
 <input type="hidden" name="next" value="{{ next }}">
 </form>
 
 
-<p><a href="{% url 'account:password_reset' %}">Forgot password?</a></p>
+<p><a href="{% url 'account:password_reset' %}">Elfelejtette a jelszavát?</a></p>
 
 {% endblock %}

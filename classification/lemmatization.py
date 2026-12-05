@@ -1,9 +1,10 @@
 import re
 from collections import Counter
+from functools import lru_cache
 
-from django.core.management import CommandError
+from django.core.exceptions import ImproperlyConfigured
 
-from config import settings
+from django.conf import settings
 
 MAX_N = 3
 
@@ -17,16 +18,18 @@ BREAK_POS = {"PUNCT", "NUM", "SYM"}
 WORD_RE = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 DIGIT_RE = re.compile(r"\d")
 
+@lru_cache(maxsize=None)
 def load_model():
     try:
         import spacy
-    except ImportError:
-        raise CommandError("ERROR: spaCy is not installed. Run: pip install huspacy")
+    except ImportError as e:
+        raise ImproperlyConfigured("ERROR: spaCy is not installed. Run: pip install huspacy") from e
     try:
         nlp = spacy.load(settings.MODEL_NAME)
-    except OSError:
-        raise CommandError(f"ERROR: the {settings.MODEL_NAME} model is not installed.\n"
-                           f'Run: python -c "import huspacy; huspacy.download(\'{settings.MODEL_NAME}\')"')
+    except OSError as e:
+        raise ImproperlyConfigured(f"ERROR: the {settings.MODEL_NAME} model is not installed.\n"
+                           f'Run: python -c "import huspacy; huspacy.download(\'{settings.MODEL_NAME}\')"'
+       ) from e
 
     # Named entity recognition is not needed; switching it off saves time.
     unneeded = [name for name in ("ner",) if name in nlp.pipe_names]

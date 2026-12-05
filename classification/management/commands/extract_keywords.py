@@ -14,7 +14,7 @@ from classification.lemmatization import load_model, ngrams_of_runs, word_runs
 WHITESPACE_RE = re.compile(r"\s+")
 
 STEP1_COLUMNS = ["lemma", "n", "d", "N_d", "r", "N_r", "log_ratio", "total_d"]
-STEP2_COLUMNS = ["lemma", "total_d"]
+STEP2_COLUMNS = ["lemma", "score"]
 
 # Folder names under DATA_DIR
 TXT_DIR_NAME = "txt"

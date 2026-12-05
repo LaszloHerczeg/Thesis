@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 
 {% block title %}
-  Placeholder title
+  Besorolás eredménye
 {% endblock %}
 
 {% block content %}
 
 <table class="category-table">
   <tr>
-    <td class="label">Category:</td>
+    <td class="label">Kategória:</td>
     <td>{{ classification.predicted_category.name }}</td>
   </tr>
 </table>
@@ -17,58 +17,62 @@
   {% for recommendation in recommendation_list %}
   <table class="lawyer-table">
     <tr>
-      <td class="label">Name:</td>
+      <td class="label">Név:</td>
       <td>{{ recommendation.lawyer.user.get_full_name }}</td>
     </tr>
     <tr>
-      <td class="label">Specialty:</td>
+      <td class="label">Szakterület:</td>
       <td>{{ recommendation.lawyer.list_specialty }}</td>
     </tr>
     <tr>
-      <td class="label">Language:</td>
+      <td class="label">Nyelv:</td>
       <td>{{ recommendation.lawyer.list_language }}</td>
     </tr>
       <tr>
-      <td class="label">Your language preference:</td>
+      <td class="label">Kért nyelv:</td>
       <td>{{ case.list_language }}✅</td>
     </tr>
     <tr>
-      <td class="label">City:</td>
+      <td class="label">Város:</td>
       <td>{{ recommendation.lawyer.city }}</td>
     </tr>
     <tr>
-      <td class="label">Your city preference:</td>
+      <td class="label">Kért város:</td>
       <td>{{ case.city }}✅</td>
     </tr>
     <tr>
-      <td class="label">Price:</td>
+      <td class="label">Óradíj:</td>
       <td>{{ recommendation.lawyer.price }}</td>
     </tr>
+    {% if case.hourly_rate %}
+      <tr>
+        <td class="label">Kért maximális óradíj:</td>
+        <td>{{ case.hourly_rate }}✅</td>
+      </tr>
+    {% endif %}
     <tr>
-      <td class="label">Your price maximum:</td>
-      <td>{{ case.hourly_rate }}✅</td>
-    </tr>
-    <tr>
-      <td class="label">Format:</td>
-      {% if recommendation.lawyer.is_online %}
+      <td class="label">Konzultáció formája:</td>
+      {% if recommendation.lawyer.is_online and recommendation.lawyer.is_in_person %}
+        <td>Személyes/Online</td>
+      {% elif recommendation.lawyer.is_in_person %}
+        <td>Személyes</td>
+      {% elif recommendation.lawyer.is_online %}
         <td>Online</td>
-      {% else %}
-        <td>In-person</td>
       {% endif %}
     </tr>
     <tr>
-      <td class="label">Your format preference:</td>
-        <td>{{ case.format }}✅</td>
+      <td class="label">Kért konzultációs forma:</td>
+        <td>{{ case.get_format_display }}✅</td>
     </tr>
   </table>
   {% empty %}
-  <p>No lawyers found in this category.</p>
+  <p>Nem találtunk az Ön igényeinek megfelelő ügyvédet. Kérjük, adjon meg egy másik várost, vagy hagyja üresen a mezőt, és próbálkozzon újra!</p>
   {% endfor %}
 </div>
 
-{% if classification.mode == "rule_based" %}
+{% if classification.mode == "rule" %}
   {% include "case/_classification_result_rule.html" %}
-{% else %}
+{% elif classification.mode == "llm" %}
   {% include "case/_classification_result_llm.html" %}
   {% endif %}
 {% endblock %}

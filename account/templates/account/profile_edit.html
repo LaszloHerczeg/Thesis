@@ -1,7 +1,9 @@
 {% extends "base.html" %}
 
+{% block title %}Profil szerkesztése{% endblock %}
+
 {% block content %}
-<h1>Edit details</h1>
+<h1>Profil szerkesztése</h1>
 
 {% if form.non_field_errors %}
   <div class="form-errors">{{ form.non_field_errors }}</div>
@@ -28,8 +30,8 @@
   </table>
 
   <div class="form-actions">
-    <button type="submit">Save</button>
-    <a href="{% url 'account:profile' %}">Cancel</a>
+    <button type="submit">Mentés</button>
+    <a href="{% url 'account:profile' %}">Mégse</a>
   </div>
 </form>
 {% endblock %}

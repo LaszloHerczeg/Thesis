@@ -2,10 +2,10 @@
 {% load static %}
 
 {% block title %}
-  {% if is_edit %} }}
+  {% if is_edit %}
     Ügy szerkesztése
   {% else %}
-    Úgy ügy
+    Ügy beküldése
   {% endif %}
 {% endblock %}
 
@@ -17,6 +17,6 @@
 
         {{ form }}
 
-        <button type="submit">Submit</button>
+        <button type="submit">Ügy beküldése</button>
     </form>
 {%  endblock %}

@@ -1,10 +1,13 @@
 {% extends "base.html" %}
-{% load i18n %}
+
+{% block title %}
+Sikeres kijelentkezés
+{% endblock %}
 
 {% block content %}
 
-<p>{% translate "Thanks for spending some quality time with the web site today." %}</p>
+<p>Köszönjük, hogy ma időt töltött az oldalunkon.</p>
 
-<p><a href="{% url 'account:login' %}">{% translate 'Log in again' %}</a></p>
+<p><a href="{% url 'account:login' %}">Bejelentkezés</a></p>
 
 {% endblock %}

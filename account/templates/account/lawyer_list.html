@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 
-{% block title %}Lawyers{% endblock %}
+{% block title %}Ügyvédkatalógus{% endblock %}
 
 {% block content %}
-<h1>Lawyers</h1>
+<h1>Ügyvédkatalógus</h1>
 
 <p class="result-count">
-    {{ page_obj.paginator.count }} lawyer{{ page_obj.paginator.count|pluralize }}
+    {{ page_obj.paginator.count }} ügyvéd{{ page_obj.paginator.count|pluralize }}
 </p>
 
  <div class="search">
@@ -23,12 +23,13 @@
 <table class="lawyer-table" id="lawyer-list">
     <thead>
         <tr>
-            <th scope="col">Name</th>
-            <th scope="col">Specialty</th>
-            <th scope="col">Languages</th>
-            <th scope="col">City</th>
-            <th scope="col">Price</th>
-            <th scope="col">Online</th>
+            <th scope="col">Név</th>
+            <th scope="col">Szakterület</th>
+            <th scope="col">Nyelvek</th>
+            <th scope="col">Város</th>
+            <th scope="col">Ár</th>
+            <th scope="col">Személyes találkozó</th>
+            <th scope="col">Online találkozó</th>
         </tr>
     </thead>
     <tbody>
@@ -40,6 +41,7 @@
             <td><a href="{{ lawyer_url }}" tabindex="-1">{{ lawyer.list_language|default:"—" }}</a></td>
             <td><a href="{{ lawyer_url }}" tabindex="-1">{{ lawyer.city }}</a></td>
             <td><a href="{{ lawyer_url }}" tabindex="-1">{{ lawyer.price }}</a></td>
+            <td><a href="{{ lawyer_url }}" tabindex="-1">{{ lawyer.is_in_person|yesno:"Yes,No" }}</a></td>
             <td><a href="{{ lawyer_url }}" tabindex="-1">{{ lawyer.is_online|yesno:"Yes,No" }}</a></td>
         </tr>
         {% endfor %}
@@ -54,19 +56,19 @@
     <div class="step-links">
         <span class="page-prev">
             {% if page_obj.has_previous %}
-                <a href="?page=1">&laquo; first</a>
-                <a href="?page={{ page_obj.previous_page_number }}">previous</a>
+                <a href="?page=1">&laquo; első</a>
+                <a href="?page={{ page_obj.previous_page_number }}">előző</a>
             {% endif %}
         </span>
 
         <span class="current">
-            Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+            {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}. oldal
         </span>
 
         <span class="page-next">
             {% if page_obj.has_next %}
-                <a href="?page={{ page_obj.next_page_number }}">next</a>
-                <a href="?page={{ page_obj.paginator.num_pages }}">last &raquo;</a>
+                <a href="?page={{ page_obj.next_page_number }}">következő</a>
+                <a href="?page={{ page_obj.paginator.num_pages }}">utolsó &raquo;</a>
             {% endif %}
         </span>
     </div>
