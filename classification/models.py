@@ -62,3 +62,16 @@ class Classification(BaseClassification):
     def __str__(self):
         category = self.predicted_category or "none"
         return f"Case: {self.case} - Predicted category: {category} - Created at: {self.created_at}"
+
+class CaseForFollowUp(models.Model):
+    description = models.TextField()
+    category = models.ForeignKey('case.Category', on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+class FollowUp(models.Model):
+    question = models.TextField()
+    options = models.JSONField(default=list, null=True, blank=True)
+    useful_when = models.TextField(blank=True, null=True)
+    category = models.ForeignKey('case.Category', on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)

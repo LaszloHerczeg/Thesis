@@ -1,0 +1,974 @@
+--- Page 1 ---
+...
+Fővárosi Ítélőtábla
+mint másodfokú bíróság
+2.Mf.31.146/2026/11.
+A Fővárosi Ítélőtábla mint másodfokú bíróság a dr. Gombási Izabella ügyvéd (Cím8.) által
+képviselt Felperes1(Cím1)felperesnek–aPartos&NobletÜgyvédiIroda(cím9,ügyintéző:
+dr. Multas Andás ügyvéd által képviselt Alperes2 (Cím2) alperes ellen munkaviszony
+jogellenesmegszüntetésénekjogkövetkezményeiirántindultperébenaFővárosiTörvényszék
+2.M.71.025/2024/43. számú ítélete ellen az alperes által 44. sorszám alatt benyújtott
+fellebbezésfolytánmeghoztaazalábbi
+ítéletet:
+A Fővárosi Ítélőtábla az elsőfokú bíróság ítéletét részben megváltoztatja, az alperes által a
+felperesnek fizetendő kártérítés összegét 6.317.445 (hatmillió-háromszáztizenhétezer-
+négyszáznegyvenöt) forintra, a perköltség összegét 3.011.906 (hárommilliótizenegyezer-
+kilencszázhat) forint + áfa, továbbá 90.060 (kilencvenezer-hatvan) forintra, az állam részére
+fizetendő elsőfokú eljárási illeték összegét 385.047 (háromszáznyolcvanötezer-negyvenhét)
+forintra leszállítja, megállapítja, hogy a felperes terhére eső 100.063 (százezerhatvanhárom)
+forintelsőfokúeljárásiilletéketazállamviseli,egyebekbenhelybenhagyja.
+Kötelezi az alperest, hogy 15 napon belül fizessen meg a felperesnek 182.612
+(száznyolcvankétezer-hatszáztizenkét) forint + áfa, továbbá 3.040 (háromezernegyven) forint
+másodfokú perköltséget és megállapítja, hogy a fellebbezési eljárással felmerült illeték
+összegéből 513.396 (ötszáztizenháromezer-háromszázkilencvenhat) forintot az alperes,
+133.417(százharmincháromezer-négyszáztizenhét)forintotazállamvisel.   
+Azítéletellenfellebbezésneknincshelye.
+Indokolás
+Az elsőfokú bíróság döntése és az alapjául szolgáló tényállás
+
+--- Page 2 ---
+FővárosiÍtélőtábla 2
+2.Mf.31.146/2026/11
+[1]                   A Fővárosi Törvényszék a 2026. április 14-én meghozott 2.M.71.025/2024/43.
+számú ítéletével felmondás jogellenessége okán 7.985.157 forint kártérítés, 100.000 forint
+sérelemdíj és ezek késedelmi kamata, valamint 3.920.000 forint + áfa perköltség, továbbá
+478.916forintilletékmegfizetésérekötelezteazalperest.
+[2]                   Az elsőfokú ítéleti tényállás szerint a felperes 2024. június 7-től állt
+határozatlan idejű munkaviszonyban az alperessel pénzügyi asszisztens munkakörben, havi
+726.000 forint bérezéssel. Ebben az időpontban egyéb érdekelt1 is pénzügyi asszisztensi
+feladatokat látott el, viszont már felmondási idejét töltötte, távozása után az alperes
+kiszervezésthatározottel.
+[3]                   Ezt megelőzően már 2023. szeptemberétől, tanú4 alpereshez való érkezését
+követően az alperes az adminisztrációs és pénzügyi terület szervezeti átalakításának
+kidolgozásába kezdett. Célja olyan új szervezetet kialakítása volt, ahol a meghatározott
+feladatok meghatározott munkakörökhöz tartoznak, a feladatokat két területre (Accounting &
+Reporting,illetveFinance&Controlling)bontva,azátszervezéstervezeténekkialakításaután
+meghatározvaaszükségeslétszámotazújonnankialakítottpozíciókkapcsán.
+[4]                   A könyvelés és kapcsolódó tevékenységek területén az alperes már
+huzamosabb ideje szerződéses kapcsolatban állt az Csoport1tal, az cég1-vel. egyéb érdekelt1
+távozásával a pénzügyi asszisztensi feladatok egy részének e kft. részére történő átadását
+döntötte el az alperes. A kiszervezés koncepciója 2024. tavaszán került először szóba az
+alperesi vezetésnél, párhuzamosan egy átszervezéssel, a koncepció kialakítása és a folyamat
+megszervezése törvényes képviselő2 törvényes képviselő és tanú4 feladata volt. Ennek során
+tavasszal a pénzügyi asszisztensi feladatok kiszervezéséről még nem esett szó, hanem
+ellenkezőleg, mivel a felperes elődje nem beszélt angolul, ezért a pénzügyi asszisztensi
+pozícióban minőségi cserét határozott el az alperes, hosszútávra tervezve. egyéb érdekelt1
+távozását követően az cég1-hez nyolc céget érintően szervezte ki a pénzügyi asszisztensi
+feladatokat az alperes. Az átadott cégek nem kizárólag egyéb érdekelt1 feladatai közül
+kerültek ki, az átadást követően az alperes megkezdte az cég1. alkalmazottainak betanítását a
+nyilvántartásésszoftverkezeléskörében.
+[5]                   Ehhez kapcsolódóan 2024. június 18-án az óradíj tekintetében e-mailben
+egyeztetett az alperes és az cég1 Group részéről egyéb érdekelt2, aki napi három-négy aktív
+project órával számolva 8.000 forint/óra + áfa összeget jelölt meg díjigényként. tanú4
+ugyanakkor azt jelezte, hogy 6.500-6.800 forint/óra + áfa összeg mellett érné meg az
+alperesnek a kiszervezés és ilyen sávban történő megállapodás esetében hosszútávra is
+tervezhetőnek találta a kiszervezést. Ettől kezdve a kiszervezéssel összefüggésben tanú4
+folyamatosan kapcsolatban állt az cég1-vel és az alperesi alkalmazottak, köztük a felperes is
+segítségetnyújtottazcég1.alkalmazottainakabetanításhoz.
+
+--- Page 3 ---
+FővárosiÍtélőtábla 3
+2.Mf.31.146/2026/11
+[6]                   A 2024. szeptember 30-i héten az alperesi alkalmazottak nagy része jutalom-
+munka kiránduláson (workshop) vett részt külföld1ben. A felperes nem utazott velük, így az
+otthon maradt alkalmazottakkal együtt kellett az irodai feladatokat teljesítenie, amiről
+előzetesen tanú4nal egyeztetett. külföld1ben tanú4 egy megbeszélésen beszámolt a
+kiszervezés addigi eredményeiről, tapasztalatairól. Ez alapján javaslatára törvényes
+képviselő2törvényes képviselő amegbeszélésen eldöntötte, hogyakiszervezést –beleértve a
+pénzügyi asszisztensi feladatokat is – folytatni, bővíteni kell az alperes hosszútávú célja és
+stratégiája alapján. A felperes feladatainak kiszervezéséről, pozíciójának megszüntetéséről
+ekkormégnemszületettdöntés.
+[7]                   2024. október 3-án – még a Városi workshop ideje alatt – a felperes közvetlen
+felettesének,tanú1nekküldötte-mailjébenszabadságotkértoktóber7-től11-éigterjedőidőre.
+A kérést tanú4 törvényes képviselő2val és tanú2val vitatta meg és úgy értelmezték, hogy a
+Városi tartózkodás idejére vonatkozik, a helyettesítést pedig megoldani nem tudják. Ezért
+tanú4abbanállapodottmegafelperessel,hogyoktóber14-tőlmehetszabadságra.
+[8]                   A külföld1ből való visszaérkezést követően a felperes túlterheltségét,
+fáradtságát jelezte tanú4nak, ezzel összefüggésben október 9-én e-mailben összegezte a
+tapasztalataitésálláspontját.Ugyanezenahétentörvényesképviselő2éstanú4úgydöntöttek,
+hogy a felperes pozícióját megszüntetik, átszervezést végrehajtva a felperesi feladatokat
+kiszervezikazcég1.részére.
+[9]                   Az cég1. 2019. január 6-tól állt szerződéses kapcsolatban az alperessel,
+kezdetben könyvelési szolgáltatás, bevallások elkészítése, benyújtása, bérszámfejtési
+feladatok, társadalombiztosítási ügyintézés, adófolyószámlák egyeztetése, e körben
+tanácsadás, pályázati anyagok összeállítása, adatszolgáltatás tárgykörben. A megállapodást a
+felek 2024 nyarán bővítették ki a pénzügyi adminisztrációhoz tartozó feladatokkal és ennek
+kapcsán vette át az cég1. az alperestől nyolc cég adminisztrációs feladatának ellátását. A
+megállapodást aszerződőfelek2024.november4-énmódosítottákazzal,hogyoktóber21-től
+kezdődően a pénzügyi adminisztrációhoz tartozó feladatok tekintetében bővül a megbízás
+tárgya. A felperes által ellátott feladatokat teljes egészében átadták ezzel az cég1-nek. Ennek
+előkészítését tanú42024.október10-énkezdtemege-mailbenéstelefonon,majdoktóber17-
+én az cég1. képviselője azt írta tanú4nak: „Egy kicsit gyorsabban történnek az akciók, mint
+terveztük, kérlek az elkövetkezendő három-négy hetet kezeljük átmeneti időszaknak.” Az e-
+mailben történő egyeztetéseket követően 2024. október 19-én írták alá a felek a felperes
+pozíciójához tartozó feladatokra vonatkozó megállapodást, az ezt követő hétfői napon,
+október21-énpedigaszabadságrólvisszaérkezőfelperesselfelmondástközöltazalperes.
+[10]               Az intézkedés indokolása szerint a munkáltatónál átszervezésre került sor,
+amelyérintette afelperesmunkakörétis,megszüntetveazt,mivelafeladatait külsőgazdasági
+szereplőrészéreszervezteki.
+
+--- Page 4 ---
+FővárosiÍtélőtábla 4
+2.Mf.31.146/2026/11
+[11]               A felmondást törvényes képviselő2 az irodájában közölte a felperessel, tanú3
+HR tanácsadó jelenlétében. Ezt követően mindketten az asztaláig kísérték a felperest,
+időközben megérkezett tanú1 is, akinek a munkaállomása a felperes asztala mellett volt. A
+felperest felszólították a tulajdonában lévő munkaeszközök átadására tanú1 részére. Ezt
+követően a felperes elkezdte összepakolni az asztalán található holmijait, amit megszakított
+azzal, hogy egy külön helyiségbe kiment telefonálni, közben az ajtót magára csukta.
+törvényes képviselő2 bekopogott és benyitott, az óráját mutatva jelezte a felperesnek, hogy
+siessen. Ekkor a felperes megpróbálta visszacsukni belülről az ajtót, amit törvényes
+képviselő2 nem engedett, de végül hátrébb lépett és az ajtó visszacsukódott. A felperes hét
+perc telefonbeszélgetést követően jött ki a helyiségből, ezután mindannyian visszatértek a
+felperes asztalához, aki befejezte a pakolást, majd elindult a mosdó irányába. A három
+alperesi munkavállaló félútig kísérte őt, majd a mosdó ajtajától két méterre megálltak. A
+felperes bement a mosdóba, összeszedte a bent lévő holmiját és azzal együtt kijött, majd
+mindannyianazajtóhozkísértékéselköszöntektőle.
+[12]               Az elsőfokú bíróság a kereseti kérelmet megalapozottnak találta, melyben a
+felperes a munkaviszonya megszüntetésének jogellenességét visszaélésszerű alperesi
+joggyakorlás okán állította. Arra hivatkozott, hogy a felmondásra valójában nem a
+kiszervezés, hanem amiatt került sor,hogy 2024. október 3-án szabadságot kért és október 9-
+én e-mailben túlzott munkateherre vonatkozó bejelentést tett. Érvelése szerint a kiszervezési
+folyamat egyik szakaszában sem született konkrét döntés a státuszának megszüntetéséről. A
+sérelemdíj iránti igényét arra alapította, hogy a felmondás közlését követően az alperesi
+munkavállalók az általuk tanúsított magatartással megsértették emberi méltóságához fűződő
+jogát, amikor magán telefonbeszélgetését szándékosan megzavarták, a mellékhelyiségig
+követték. A három munkavállaló folyamatos jelenléte aránytalan beavatkozás volt a
+magánautonómiájába, amit semmilyen munkáltatói érdek nem ellensúlyozott. Az eljárás a
+munkahelyi kollektíva nyilvánossága előtt történt és alkalmas volt arra, hogy személyét
+negatív színben tüntesse fel. Az alperes a kereset elutasítását kérte, mivel a jogviszony
+megszüntetése egy kiszervezési folyamat része volt, amely már 2023. szeptemberében
+elkezdődött és több lépcsőben valósult meg. Álláspontja szerint sérelemdíjra sem jogosult a
+felperes, mivel a felmondással összefüggésben indokolt volt a felperes pakolásának a
+felügyelete és annak megakadályozása, hogy a számítógépről, a munkahelyről jogosulatlanul
+adatotnevihessenki,amunkáltatóeszközeitvisszaszolgáltassa.
+[13]              Azelsőfokúbíróságadöntésétamunkaviszonymegszüntetéséhezkapcsolódóan
+a munka törvénykönyvről szóló 2012. évi I. törvény (továbbiakban: Mt.) 7. § (1) – (3)
+bekezdésére, 82. § (1) bekezdésére, 172. § (1) bekezdésére, valamint a joggal való visszaélés
+tilalmának megsértésével kapcsolatos munkaügyi perekben felmerült egyes kérdésekről szóló
+5/2017. (XI. 28.) KMK véleményre, a sérelemdíjjal összefüggésben az Mt. 166. § (1) – (2)
+bekezdésére, 167. § (1) – (2) bekezdésére, valamint a 9. § (1) bekezdése alapján
+alkalmazandó a Polgári Törvénykönyvről szóló 2013. évi V. törvény (továbbiakban: Ptk.)
+2:42.§(1)–(2)bekezdésére,2:52.§(1)–(3)bekezdésérealapította.
+
+--- Page 5 ---
+FővárosiÍtélőtábla 5
+2.Mf.31.146/2026/11
+[14]               Rögzítette, a felperes a keresetében azt nem vitatta, hogy munkaköri feladatai
+átszervezés miatt a munkáltatónál megszűntek, azonban állította, hogy formálisan a
+felmondás jogszerűnek látszik, azonban e jog gyakorlása során joggal való visszaélés történt,
+és retorzióként szüntette meg a munkaviszonyát az alperes. Az alperes terhe és érdeke volt
+annak bizonyítása, hogy a felmondás nem a felperes szabadságkérésével és a munkateherre
+vonatkozó e-mailjével állt okozati összefüggésben, hanem az átszervezéssel, mint a
+felmondásban megjelölt indokkal.Ennek bizonyításához adöntésben résztvevők motivációját
+vizsgálta.
+[15]               Megállapította, hogy tanú4 tanú elfogulatlannak nem minősült, mivel a per
+anyagának összeállításában, a beadványok készítésében maga is részt vett, ezért vallomását
+csak annyiban vette figyelembe, amennyiben egyezett egyéb bizonyítékokkal. Vizsgálta az
+átszervezésre, annak három szakaszára vonatkozó alperesi érvelést, és az alperes
+álláspontjával szemben úgy foglalt állást, külföld1ben egy stratégiai döntés született a
+pénzügyi asszisztensi feladatokra, de az a felperes jogviszonyának megszüntetésére még nem
+vonatkozott. A felperes jogviszonyát az alperes 2024. október 21-én szüntette meg, ezért az
+ehhezkapcsolódódöntéshozataltkellettvizsgálnia.
+[16]               Ekörben értékelte törvényes képviselő2 törvényes képviselő személyes
+meghallgatása, tanú1éstanú3tanúk vallomása soránelhangzottakat ésazokbólazt állapította
+meg, hogy a felperes munkaviszonyának megszüntetésére vonatkozó döntéssel a felperes
+szabadságkérése állt közvetlen okozati összefüggésben. Ezt megelőzően nem volt olyan
+körülmény, ami rákényszerítette volna a munkáltatót korábban, hogy a felperes feladatait
+kiszervezze. Maga a döntéshozó, törvényes képviselő2 nyilatkozott úgy, hogy a felperes
+szabadságkérésének tartalmában működési kockázat volt. Rámutatott, hogy a munkáltatót
+nem érheti váratlanul a munkavállaló szabadság kérése, mert arra és a betegség miatti
+távollétreisfelkellkészülniehelyettesítésigyakorlatkialakításával.
+[17]               Hangsúlyozta, a Városi döntés során még nem volt szó a döntés időzítéséről,
+nem merült fel annak sürgőssége, csak a szabadságkérő e-mailt követően. külföld1ből
+hazatérve mindössze öt nap alatt szervezte meg a kiszervezést az alperes és azonnal, október
+19-énszerződöttisráazcég1-vel.Azalperesnemtudottmásindokotadniafolyamatra,mint
+hogy a felperes szabadságkérésekor szembesült az ebből adódó működési kockázattal, amit
+gyorsan és hosszútávon kellett megoldani. Az átvevő maga is úgy nyilatkozott, hogy
+gyorsabban történtek a dolgok, mint hogy azt tervezték, ezért a következő három-négy hetet
+átmenetiidőszakkéntkértekezelni.
+[18]               Ekörben megjegyezte, hogy az ügyvezető és a tanúk is helytelenül értelmezték
+külföld1ben úgy,hogya felperes távollétük alatt kíván szabadságra menni, a felperes ugyanis
+ahazaérkezéstkövetőhétrekérteaszabadságotésamunkáltatókéréséremégeztisegyhéttel
+elhalasztották.
+
+--- Page 6 ---
+FővárosiÍtélőtábla 6
+2.Mf.31.146/2026/11
+[19]               Figyelembe vette, hogy a felperes szabadsága és a felmentési idő alatt is a
+munkáltató nem csak a helyettesítést oldotta meg, hanem párhuzamosan megkezdte az cég1.
+betanításátis.Ebbőlkövetkezőenmégapluszfeladatokteljesítéseismegoldhatóvolt,mindez
+szintén azt támasztotta alá, hogy a felperes jogviszonyának 2024. október 21-i megszüntetése
+aszabadságkérésévelálltokozatiösszefüggésben,nemafelmondásbanfoglaltakkal.
+[20]               Az összegszerűség körében nem találta bizonyítottnak, hogy a felperes nem tett
+eleget a kárenyhítési kötelezettségének, amelynek igazolása a munkaviszony jogellenes
+megszüntetése jogkövetkezményei egyes kérdéseiről szóló 6/2016. (XI. 28.) KMK vélemény
+alapján az alperes terhe lett volna. Megállapította, a felperes úgy járt el, ahogy az az adott
+helyzetben általában elvárható volt. Igazolta, hogy legalább két pozícióra kiválasztották, az
+Hivatal1nek ajánlatát el is fogadta. Mivel a nagykövetség állt el az állásajánlattól, nem volt
+felróható a felperes számára, hogy ezt megelőzően már lemondta az cég2 ajánlatát és emiatt
+mégis munka nélkül maradt. Mindezek alapján a felmondás jogának gyakorlása során az
+alperes joggal való visszaélését állapította meg, és a megtérült jövedelem levonásba
+helyezésévelakeresettelegyezőmértékbenkártérítésmegfizetésérekötelezteazalperest.
+[21]              Asérelemdíjkörébenrögzítette,afelperesérdekeésterhevoltbizonyítani,hogy
+a kereseti tényelőadás szerinti sérelmet okozó magatartások megvalósították a személyiségi
+jogsértéstésaztazalperesalkalmazásábanállószemélyekkövettékel.
+[22]               Megállapította, a felmondás napján történt eseménysort a felek egyezően adták
+elő. Azt, hogy miért kísérték ennyien a felperest, miért volt jelen három alperesi
+munkavállaló,azalperesadekvátmagyarázattaligazolninemtudta.Amagánjellegűlevelezés
+védett adatnak minősült, így a számítógépen végzett esetleges tevékenységet jogszerűen
+ebben a helyzetben nem tudta volna személyesen ellenőrizni a munkáltató. A jogosulatlan
+letöltést, adatvesztést elektronikus úton ellenőrizheti a munkáltató, így nem volt indokolt a
+személyesjelenlét,illetvemegfigyelésaperbeliesetben.
+[23]               törvényes képviselő2 telefonálás során tanúsított magatartására sem adott
+adekvát magyarázatot az alperes és nem igazolta, hogy miért nem engedte az ajtót
+visszacsukni a törvényes képviselő ahhoz, hogy a felperes egyedül telefonálhasson. Ekkor
+ugyanis a felperes nem a munkaköri feladatait teljesítette, így nem is volt köteles a
+munkáltatóérdekkörébenemesőeseményrőlbeszámolni.
+[24]              Afelekközöttazsemvoltvitatott,hogyafelperestamosdóigfélútonelkísérték
+a munkáltató képviselői, köztük tanú1 is jelen volt, a mosdóból a felperes személyes holmit
+hozott ki, de a munkáltató működése, vagyoni biztonsága szempontjából a kíséret nem volt
+indokolt. Mindezekre figyelemmel megállapította, hogy e magatartások sértették a felperes
+emberi méltóságát, megalázó bánásmódot eredményeztek a felperes emberi és női mivoltára
+tekintettel. A perbeli események a felperes akaratán kívül bekövetkezett indokolatlan külső
+beavatkozások voltak, amelyek az adott helyzetben a csomagolást, telefonálást, az irodában
+
+--- Page 7 ---
+FővárosiÍtélőtábla 7
+2.Mf.31.146/2026/11
+mosdóban való közlekedést felperes döntéseit cselekvési lehetőségeit megzavarták, az
+összepakolást, az eszközök visszaadását, a magántelefon beszélgetést csak ennek hatásaival
+megküzdve, ennek súlya alatt tudta megtenni. Az alperes vagyoni és üzleti biztonsága
+szempontjából is indokolatlan volt három személy folyamatos jelenléte, ezért az alperes
+eljárásának jogellenességet megállapította. Mivel a munkáltató nem mentette ki magát a
+felelősség alól, így a felperes által megalapozott, csekély mértékűnek tekinthető 100.000
+forint összegű sérelemdíj megfizetésére kötelezte az alperest. Úgy foglalt állást, hogy az
+alperes jogsértő magatartásai közül már önmagában egy is indokolttá tette a kereseti
+kérelemben megjelölt összegben való kötelezést. A késedelmi kamatról a keresettel egyező
+időponttól határozott a Ptk. 6:48. § (1) bekezdése szerint, mivel annak mértékét, kezdő
+időpontját az alperes nem vitatta. Rögzítette a bizonyítási indítványok mellőzésével
+kapcsolatosindokokatis.
+Az alperes fellebbezése
+[25]               Az alperes elsődlegesen az elsőfokú ítélet megváltoztatásával a kereset
+elutasítását,másodlagosanamarasztalásiösszegnek6.317.445forintravalóleszállításátkérte,
+első-ésmásodfokúperköltségigényérvényesítésemellett.
+[26]               Előadta, az elsőfokú bíróság a felmondás jogellenességének vizsgálata körében
+amegállapítotttényekbőltévesjogikövetkeztetéseketvontle,illetveazokatnemmegfelelően
+minősítette.Hangsúlyozta,hogyapénzügyiadminisztratívterületnemazalaptevékenységébe
+tartozik, hanem kifejezetten támogató jellegű, akár külső szolgáltató részéről is ellátható, de
+működése szempontjából kiemelkedően fontos és kritikus funkció. Az évek során
+alaptevékenysége folyamatosan bővült, így az ezt támogató pénzügyi adminisztratív területen
+isegyretöbbfeladatjelentkezett.
+[27]              Arraazelsőfokúbíróságisutalt,hogyazadminisztratívfeladatoktekintetébena
+vezetőség részéről a kiszervezés egy hosszabb távú stratégiai gondolkodás részét képezte.
+Ebben elsődleges szerepet játszott, hogy a könyvelési feladatok ellátásával kapcsolatban az
+cég1-vel2019óta sikeresaz együttműködése. Másrészről apénzügyi adminisztratív funkciók
+belső ellátásának nehézségei merültek fel, mivel a feladatok mennyisége – bár folyamatosan
+változó volt – de két munkavállaló számára nem jelentett elegendő feladatot. Egy
+munkavállaló foglalkoztatásával a tevékenység ellátása viszont problémákat generált, ami a
+cég működésében iskomolyzavart jelenthetett (távollét miatti helyettesíthetőség, fluktuáció).
+A kiszervezéssel kapcsolatos koncepciót az is megalapozta, hogy a könyvelés és pénzügyi
+iktatási feladatok kiszervezése hatékonyabb működést tett lehetővé hosszabb távon, mivel e
+feladatokakülsőszolgáltatóalaptevékenységéheztartoztak.
+[28]               Az elsőfokú bíróság megállapította, hogy a pénzügyi adminisztrációs
+feladatokat is ellátó egyéb érdekelt1 felmondását követően döntött úgy a munkáltató, hogy a
+kiszervezési koncepció megvalósításának első fázisaként nyolc cég tekintetében szervezi ki a
+
+--- Page 8 ---
+FővárosiÍtélőtábla 8
+2.Mf.31.146/2026/11
+pénzügyi asszisztensi feladatokat. Ezt alátámasztja a 2024. június 18-i e-mail váltás tanú4 és
+az cég1. ügyvezetője között. E fázisban a munkafolyamatok átadásán és az együttműködés
+gördülékennyé tételén volt a hangsúly, hogy az esetleges későbbi tényleges kiszervezés
+könnyebben megvalósítható legyen. Mindaddig ugyanis nem tudott felelősen dönteni a
+kiszervezés teljes körű implementálásáról, amíg nem győződött meg az első fázis gyakorlati
+sikerességéről és a teljes folyamat időigényéről sem volt teljes képe a munkáltatónak. Ezért
+döntött úgy 2024 nyarán, hogy a pénzügyi asszisztensi pozíció vonatkozásában toborzást
+indít, és létesített munkaviszonyt a felperessel, ettől eltérő eljárás, a pénzügyi adminisztratív
+feladatok teljes kiszervezésének egy lépésben történő megvalósítása jelentős működési
+kockázattaljártvolna.
+[29]               A döntéshozók a kiszervezés első lépésének folyamatát, a megvalósítás
+tapasztalatait végig nyomon követék, egyeztetéseket, workshop-okat tartottak, amit
+alátámaszt tanú1 tanúvallomása a 2024 nyara és októbere közötti egyeztetések
+gyakoriságáról. A 2024. szeptember 30-i héten a Városi workshop-on a részleges kiszervezés
+és az cég1-vel való együttműködés kiértékelésére sor került. A workshop-on az addigi
+tapasztalatok alapján döntöttek arról, hogy a teljes kiszervezés megvalósítását tartják
+hosszútávon, stratégiai és működési szempontból megfelelőnek. tanú4, tanú3, tanú1 tanúk
+egybehangzóan mondták el, hogy külföld1ben stratégiai döntés született a pénzügyi
+asszisztensi feladatokra vonatkozóan is a teljes kiszervezés megvalósításáról. A pontos
+időbeli ütemezésre azonban értelemszerűen nem lehetett még döntést hozni, mert az operatív
+megvalósítási részleteket és azok időigényét szükségszerűen egyeztetni kellett a külső
+szolgáltatóval.
+[30]               A kiszervezési koncepció megvalósításának tényleges időzítésében, az operatív
+megvalósítás ütemezésében szerepet játszott az is, hogy a felperes, mint a pénzügyi
+adminisztratív feladatokat ellátó egyetlen belsős munkavállaló sürgősen szabadságot kért
+2024. október 3-án. E kérés rávilágított arra a helyzetre, hogy az egy munkavállalóra épülő
+belső működési modell kockázatot jelenthet a cég működésében, a pénzügyi adminisztratív
+feladatokellátásában.egyébérdekelt1távozásáigilyennehézségnemmerültfel,eztkövetően
+viszont a helyettesítés tanú2 és tanú1 munkavállalókra hárult, ami nem minősülhetett
+hatékonymegoldásnakésezszemélyekpozíciójamiattrövidtávonfennakadásokatisokozott
+volna.
+[31]              Akiszervezésmegvalósításárólszólódöntésmeghozatalátkövetőentanú42024.
+október 8-án egyeztetett törvényes képviselő2val a folyamatok pontos időzítéséről. Egyben
+telefonon és e-mailen is jelezte az cég1. ügyvezetője felé, hogy „tovább menne” az alperes a
+kiszervezéssel,ésegyeztettekamegvalósításidőigényéről,aszükségeskapacitásokról.Amint
+az ütemezés tisztázódott és a külső cég jelezte, hogy a kapacitásokat biztosítani tudja, az
+alperesi vezetőség közölte a HR menedzserrel a felperes munkaviszonyának a
+megszüntetésére irányuló döntést. Mindezt tanú3 tanúvallomása is megerősítette, miszerint a
+felperes pozíciójának megszüntetése „Város után kb. 1-2 héttel konkretizálódott.” Egyben a
+tanú azt is igazolta, hogy a Városi workshop-on a kiszervezés teljes körű megvalósításáról
+született döntés. A felperes munkakörének megszüntetése időpontja tekintetében a fő
+szemponttehátazvolt,hogyaszolgáltatóaszükségeshumánerőforrástbetudjavonni.
+
+--- Page 9 ---
+FővárosiÍtélőtábla 9
+2.Mf.31.146/2026/11
+[32]                A kiszervezés teljes körű megvalósításának operatív folyamata – a Városi
+döntést megalapozó várakozásoknak megfelelően – nem igényelt hosszú időt, tekintettel a
+korábbi folyamatokra. A külső cég valamennyi felperesi feladatot átvette, így a felperes
+munkaköre és ezáltal munkaviszonya megszüntetésre került. A munkáltató nem hozott létre
+más, a felpereséhez hasonló munkakört a felmondás közlése óta. A kiszervezéssel a
+munkaszervezési szempontoknak és üzleti megfontolásoknak is megfelelő és állandó,
+hosszútávonfenntarthatómegoldásszületett.
+[33]               A felmondás közlésének körülményeit a felperes saját narratívája mentén és
+szubjektív megélése alapján, a tényekkel ellentétes módon tüntette fel, a tényállást az
+elsőfokú ítélet is eszerint rögzítette. A törvényes képviselő személyes előadása és a tanúk
+vallomása megerősítette, hogy a munkáltató a felmondás közlését tudatosan minél szűkebb
+körre igyekezett korlátozni, a jelenlévő személyek a 17 fős munkahelyi létszám töredékét
+tették ki, az átadásban közvetlenül nem érintett munkavállalóknak semmilyen tudomása nem
+voltaz eseményről. Emellett törvényes képviselő2érdeklő jelleggel ésjószándékkal kopogott
+be abba a helyiségbe, ahol a felperes telefonált és a segítségét ajánlotta fel, amit a felperes is
+megerősített. Az elköszönés során az irodaajtóhoz történő kíséret idején ugyancsak
+felajánlottákafelperesszámáraasegítségüket.
+[34]               Az elsőfokú bíróság a polgári perrendtartásról szóló 2016. évi CXXX. törvény
+(a továbbiakban: Pp.) 371. § (1) bekezdés d) pontjába ütközően állapította meg a joggal való
+visszaélést. A tényállási elemek ugyanis azt mutatják, hogy a munkáltató számára a pénzügyi
+adminisztratív terület megfelelő működése kiemelt fontoságú volt, és a kiszervezést egy
+szakmailag megalapozott hosszútávú döntéshozatali folyamat előzte meg. Azt az elsőfokú
+bíróságismegállapította,hogyakiszervezésvalóbanegyfolyamatvoltazalperesnél.
+[35]               Ugyanakkor az elsőfokú bíróság álláspontjával szemben a Városi workshop
+ideje alatt meghozott, teljeskörű, pénzügyileg és munkaszervezési szempontból is
+megalapozott döntést kell a per eldöntése szempontjából figyelembe venni. Ez már a felperes
+általellátottfeladatokkiszervezésére vonatkozóérdemi(stratégiai)döntésnekminősül,amely
+szükségszerűeneredményezteafelperesmunkakörénekmegszüntetését.Ezaztjelenti,hogya
+felperes munkakörét érintő kiszervezés a lényegét tekintve a felperes szabadságkérését
+megelőzően már eldöntött volt, a későbbi operatív folyamatok kizárólag a felmondás
+közlésénekidőzítésétérintették.
+[36]               A döntés érdemi jellegét nem befolyásolta, hogy a Városi workshop-on a
+kiszervezés konkrét végrehajtási időpontját még nem határozták meg. Az elsőfokú ítéletben
+rögzítettekkelszembenegyébkéntsemötnapalattszerveztemegakiszervezéstamunkáltató,
+ami életszerűtlen és kockázatos is lett volna, hanem a 2024 júniusában megkezdett részleges
+kiszervezés gyakorlati tapasztalatait felhasználva a külső céggel történő egyeztetési
+folyamatot követően. A joggal való visszaélés körében elsődlegesen az a körülmény
+értékelendő, hogy a stratégiai koncepció alapján végbement egy döntéshozatali folyamat,
+
+--- Page 10 ---
+FővárosiÍtélőtábla 10
+2.Mf.31.146/2026/11
+ennek eredményeként a Városi workshop-on végleges döntést hozott a kiszervezésről, és
+teljeskörűen kiszervezte a pénzügyi adminisztratív feladatkört, amit a tanúk vallomása
+alátámasztott. A munkaviszony felmondással történő megszüntetése körében az indok
+vizsgálatakor az alperesi cég működésének szempontjait kell figyelembe venni, nem pedig a
+felperesszabadságkérését.
+[37]              Azelsőfokúítéletben stratégiaidöntéskéntmegjelöltVárosidöntésmegszületett
+azelőtt,hogyafelperesszabadságotkértvolna,ígyegyértelmű, hogyakiszervezést kizárólag
+munkaszervezési, azaz működéssel összefüggő okból határozta el. Azt a felperes is elismerte,
+hogy a kiszervezés tárgyában döntés született külföld1ben, ezért nem foghat helyt olyan
+érvelés miszerint a felperes felvetéseihez kötődő, azokból eredő jogos érdekeinek
+csorbítására, érdekérvényesítési lehetőségeinek korlátozására, zaklatására,
+véleménynyilvánításának elfojtására irányuló, illetve ehhez vezető döntést hozott volna. A
+pénzügyi, adminisztratív terület megfelelő működése kiemelt szempont volt, így stratégiai
+gondolkodás tárgyát képezte e kérdéskör.Jogszerűen volt értékelhető üzletviteli és működési
+szempontból, hogy egy feladatkör ellátásában szabadság vagy betegség miatti távollét milyen
+működési kockázatot hordoz magában. E szempontok értékelése független volt a felperes
+személyétől. Nem a szabadságkérés indukálta a felmondást, hanem az a kiszervezési
+döntésbőleredőszükségszerűségvolt.
+[38]               Hangsúlyozta, nem a Városi workshop alatti időszakot érintő kérésként
+tekintették a felperes szabadság kérelmét, hiszen az 2024. október 3-án, csütörtökön érkezett,
+és egy hét időtartamra vonatkozott, a workshopból pedig egy munkanap volt hátra. Bár a
+felperes az Mt. 122. § (2) bekezdése szerinti 15 napos előzetes bejelentési kötelezettségének
+nem tett eleget, a munkáltató megegyezett vele abban, hogy a szabadságát az október 7-i
+helyettegyhéttelelhalasztjaazoktóber14-ihétre.Aszabadságkérésselkapcsolatosprobléma
+akut megoldásának ténye, annak kiadásáról való egyeztetés egyértelműen azt jelzi, hogy nem
+a szabadságkérés állt a munkaviszony megszüntetésének hátterében. A munkáltató
+kommunikációja mindvégig együttműködő volt, ugyanakkor nyilvánvalóvá vált, hogy a
+workshop-on a szabadságkérést megelőzően meghozott kiszervezési döntés operatív
+végrehajtásátavisszatéréstkövetőenmegkellkezdeni.
+[39]               A munkaszervezési okból végrehajtott, munkakör megszüntetésével járó
+kiszervezés képezte a munkaviszony megszüntetésének kizárólagos indokát. Önmagában az,
+hogy a szabadságkérés a kiszervezési döntés végrehajtásának időzítésében szerepet játszott,
+nem valósít meg joggal való visszaélést. Emellett megjegyezte, hogy a szabadságkérés
+„sztrájk” jellegű motivációja, a munkáltató részéről ilyenként való értékelés a perben nem
+nyertbizonyítást.
+[40]               Az 5/2017. (XI. 28.) KMK véleményre utalva hangsúlyozta, a joggal való
+visszaélés tilalmának alapelve a jóhiszeműség és tisztesség elvéhez képest speciálisabb,
+többlettényállási elemek fennállása szükséges. A perbeli esetben ilyen nem volt
+megállapítható. Az a körülmény,hogy a munkaviszony megszüntetését a munkáltató részéről
+
+--- Page 11 ---
+FővárosiÍtélőtábla 11
+2.Mf.31.146/2026/11
+a felperes szabadságkérése motiválta volna, nem nyert igazolást. Ellenben a felmondás
+okszerűségétbizonyította,ahogyazis,hogyafelmondásjogátrendeltetésszerűengyakorolta.
+[41]               Az, hogy az elsőfokú ítéletben általános jellegű megállapítás szerepel a
+helyettesítési gyakorlat megoldására vonatkozó munkáltatói kötelezettségről, azt mutatja,
+hogy az elsőfokú bíróság által is elismerten adódhat a munkáltató működésében a
+munkavállalók távolléte esetén működési kockázat, amelyet szükséges valamilyen módon
+kezelni. Az erre vonatkozó döntés nem tekinthető joggal való visszaélésnek, hiszen a
+munkáltatóműködésévelösszefüggőokmiattmerültfelazátszervezésszükségessége.
+[42]               Teljeskörűen vitatta tanú4 tanú elfogultságára vonatkozó elsőfokú ítéleti
+megállapítást. tanú4 törvényes képviselő2 ügyvezetővel pénzügyi és adminisztrációs
+vezetőként folyamatosan egyeztetett és együtt hozták meg a stratégiai és koncepcionális
+döntéseket. tanú4 a kiszervezési folyamat előkészítésében és megvalósításában is
+kulcsfontosságú szerepet játszott, annak részleteit teljeskörűen ismerte. Vallomását a hamis
+tanúzás büntetőjogi következményeire történő figyelmeztetés és igazmondási kötelezettségre
+történő felhívás után tette meg, nyilatkozata egybehangzott a többi tanú vallomásában
+foglaltakkal.Objektivitása,elfogulatlanságaavallomásaalapjánsemkérdőjelezhetőmeg.
+[43]               Az elmaradt jövedelemre vonatkozó döntés sem felel meg a vonatkozó
+jogszabályoknak, az elsőfokú bírósághibás számítási összeget vett alapjául a marasztaláshoz.
+Az elsőfokú eljárásban már előadta, hogy a felperes számítása téves, mivel a munkaviszony
+2024.június7.ésnovember 20.napjaközött álltfenn,öthónap14napidőtartamban ésez az
+irányadó a felperes által figyelembe vett öt hónap helyett. Emellett az Mt. 169. § (1)
+bekezdésére és 125. §-ára utalással hangsúlyozta, a felperes esetében hat nap szabadságot
+pénzbenmegváltott198.000forintösszegben,ekifizetésugyanakkornemtekinthetőelmaradt
+munkabérnek, vagy rendszeres juttatásnak, így azt az átlagjövedelem számítása
+szempontjából figyelmen kívül kell hagyni. Ezért a 2024. június 7. és 2024. november 20.
+közötti időszakra kifizetett összeget 3.913.800 forintban kell meghatározni, annak 5,45-el
+történő elosztása alapján a havi átlagjövedelem összege 718.128 forintot tesz ki, így az
+elmaradtjövedelemösszegehelyesen6.317.445forint.
+[44]               A sérelemdíj iránti igény ugyancsak megalapozatlan. A felperes nem tudta
+megfelelő módon alátámasztani az általa állított személyiségi jogsértést, az őt ért nem
+vagyoni sérelmet. A felperes álláspontjával szemben a munkaviszony megszüntetésével
+kapcsolatos eljárás és a felmondás is megfelelt a munkáltatói joggyakorlásra irányadó
+általános magatartási követelményeknek és nem okozott az ilyen esetben általában
+tapasztalható stressznél nagyobb fokú érzelmi megterhelést. A Kúria a Pfv.20.244/2023/5.
+számú döntése irányadó, amely szerint az egyén szubjektív értékítéletének, érzelmi
+beállítottságának vagy esetleges érzékenységének a megsértése nem feltétlenül jelenti az
+illető emberi méltóságának megsértését. törvényes képviselő2 és tanú3 egyezően adta elő,
+hogy a felmondás közlésére olyan időpontot választottak, hogy minél kevesebb ember legyen
+az irodában. Továbbá az üzleti titok a bizalmas pénzügyi információk megtartásának
+érdekében az alperesnél megszokott általános protokollt alkalmazta. Az eljáró személyek az
+
+--- Page 12 ---
+FővárosiÍtélőtábla 12
+2.Mf.31.146/2026/11
+ilyen helyzethez illő és az emberi méltóságot semmilyen módon nem sértő magatartást
+tanúsítottak úgy, hogy közben a munkáltató vagyonának biztonságát tartották szem előtt. A
+perben nem merült fel semmilyen adat vagy körülmény, ami arra utalna, hogy a felperes a
+magánjellegű adatait kívánta volna letölteni a munkahelyi eszközökről. Így az elsőfokú
+ítéletet e körben tett megállapításai pusztán hipotetikus feltételezésnek tekinthetőek, a
+munkáltatómagatartásakörébennemértékelhetőszempont.
+[45]               A jelenlévő munkatársak felé a felperes a telefonálás előtt nem jelezte a
+távozása okátésvárhatóidőtartamát, ezért az ottlévőknemiskezdtek mástevékenységbe. A
+felperestnemkísértékelamosdóba,mindösszepárlépésttettekazelőtérirányába,szándékuk
+az volt, hogy el tudjanak köszönni a felperestől és ezért megvárták őt az előtérben. Nem
+láthatták előre, hogy a felperes a vártnál hosszabb időn elteltével fog távozni, ezért maradtak
+a közelében. A felperes nem állította, hogy a telefonálást az őt ért nyomásgyakorlás miatt
+hamarabb kellett volna befejeznie, a jelenlévő személyek magatartása életszerű volt. Az
+elsőfokú bíróság tévesen, a jelenlévők magatartásától függetlenül, számukból kiindulva
+önmagában személyiségi jogsértést állapított meg. A felperes által jól ismert három
+munkatárs puszta jelenléte nem jelenthetett fenyegetést, illetve megalázó helyzetet. A
+mosdóig a felperest nem kisérték el, így nem volt jelentősége, hogy a jelenlévők egyike férfi
+volt, a felperes egyébként sem hivatkozott arra, hogy az alperes női mivoltában sértette volna
+meg. A Pp. 2. § (2) bekezdése alapján így jogsértés e tekintetben nem is lett volna
+megállapíthatóazelsőfokúbíróságrészéről.
+[46]               A bírói joggyakorlat alapján (Kúria Mfv.II.10.249/2019/7., Pécsi Ítélőtábla
+Mf.30.064/2021/8.,BH2016. 241.)még egy esetleges jogellenes munkáltatói intézkedés sem
+teremt alapot a sérelemdíj követelésre, személyiségi jogsértés hiányában. A szükséges
+többlettényállási elem és a nem vagyoni sérelem fennállta a perbeli esetben hiányzik. Az
+összegszerűséggel kapcsolatban az Mfv.10.281/2019/4. számú precedensképes határozat
+alapján megállapítható, hogy önmagában a jogsértés megállapítása automatikusan nem
+eredményezheti a sérelemdíjra való jogosultságot, még a felperesi tényállítások valósága
+eseténsemkövetkezikasérelemdíjbanvalómarasztálásjogszerűsége.
+A felperes fellebbezési ellenkérelme
+[47]               A felperes az érdemben helyes elsőfokú ítélet helybenhagyását és az alperes
+másodfokú perköltségben való marasztalását kérte. Érvelése szerint az elsőfokú bíróság a
+tényállást megfelelően állapította meg, az anyagi és eljárási jogszabályoknak megfelelő
+megalapozottésokszerűkövetkeztetéseketvontle.
+[48]               Mindenekelőtt hangsúlyozta, a pénzügyi adminisztratív terület az alperes belső
+munkaszervezetének része volt, amelynek külső szolgáltató általi elláthatósága, teljes
+kiszervezhetősége csakegyelméleti opcióvolt.Kiszervezésre irányulóténylegesszándékaaz
+alperesnek mindaddig nem állt fenn, amíg munkavállalóként nem lépett fel a
+
+--- Page 13 ---
+FővárosiÍtélőtábla 13
+2.Mf.31.146/2026/11
+munkaviszonnyal kapcsolatos igényei (szabadság, munkateher) érvényesítése érdekében. Az
+alperes utólag alakított ki egy olyan kontextust, mintha a pénzügyi adminisztráció teljes
+kiszervezése már a 2024 elejétől stratégiai cél lett volna és az átalakítási folyamat egyes
+lépéseieredendőeneztacéltszolgáltákvolna.
+[49]               törvényes képviselő2 munkáltatói jogkör gyakorló személyes meghallgatása
+során úgy nyilatkozott, hogy a pénzügyi terület átszervezésének megkezdésekor egyes
+pozíciók esetleges kiszervezhetőségéről csak felvetés szintjén egyeztettek, a kiszervezést,
+mint opciót teljes egészében elvetették. Az elsőfokú bíróság így helyesen állapította meg,
+hogy 2024 tavaszán az újrastrukturált pénzügyi működés részeként a pénzügyi asszisztensi
+feladatokkiszervezhetőségérőlmégnemesettszó.Azalperesállításávalszembenazelsőfokú
+bíróság a nyolc cégre vonatkozó alperesi intézkedés kapcsán nem állapított meg ténybeli
+összefüggést a kiszervezési koncepcióval. Ellenkezőleg, azt állapította meg, hogy az alperes
+koncepciójaekkormégazvolt,hogyapénzügyiasszisztensifeladatokatmunkavállalóvalkell
+elláttatni, és hosszútávra kerestek embert, minőségi cserét végrehajtva. Erre 2024. tavaszán
+indított toborzást az alperes, ami nem állt oksági összefüggésben a 2024. júniusában
+elhatározott, külső szolgáltató részére nyolc cég átadásával kapcsolatos döntéssel és
+különösennemapénzügyiadminisztrációsfeladatokteljeskiszervezéséreirányulóállítólagos
+szándékkal. A minőségi cserével hosszútávon kívánta biztosítani az alperes e feladatok
+megfelelőellátását.
+[50]               törvényes képviselő2 személyes meghallgatásakor azt is előadta, hogy nem volt
+olyan körülmény, ami rákényszerítette volna az alperest korábban arra a döntésre, hogy a
+felperesipozíciót kiszervezze, ezterősítettetanú1tanúvallomása is.Azalperesa2024.június
+18-ie-mailváltássaliscsakaztigazolta,hogyfeltételesenésagondolkodásszintjénmerültfel
+lehetségesopciókéntakiszervezéstémája.
+[51]               A bizonyítási eljárás azt igazolta, hogy a 2024 júniusában hozott döntés (egyéb
+érdekelt1 által ellátott feladatok átadása az cég1. részére) csak azokat a feladatokat érintette,
+amelyek a volt munkatárs távozását követően nem kerültek más munkavállalókhoz. Ez a
+döntés egy adott helyzetben felmerült, munkaerőhiányból fakadó feladat megoldását célozta
+ésnemapénzügyiadminisztratívfunkcióteljeskiszervezésénekazelőkészítését.Ezáltalnem
+nyert bizonyítást, hogy a munkaviszonyának megszüntetése egy hosszabb időszakon átívelő
+átszervezési folyamat része volt, ahogy az sem, hogy a későbbi, jogviszonyának
+megszüntetésére vonatkozó döntés valós és szükségszerű oksági kapcsolatban állna a 2024
+tavaszátólmegvalósultszervezetiátalakítással.
+[52]               Az alperes egy független, önálló döntést hozott 2024 októberében. Ezt
+megelőzően távlati szándékában sem állt a pénzügyi adminisztráció megszüntetése, ezt
+támasztja alá, az is, hogy a felmondási okirat a felmondás indokát adó átszervezésre egy
+jövőben megvalósításra kerülő, előzmények nélküli egyedi intézkedésként hivatkozott. A
+2024tavaszaótazajlókiszervezésifolyamattalvalóösszekapcsoláscsakaperindításhatására
+váltszükségszerűvéazalperesnél.
+
+--- Page 14 ---
+FővárosiÍtélőtábla 14
+2.Mf.31.146/2026/11
+[53]               Az alperes állításával szemben nem rendszeresen, hanem egyetlen alkalommal,
+2024 októberének első hetében tartott a munkáltató olyan workshop-ot, amelyen a 2024.
+nyarán nyolc céget érintően átadott feladatok értékelésére került sor. A Városi workshop-on
+hozottdöntésnemminősültkonkrétnak,határozottnak ésteljeskörűnek akiszervezésről, mert
+az nem tartalmazta a megvalósítás ütemezését és operatív feltételeit. A fellebbezésben az
+alperes maga is elismerte, hogy a teljes kiszervezésről külföld1ben nem végleges, nem
+végrehajtható döntés született, mert annak megvalósítási feltételei nem voltak ismertek.
+Legfeljebb elvi jellegűként értékelhető ez a döntés, nem volt alkalmas a munkaviszonyra
+vonatkozó munkáltatói intézkedés megalapozására. Emellett az alperes azt is elismerte a
+fellebbezésben, hogy az operatív megvalósítás ütemezésében szerepet játszott az, hogy
+sürgősenszabadságotkért2024.október3-án.Asürgősségkiemeléseakéréshezvalónegatív
+viszonyulást igazolja. Az egy munkavállalóra épülő belső működési modellre, az abból
+fakadó működési kockázatok felmérésére való hivatkozás ugyancsak nem valós, mert az
+alperes 2024 júniusát megelőzően már legalább másfél éve folyamatosan egyetlen belsős
+pénzügyi asszisztens munkatárssal (egyéb érdekelt3val) látta el a pénzügyi adminisztrációt.
+Így a helyettesítés szükségszerűségével és annak kockázatával az alperes már hosszabb ideje
+pontosantisztábanvoltésaztkezelteis.
+[54]               Az alperes fellebbezésében az októberi döntések és intézkedések sorrendjét
+maga rögzítette. Így először a Városi workshop-on időbeli ütemezés nélkül a teljes
+kiszervezésről,utána2024.október8-ánapozíciójánakkiszervezésérőldöntöttésoktóber10-
+én felvette a kapcsolatot az cég1-vel a teljes kiszervezés operatív megvalósítására.
+Mindezekből az a következtetés vonható le, hogy a teljes kiszervezésről való felelős
+döntésnek objektív feltétele volt az átmenet időigényének és az operatív megvalósítás
+részleteinek az ismertetése és egyeztetése a külső céggel. Az időbeli ütemezésről a feltételek
+hiányában az alperes nem hozott döntést külföld1ben, majd 2024. október 8-án anélkül
+határozott a pozíció megszüntetéséről, hogy a saját előadása szerint szükségesnek tartott
+előfeltételekbőlsemminemálltrendelkezésre.Akülsőcéggelugyaniscsak2024.október10-
+én kezdte meg az alperes az egyeztetéseket. A Városi workshop és október 8-a között az
+egyetlen ténybeli fejlemény az október 3-i szabadságkérés volt, amely a tanúvallomások
+szerint az alperesnél feszültséget okozott és rosszallást keltett. Így az alperes a 2024. október
+8-i döntéssel a szabadságigényre reagált, nem pedig a kiszervezési folyamat következő
+lépéséről döntött, hiszen nem következett be semmi olyan fejlemény, ami a továbblépéshez
+szükségesvolt.
+[55]               A 2024. október 10. és 17-e közötti e-mailekből kitűnik, az alperes 2024.
+október 10-e előtt még csak ajánlatot sem kért az cég1-től a teljes kiszervezésre. Az
+egyeztetéseket csak ekkor kezdték meg, és a felkérés váratlanul érte a külső céget, ami
+ugyancsak megkérdőjelezi a korábbi rendszeres egyeztetést a teljes kiszervezés távlati célját
+érintően.
+[56]               E körülmények azt igazolják, hogy az alperes a munkaviszonya
+megszüntethetőségének jogi megalapozása érdekében hozott végleges és konkrét döntést a
+
+--- Page 15 ---
+FővárosiÍtélőtábla 15
+2.Mf.31.146/2026/11
+pénzügyi adminisztráció teljes kiszervezéséről. Az alperes oly módon kívánta rendkívüli
+sürgősséggel megvalósítani a Városi stratégiai döntést, hogy annak implementálására a
+tanúvallomásokszerintsemmilyenidőbelikeretetnemkörvonalazódott.Nemmerültfelolyan
+körülmény, ami a teljes kiszervezés hirtelen sürgőssé válását megalapozta volna. A
+munkaviszonyának megszüntetéséről hozott döntés alapján vette fel az alperes a kapcsolatot
+az cég1.-vel a pénzügyi adminisztráció teljes kiszervezése érdekében. tanú4 tanú vallomása
+egyébként azt is igazolta, hogy a teljes kiszervezés megvalósítása egy komplex időigényes
+folyamatvolt.
+[57]              AVárosidöntéslegfeljebbegyelvidöntésvolt,amelynekvégrehajthatóságát az
+elsőfokú eljárásban lefolytatott bizonyítás sem igazolta. Amennyiben külföld1ben az alperes
+már végleges és végrehajtható döntést hozott volna a teljes kiszervezésről és a perbeli
+munkaviszony megszüntetéséről, akkor törvényes képviselő2nak nem kellett volna 2024.
+október 8-án egy újabb döntést hoznia. Az alperes kizárólag utólagosan kívánta az általa
+hivatkozott nagyobb ívű stratégiával okozati összefüggésbe hozni a felmondást anélkül, hogy
+erre a felmondási okiratban utalt volna. A tanúvallomások egyértelműen igazolták a
+munkáltató negatív viszonyulását a szabadságkéréséhez. Azt pedig, hogy a szabadságkérését
+a workshop alatti szabadságra vonatkozó kérésnek tekintette az alperes, tanú1 tanúvallomása
+támasztottaalá.
+[58]               Az elsőfokú eljárásban bizonyítást nyert, hogy a peres felek között
+érdekkonfliktus állt fenn a munkateher arányosságának megítélése és szabadságkérésének
+felettesei általi értékelése kapcsán. A tanúvallomások is igazolták, az alperes nem csak egy
+egyszerű operatív munkajogi kérdésnek tekintette a szabadság iránti kérelmét, hanem
+megütközött a kérelem tényén. tanú1 tanú alátámasztotta, hogy a munkáltató az újonnan
+belépett munkavállalókkal szemben a betanulási időszakban többletelvárásokat támasztott.
+Mindezek alapján az igazoltan fennálló érdekkonfliktus teljesíti a Kúria által a joggal való
+visszaéléskapcsánelvárttöbblettényállásielemet.
+[59]               Az egy munkavállalós modellben rejlő működési kockázatok felismerésének
+időbelisége kapcsán hangsúlyozta, ha azt az alperes csak a perbeli szabadságkérés alapján
+észlelte, a kiszervezés megvalósításának sürgőssége akkor is szembeötlő. A kialakult helyzet
+ilymódontörténőkezelésesemmiképpnemindokolt.Azintézkedésokszerűségétcáfoljaaza
+körülmény, hogy a teljes kiszervezésre vonatkozó konkrét döntéshez szükséges, az alperes
+által felállított feltételek a döntés meghozatalának időpontjában még az alperes számára nem
+voltakismertek.
+[60]              Továbbraisfenntartotta tanú4tanúvallomásának aggályosságával kapcsolatosan
+az elsőfokú eljárásban előadott érvelését. A tanú meghallgatására a törvényes képviselő
+meghallgatását követően került sor, így lehetősége volt a tanúnak az alperes szempontjából
+kedvezőtlen nyilatkozatok árnyalására. Ugyancsak fenntartotta az összegszerűség
+számításával kapcsolatosan azt az álláspontját, hogy az időarányosan járó szabadság pénzbeli
+megváltásátazátlagjövedelem számításaszempontjábólnemlehetfigyelmenkívülhagyni,és
+
+--- Page 16 ---
+FővárosiÍtélőtábla 16
+2.Mf.31.146/2026/11
+az elsőfokú bíróság az osztószámot megfelelően vette figyelembe, így az összegszerűség
+megváltoztatásanemindokolt.
+[61]               A sérelemdíjra vonatkozó ítéleti megállapításokat ugyancsak alaptalanul
+kifogásolta az alperes. A sérelmezett magatartásokat a felek egyezően adták elő, azonban az
+alperes a munkatársak magatartásának szükségszerűségét nem igazolta, azok nem voltak
+indokoltakazalperesiműködésésvagyonbiztonságszempontjából.Afelmondásközlésekora
+munkavállalók nagy része már jelen volt, és a viszonylag kis alapterületű irodában
+szükségszerűenészlelhettékatörténéseket.Afelmondásközlésétkövetőenazalpereseljárása
+indokolatlan ésaránytalan volt.Sem asaját magatartása, semaz alperes vagyoni érdekei nem
+adtak okot arra, hogy az alperes három munkatársa kövesse és ellenőrizze személyes
+mozgását. törvényes képviselő2 maga adta elő, hogy abban a téves feltevésben nyitott rá a
+telefonbeszélgetés során, hogy nem jogosult bárkivel telefonálni, azaz a törvényes képviselőt
+az ellenőrzés szándéka motiválta, az ajtó visszacsukásának akadályozása pedig önmagában
+cáfoljaajószándékot.
+[62]               A három munkatárs az irodában a mozgását közvetlen közelségben követte, a
+bizalmas üzleti adatok védelme ilyet nem tehet indokolttá. A számítógépét nem kapcsolta be,
+így semmilyen adatbiztonsági kockázat nem indokolta a személyes holmi összepakolásának
+szoros ellenőrzését. Az általános protokollként más munkavállalókkal szembeni alkalmazásra
+hivatkozás sem teszi jogszerűvé az alperesi gyakorlatot. Az alperesi munkaszervezetben
+egyébként is a legalacsonyabb státuszú munkakört töltötte be, így pozíciója sem indokolta a
+veleszembeniellenőrzésmódjátésmértékét.
+[63]               Telefonálási szándékát már a felmondás közlésekor törvényes képviselő2
+irodájában, majd a személyes holmi összepakolásának végeztével is jelezte a
+munkatársaknak. Az elköszönés szándéka miatti jelenlétre utalás mindössze a szituáció
+utólagos átértékelése, erre a munkatársak sort keríthettek volna az ügyvezető irodájában is, a
+három munkavállaló folyamatos, kéretlen jelenlétnek semmilyen elfogadható indoka nem
+volt. A jelenlévő munkavállalók a munkahelyi kollektíva mintegy egyötödét tették ki
+egyébkéntis.Ehelyzetönmagábanisalkalmasvoltarra,hogynyomástgyakoroljonirányába.
+A munkáltató ellenőrzése alapvetően jogsértő volt, egy felmondási szituációtól és annak
+esetlegesstresszszintjétőlfüggetlenül.
+[64]               A sérelemdíj megállapíthatóságát a felmondást követő alperesi magatartások
+jogsértő jellegére alapozta, ami megvalósítja az alperes által hivatkozott többlettényállási
+elemet. Anemvagyonisérelem pedig többszörösenmegvalósult azindoknélküli folyamatos,
+nemkívántjelenléttűrésénekkényszere,amagántelefonmegzavarásaokán.
+A másodfokú bíróság döntése
+
+--- Page 17 ---
+FővárosiÍtélőtábla 17
+2.Mf.31.146/2026/11
+[65]              Afellebbezéstúlnyomórészbennemalapos.
+[66]               Az elsőfokú bíróság helyesen állapította meg a tényállást, a bizonyítékokból
+levont következtetéseivel, érdemi döntésével mindössze a munkaviszony jogellenes
+megszüntetéseokánigényeltkártérítésösszegénekmeghatározásátérintőennemértettegyeta
+másodfokúbíróság.
+[67]              Ajogvitaeldöntésesoránazelsőfokúbírósághelytállóanindultkiabból,hogya
+2023. január 1-jétől megváltozott Mt. 7. § (3) bekezdésének szabályai szerint a joggal való
+visszaélés tilalmának megsértésére alapított munkajogi igény érvényesítése esetén
+amennyiben az igény érvényesítője a joggal való visszaélés alapjául hivatkozott körülményt
+és a hátrányt bizonyítja, a jogot gyakorló munkáltatóra hárul annak bizonyítása, hogy a
+hivatkozottkörülményésahátrányközöttnincsokozatiösszefüggés.
+[68]               Ezért a perben az alperesnek kellett bizonyítania azt, hogy a felperes 2024.
+október 3-i szabadságkérése és a 2024. október 9-én leterheltsége, a túlzott munkateher miatt
+írt elektronikus üzenete, valamint az átszervezésre (a felperesi munkakör megszüntetésére és
+az abba tartozó feladatok kiszervezésére) hivatkozott munkaviszony megszüntetés között
+nincsokozatiösszefüggés.
+[69]               Ebben a körben a másodfokú bíróság álláspontja szerint annak volt döntő
+jelentősége, hogy az átszervezés 2024. októberi elhatározása mivel állt közvetlen oki
+összefüggésben. Ennek kapcsán az elsőfokú bíróság az alperes fellebbezésben előadott
+álláspontjávalszembenabizonyítékokataPp.279.§(1)bekezdésénekmegfelelően értékelte,
+arról teljeskörűen számot adott. Nem volt fellelhető olyan iratellenes, logikátlan, kirívóan
+okszerűtlen megállapítás, amely a másodfokú bíróság számára a bizonyítékok
+felülmérlegelését szükségessé tette volna. A tanúk a vallomásukat a hamis tanúzás
+következményei ismeretében tették (Pp. 292. § (3) bekezdése), e mellett a tanúknak a félhez
+való kapcsolata és vallomásuk tartalma a Pp. 346. § (5) bekezdésének értelmében egyébként
+is a bíróság mérlegelése alá esett, amelyről teljeskörűen számot adott tanú4 tanú
+vallomásánakértékelésekapcsánis,amivelamásodfokúbíróságegyetértett.
+[70]               Az alperes maga is arra hivatkozott, hogy amikor a felperes szabadságot kért,
+akkor szembesült a munkavállaló helyettesítésének szükségességére vonatkozó helyzettel és
+emiatt döntöttek úgy,hogy a teljes pénzügyi-adminisztrációs feladatot kiszervezik. törvényes
+képviselő2 törvényes képviselő személyes meghallgatása során maga mondta el, hogy
+„felperes1 váratlanul szabadságot kért, és akkor megijedtünk, hogyha ő nincs, akkor sok
+feladat ellátatlan marad. Ez az a pillanat, amikor eldöntjük, hogy a kiszervezést bővíteni kell
+ezzelapozícióvalis(…),Mikorszabadságotkért,akkorszembesültünkezzelaproblémával”
+(2.M.71.025/2024/21. számú jegyzőkönyv 4., 5. oldal). tanú3 tanú is akként nyilatkozott,
+hogy „Októberben aztán volt egy váratlan szabadságkérés, ami befolyásolta a döntést”, (…)
+„júniusban, mikor felperest felvettük, mi hosszú távra terveztünk vele” (2.M.71.025/2024/38.
+
+--- Page 18 ---
+FővárosiÍtélőtábla 18
+2.Mf.31.146/2026/11
+számú jegyzőkönyv 8., 9. oldal). tanú1 tanú nem tudta megerősíteni, hogy a szabadságkérés
+előtt történt a döntés a felperes feladatainak kiszervezéséről, mivel úgy nyilatkozott: „Nem
+tudom,hogyafelperesszabadságkérését megelőzően volt-eezastratégiai megbeszélés, vagy
+azt követően”, (…) „Kellett egy kis reakcióidő, hogy felperes1 helyettesítését hogyan oldjuk
+meg: az cég1mal, vagy melyik munkavállalóval” (2.M.71.025/2024/38. számú jegyzőkönyv
+4.,5.oldal).   
+[71]               Azt, hogy ez egy hirtelen, előzmények nélküli döntés volt, az is igazolja, hogy
+az cég1.-t váratlanul érte az alperes e megkeresése. A korábbi, 2024. június 18-án egyéb
+érdekelt2nak, az cég1 Group ügyvezető igazgatójának írt alperesi e-mail – az alperes
+állításával szemben–kizárólag azekkorátadott,nyolccégpénzügyiasszisztensifeladatainak
+tartós kiszervezését támasztják alá. Ebben ugyanis egyéb érdekelt2 azt írta: „napi 3-4 aktív
+projekt órával számolunk, amit most átcsoportosítunk, mi egy óradíjas verzióban tudunk
+gondolkodni, ami(t) 8.000 huf/óra + áfa összegben pozícionálnánk.” Az alperes nevében
+tanú4 adott választ az ajánlatra és rögzítette azt, hogy 6.500-6.800 Ft/óra +ÁFA közötti
+összeg mellett érné meg a kiszervezés. Ha ebben a sávban sikerülne megállapodni, akkor
+viszont mi akár hosszú távban is gondolkodnánk a kiszervezés tekintetében”. Erről kért
+további egyeztetést a partnerrel tanú4. Ezt követően szóbeli megállapodás után írta alá 2024.
+június 24-én az alperes az cég1-vel a 2019. január 6-án megkötött megbízási szerződés 1.
+számú módosítását 2024. június 17-i hatállyal pénzügyi adminisztrációhoz tartozó feladatok
+bővítésérőlamellékletbenfelsoroltnyolccégetérintően. 
+[72]               Az cég1. 2024. októberében – tanú4 és egyéb érdekelt2 között ekkor váltott
+emailek tanúsága szerint – egyértelműen felkészületlen volt a további pénzügyi
+adminisztrációs feladatteljesítésre, és időt kért az átvételre. E bizonyítékok nem igazolják,
+hanem éppen cáfolatát adják annak az alperesi hivatkozásnak, hogy a teljes kiszervezés
+megbeszélés tárgya volt az alperes és a tevékenységet ellátó tárasaság között korábban is.
+tanú4 ugyanis 2024. október 10-én azt írta: „Kedves keresztnév! Köszönöm a ma reggeli
+beszélgetést, nagyon bízom benne, hogy sikerül tovább bővíteni az együttműködésünket.”
+(…) „Végleges választ hétfőre ígértél, ugye, jól gondolom, hogy végleges válasz alatt már
+konkrét ajánlatot értesz?” egyéb érdekelt2 szintén 2024. október 10-én azt válaszolta, hogy
+„már tegnap megkezdtük a sakktábla újra osztását”, majd október 14-én adott árajánlatot
+óradíj megjelölésével. Egyben rögzítette, hogy „most első körben ezzel már tudtok így
+tervezni és továbblépni, vázolni számunkra egy ütemezést a többi cégre feladatra
+vonatkozóan”. Ezt követően 2024. október 17-én pedig rámutatott, hogy „Egy kicsit
+gyorsabban történnek az akciók, mint terveztük”, az elkövetkező három-négy hetet átmeneti
+időszaknak kérte kezelni, saját humánerőforrás kapacitásának megoldása, megszervezése
+érdekében,ehhezmégegy„kiválójelölttel”valóegyeztetéstisszükségesnektartott.
+[73]               A fentiekből következően az cég1. felé 2024. október 9-én megfogalmazott
+szóbeli kérés is azt támasztja alá, hogy a szabadságkérés és a felperes leterheltségéről írt
+levele miatt jutott oda az alperes, hogy a felperes munkaköri feladatát jelentő tevékenységet
+kiszervezte, és azt az alperes a beadványaiban is kifejezetten ezzel hozza okozati
+összefüggésbe. Az alperes az elsőfokú eljárásban a 18-as sorszám alatti perfelvételi irata
+1.4.3. pontjában elismerte, hogy a felperes tervezett távolléte, azaz szabadság kérése
+motiválta a döntést. Előadta, hogy: „Az alperes döntéshozói számra ekkor teljesen
+
+--- Page 19 ---
+FővárosiÍtélőtábla 19
+2.Mf.31.146/2026/11
+nyilvánvalóvá vált, hogy a pénzügyi asszisztensi munkakört egy személyben ellátó
+munkavállaló bármilyen távolléte, vagy az adott személyt érintő akut helyzet nagyon jelentős
+működési kockázatokat jelent, (…) az ezekből eredő kockázatokat, pedig rövid időn belül
+kezelniszerettevolna.”
+[74]               Az Mt. 7. § (1) bekezdése a joggal való visszaélést megvalósító magatartásokat
+példálózóan sorolja fel, a joggal való visszaélést nem csak más jogos érdekét sértő célzatos
+magatartás, hanem azt eredményező magatartás is megalapozza, ami következik a jogszabály
+„ehhezvezet”fordulatából.
+[75]               A jogirodalom és a bírói gyakorlat szerint az alanyi jog visszaélésszerű
+gyakorlásánálközömbös,hogyajogotgyakorlóennektudatábanvolt-e,esetlegéppenazzal a
+szándékkal cselekedett, hogy másnak érdeksérelmet okozzon. Az is visszaélhet a jogával, aki
+kifejezettenvisszaélésicélzattalcselekedett,ésazis,akinincsistudatábanavisszaélésnek(A
+joggalvalóvisszaéléstvizsgálójoggyakorlat-elemző csoportösszefoglalójelentése,10.oldal,
+36. oldal, 74. oldal, 91. oldal). Az alperes kifejezetten elismerte, hogy a 2024. októberi
+konkrét döntéshez a hivatkozott felperesi magatartások vezettek, ezért a jogával visszaélt,
+amikor ezek miatt a felperes munkakörét átszervezve a munkaviszonyt megszüntette. Az
+elsőfokú bíróság arra is helytállóan utalt ebben a körben, hogy a munkáltatót nem érheti
+váratlanul egy munkavállaló szabadságkérése és a helyettesítésének megszervezése.
+Mindezek alapján lehetőség volta formálisan jogszerű munkáltatói magatartást jogellenesnek
+minősíteni a joggal való visszaélés tilalmába, mint magatartási követelménybe való ütközés
+miatt, amelynek következménye a jogellenes munkaviszony megszüntetés szankció
+alkalmazása.
+[76]               Az Mt. 7. §-a alapján a bíróság az alakilag jogszerűnek minősülő joggyakorlást
+az adott ügyben bizonyított sajátos körülmények alapján jogellenesnek minősítheti (EBH
+2005.1238.). Az elsőfokú bíróság a megállapított tényállás alapján megfelelő mérlegeléssel
+meghozott és indokolt [Pp. 279. § (1) bekezdés, 346. § (5) bekezdés] ítéletében
+jogszabálysértés nélkül következtetett az alperesnek a joggal való visszaélés tilalmát
+megszegő joggyakorlására. A meggyőző és körültekintő indokolásban kifejtetteket az alperes
+fellebbezésiérvelésenemcáfolja.AzelsőfokúítéletazeseményekláncolatátazMt.7.§-ában
+foglaltaknak megfelelően vizsgálta, amelyre vonatkozóan a fellebbezésben kifejtettek nem
+tartalmaztakabizonyításieljáráseredményévelalátámasztottérvelést.
+[77]               Megalapozott volt ugyanakkor az alperes fellebbezése a munkaviszony
+jogellenes megszüntetése miatti, az elmaradt jövedelem címén járó kártérítés összegének
+leszállításátilletően.
+[78]               A munkaviszony munkáltató általi jogellenes megszüntetésének az Mt. 82–84.
+§-aiban szabályozott jogkövetkezményei tekintetében, illetve mellett megfelelően alkalmazni
+kell az Mt.-nek a munkáltató kártérítési felelősségére vonatkozó XIII. fejezetét [a
+
+--- Page 20 ---
+FővárosiÍtélőtábla 20
+2.Mf.31.146/2026/11
+munkaviszony munkáltató általi jogellenes megszüntetése jogkövetkezményeinek egyes
+kérdéseiről szóló 3/2014. (III. 31.) KMK vélemény]. Az Mt. 169. § (1) bekezdése úgy
+rendelkezik, hogy a munkaviszony körében az elmaradt jövedelem megállapításánál az
+elmaradt munkabért és annak a rendszeres juttatásnak a pénzbeli értékét kell figyelembe
+venni, amelyre a munkavállaló a munkaviszony alapján a munkabéren felül jogosult, feltéve,
+ha azt a károkozás bekövetkezését megelőzően rendszeresen igénybe vette. A munkaviszony
+jogellenes megszüntetése jogkövetkezményei egyes kérdéseiről szóló 6/2016. (XI. 28.) KMK
+vélemény 6. pontja szerint az elmaradt jövedelem összegének számításánál az Mt. 177. §-a
+alapján alkalmazandó Ptk. 6:528. § (3) bekezdése iránymutató. Az Mt. ugyanis nem ad
+eligazítástazelmaradtjövedelemszámítására,atörvénypedigmárnemismeriazátlagkereset
+jogintézményét, ezért a 177. §-ában alkalmazni rendeli a Ptk. 6:518–534. §-át. A 6:528. § (3)
+bekezdése előírja, hogy a károsult jövedelemkiesését a károsodást megelőző egy évben elért
+haviátlagjövedelemalapjánkellmeghatározni.
+[79]               A perbeli esetben a felperes jogviszonya kevesebb, mint egy évig tartott, így a
+munkaviszonyban töltött, afelperes által semvitatott időtartamra kifizetett munkabér képezte
+az elmaradt jövedelem számítás alapját, abba a munkaviszony megszüntetése miatt pénzben
+megváltott szabadság összege nem számít bele, a károsodás időpontja a perbeli esetben a
+munkáltatói jogellenes felmondás közlésének az időpontja volt. A felek ezt meghaladóan az
+elmaradt jövedelem körében az összegszerűséget, a kamatról való rendelkezést a másodfokú
+eljárásbannemvitatták,ígyaztegyebekbenamásodfokúbíróságsemérintette,figyelemmela
+Pp.370.§(1)bekezdésére.  Ezért amásodfokúbíróságazalperesi számítást elfogadva ahavi
+átlagjövedelem összegét 718.128 forintban, erre figyelemmel a felperesnek a munkaviszony
+jogellenes megszüntetése miatt az Mt. 82. § (2) bekezdése szerinti elmaradt jövedelem címén
+járó kártérítés összegét 6.317.445 forintban határozta meg és az alperesi marasztalást ezen
+összegreleszállította.     
+[80]               Az elsőfokú bíróság a személyiségi jogsértéssel kapcsolatos kereseti kérelemről
+is megalapozott döntést hozott. Személyiségi jogsértés megállapításánál elsősorban nem az
+érintett személy szubjektív érzését kell megítélni, hanem azt kell vizsgálni, hogy a
+közmegítélésalapjánsértőneklehet-eminősíteniazadottcselekményt.Aperbeliesetbennem
+kizárólag a felperes számára érződhetett megalázónak, megítélésének hátrányos
+befolyásolására, ezáltal személyiségi jogát sértőnek azt a helyzet, amely az alperes három
+munkavállalójának a felmondás közlését követően a felperessel szemben tanúsított
+magatartása alapján kialakult.  A másodfokú bíróság szerint az, hogy egy kis alapterületű
+irodában a munkáltató részéről hárman felügyelték a felperes személyes dolgainak az
+összeszedését, miközben egyébként a felmondási irat a következő naptól mentette fel a
+felperest a munkavégzés alól, figyelemmel arra is, hogy még a mosdóra is követték, illetve
+arra, hogy a telefonálását megzavarták oly módon, hogy konfliktus alakult ki az ajtó
+bezárásával összefüggésben,mindezösszességébenmegvalósította azadottesetbenafelperes
+emberi méltóságának a megsértését. Kívülálló személyek, kollégák számára, amennyiben
+látták mindezt, a felperes által állított következtetés levonására alkalmas lehetett. A
+jelenlévők közül ugyanis egyikük az alperes elsőszámú vezetője volt, a folyamatos jelenlétet
+és „kísérést” az elköszönés szándéka, illetve az alperes vagyonának, üzleti titkainak védelme
+nem indokolta, a felperes a számítógépet sem kapcsolta be ezidő alatt. A felperes által
+sérelmezett eseménysor olyan jelentéstartalmat hordoz, ami alapján a felperes esetében
+negatív értékítélet kialakításától kellene tartani, a felperes személyiségének lényegét képező
+
+--- Page 21 ---
+FővárosiÍtélőtábla 21
+2.Mf.31.146/2026/11
+tulajdonságokat érint. E személyiségi jogsértéssel arányban állt a kereseti kérelemben
+megjelölt100.000forintösszegűsérelemdíj.
+[81]               Mindezek alapján a másodfokú bíróság az elsőfokú bíróság ítéletét a Pp. 383. §
+(2) bekezdése alapján az elmaradt jövedelem címén járó kártérítés összegében részben
+megváltoztatta,egyebekbenhelybenhagyta.
+[82]               Az összegszerűség megváltoztatása kihatott a pernyertesség-pervesztesség
+arányára, ezért indokolt volt a perköltségre vonatkozó rendelkezések megváltoztatása is. A
+teljes pertárgyérték 8.085.157 forint volt. A felperes ez alapján 79%-ban, az alperes 21%-ban
+lett pernyertes. A keresetlevél benyújtásakor a bírósági eljárásban megállapítható ügyvédi
+költségekről szóló 32/2003. (VIII. 22.) IM rendelet volt hatályban, így azt kellett alkalmaznia
+az elsőfokú perköltségről való rendelkezés során a másodfokú bíróságnak is. A felek a
+perköltségigényüket a becsatolt megbízási szerződések alapul vételével a 32/2003. (VIII. 22.)
+IM rendelet 2. § (1) bekezdése alapján jelölték meg, az eljárás során az óradíj kimutatásokat
+és a kifizetett összegekről a számlákat csatolták. Az alperes részéről a partner ügyvéd,
+tagügyvéd és ügyvédjelölt eltérő díjazással került feltüntetésre, ugyanakkor az alperes a
+kimutatásaiban megbontva az eltérő díjazással számított munkaórákat nem különítette el,
+költségét kizárólag euróban határozta meg aköltségjegyzékben, atárgyalásberekesztésekor a
+ráfordított munkaórák összesítése nélkül 34.648,75 euró + áfa összegben jelölte meg
+perköltségét, amelynek összegét a felperes kirívóan eltúlzottnak és a perrel indokolatlan
+tevékenységekre felszámítottnak tekintett és annak jelentős mérséklését kérte. A felperes az
+elsőfokú perköltségét 90.000 forint, továbbá 3.920.000 forint + áfa összegben határozta meg,
+amelynek mértékét az alperes nem kifogásolta. Így annak a felperes pernyertességére (79%)
+esőösszege90.060forint(áfanélküliperköltség),továbbá3.096.800forint+áfa.    
+[83]               Pp. 81. § (2) bekezdése értelmében a perköltség felszámítás során meg kell
+jelölni az igényelt költség összegét, a felmerülésének lényeges körülményeit, azt, hogy a
+perbe vitt mely jog érvényesítésével összefüggésben merült fel, és mindezeket a
+felszámítássalegyidejűlegszükségszerintokirattalisigazolnikell.APp.perköltségfogalmát
+meghatározó 80. § rendelkezése szerint a félnél a perben vagy azt megelőzően a jog perbeli
+érvényesítésével okozati összefüggésben és szükségképpen felmerült költség vonható a
+perköltség körébe, a perköltségnek nem egymásnak megfeleltethető és nem azonos szempont
+szerinti jellemzői a szükségesség - és az abból következő - átháríthatóság. A másodfokú
+bíróság álláspontja szerint nem minősül a Pp. felhívott rendelkezése szerinti „szükségképpen
+felmerült” költségnek mindaz a költség, mely azáltal keletkezett, hogy a fél által
+meghatalmazott ügyvédi iroda ügyvédjei mellett ugyanazt a tevékenységet szintén elvégezte
+egy ügyvédjelölt is. Az a körülmény, hogy az alperes képviseletét ellátó ügyvédi iroda
+munkaszervezésigyakorlataalapjánegyesügyekbenazirodarészérőltöbbeniseljárnak,még
+a fél megfizetése esetén sem teszi szükségképpen felmerültnek az így duplán felmerülő
+költséget. Az alperes összegző kimutatása nélkül a tevékenységek elkülönítése, a felszámított
+díjazás ellenőrzése nem volt elvégezhető a bíróságok által, ahogy az eltérő árfolyamok
+felszámításkori eltérősége miatt a forintra történő átváltás sem. Ilyen módon az alperes által
+felszámítottköltségaPp.80.§-banmeghatározottkonjunktívfeltételekhiányábanaPp.81.§
+és83.§rendelkezéseialapjánperköltségkéntnemérvényesíthető.AKúriaPfv.20.887/2023/6.
+számú precedensképes határozatában az aránytalanság vizsgálata tekintetében adott
+
+--- Page 22 ---
+FővárosiÍtélőtábla 22
+2.Mf.31.146/2026/11
+iránymutatás alapján sem vezethető le ettől eltérő álláspont. Ezért a másodfokú bíróság az
+alperesi elsőfokú perköltséget a 32/2003. (VIII. 22.) IM rendelet 3. § (2) bekezdés a) pontja
+alapján vette figyelembe az alperesi pernyertes részre eső összegét 84.894 forint + áfa
+összegbenállapította meg(8.085.157forint5%-a404.258forint,annak21%-a84.894forint).
+Ezen összeget levonásba helyezte a másodfokú bíróság a felperes pernyertességére
+kiszámított elsőfokú perköltségből (3.096.800-84.894=3.011.906 forint + áfa, ehhez
+hozzáadódik még további 90.060 forint) és a különbözeti összegben marasztalta az alperest a
+Pp.83.§(1)bekezdésérefigyelemmel. 
+[84]              AfelperesPp.525.§(1)bekezdésealapjánmunkavállalóiköltségkedvezményre
+való jogosultsága folytán a pernyertességi/pervesztességi arányok módosulása az illeték
+viselésére vonatkozó rendelkezését annyiban érinti, hogy a felperes pervesztességére eső, az
+illetékekről szóló 1990. évi XCIII. törvény (továbbiakban: Itv.)39. § (1) bekezdése és 42. §
+(1) bekezdés a) pontja szerint 8.085.157 forint illeték alapjául szolgáló összeggel számított
+illetéket a Pp. 102. § (6) bekezdése alapján az állam viseli. Az alperes esetében a pervesztes
+részre eső illetéket kiszámítva leszállította a fizetendő összeget a másodfokú bíróság, annak
+megfizetésérevonatkozóelsőfokúítéletirendelkezéstnemérintve.
+Záró rendelkezések
+[85]               A fellebbezéssel vitássá tett összeg alapján a másodfokú eljárásban a
+pertárgyérték8.085.157forintvolt.
+[86]               Az alperes fellebbezése így kisebb részben, 21%-ban vezetett eredményre, így
+köteles viselni a felperes másodfokú eljárással felmerült perköltségét. A felperes a Pp. 81. §
+(1) bekezdése szerinti felszámításával a másodfokú eljárás idején hatályos, a bírósági
+eljárásban megállapítható ügyvédi és kamarai jogtanácsosi költségről szóló 17/2024. (XII. 9.)
+IM rendelet 2. § (1) bekezdése szerint az ügyvédi megbízási szerződés alapján a fellebbezési
+ellenkérelem elkészítésére 16,5 óra ügyvédi munkadíjként 462.000 forint + áfa, valamint a
+tárgyaláson való jelenlét idejére járó munkadíjban határozta meg a másodfokú perköltségét.
+Utóbbi összegét a másodfokú tárgyalás időtartama alapján (1 óra 40 perc) és a 28.000
+forint/óra + áfa alapján 46.667 forint + áfa összegben határozta meg a másodfokú bíróság.
+Emellett indokolt költségként 3.848 forint átutalási díj felmerültét is okirattal igazolta a
+felperes. Ezen összegeknek a felperesi pernyertességre (79%) eső hányada 401.847 forint +
+áfa, valamint 3.040 forint. A felperesi felszámítást az alperes nem kifogásolta, mérséklésre a
+17/2024. (XII. 9.) IM rendelet 4. § (1) bekezdése hivatalból nem, csak kérelem esetén ad
+lehetőséget.
+[87]               Az alperes másodfokú perköltségét 39,7 óra munkaidő ráfordítás alapján 5.869
+euró + áfa összegben határozta meg, csatolta az annak teljesítésére vonatkozó számlát,
+amelyben355,76HUFátváltásiárfolyamkerültrögzítésre.Afelpereskérelméreamásodfokú
+bíróság mérsékelt összegben állapította meg az alperesnek járó másodfokú perköltséget,
+
+--- Page 23 ---
+FővárosiÍtélőtábla 23
+2.Mf.31.146/2026/11
+egyetértett azzal az érveléssel, hogy a felszámított összeg jelentősen eltúlzott, aránytalan az
+elvégzett munkával. Az alperes három jogi képviselő munkájára (ügyvédjelölt, két ügyvéd,
+eltérő óradíjazással) határozta meg a munkadíját, a kimutatásból megállapítható, hogy a
+tevékenységek egyrészt többszörösen duplikáltak (egyeztetéseket, tervezet készítést,
+véglegesítést illetően). Másrészt nem állapítható meg az ügyvédjelölt önálló tevékenysége és
+az, hogy az ügyvéd által végzett munkával nem esik egybe, holott az ügyvédjelölt munkadíja
+csakakkorszámíthatófel,haazönálló,érdemitevékenységvolt.Önmagábanazakörülmény,
+hogy az alperes a megbízási díjat már megfizette a jogi képviselőjének, nem jelenti azt, hogy
+az teljes egészében áthárítható lenne az ellenérdekű félre. Mindez nem sérti a fél szerződéses
+szabadságát, mivel a bíróság arról határoz, hogy az ellenféllel szemben a megbízás szerinti
+díjból milyen összeg érvényesíthető indokolt perköltségként és e körben a tényleges
+munkamennyiségnek van jelentősége. Az alperes fellebbezése 16 oldal terjedelmű volt, a
+szakmai álláspontját már az elsőfokú eljárásban részletesen kifejtette, de olyan körülmény
+nem merült fel, ami további adatgyűjtést, jogi érvelés kidolgozását, olyan munkaidő
+ráfordítást igényelt az alperes részéről, amit a fellebbezés előkészítéseként, annak belső
+egyeztetéseként, írásba foglalásához, annak „véglegesítésére” elvégzett munka
+ellenértékeként érvényesíteni kívánt. Ezért a másodfokú bíróság a 17/2024. (XII. 9.) IM
+rendelet 4. § (1) és (2) bekezdésére figyelemmel 50%-al mérsékelt mértékben, 19,85
+munkaórában találta elfogadhatónak az alperes által elvégzett munkát, szemben az alperes
+felszámításában meghatározott óraszámmal. Emellett hangsúlyozza a másodfokú bíróság,
+hogy Magyarországon a törvényes fizetőeszköz a forint, a 17/2024. (XII. 9.) IM rendelet 2. §
+(5) bekezdése szerint a munkadíjat forintban kell felszámítani. Ezért az alperes
+költségjegyzéken benyújtott és euróban felszámított elsőfokú perköltségét a másodfokú
+bíróság figyelembe venni a perköltség megállapításánál nem tudta (BH2023. 198.) A
+perköltség megfizetése euróban nem írható elő. Így az alperesi pernyertességre (21%) eső
+összegetamásodfokúbíróságazalábbiakszerinthatároztameg:5.869euróx355,76forinttal
+átváltva =2.087.955forint,ennek50%-a1.043978forint,amelynek 21%-a219.235forintot
+tesz ki. Ezen összeget levonásba helyezte a másodfokú bíróság a felperes pernyertességére
+kiszámított másodfokú perköltségből, és a különbözetben (401.847 forint-219.235=182.612
+forint + áfa, továbbá 3.040 forint) marasztalta az alperest a Pp. 83. § (1) bekezdésére
+figyelemmel.
+[88]               A felperes munkavállalói költségkedvezményre való jogosultsága folytán a
+terhére eső, Itv. 47. § (1) bekezdése szerint számított fellebbezési illetéket a Pp. 102. § (6)
+bekezdése alapján az állam viseli. Az alperes a fellebbezésével egyidejűleg lerótt 646.813
+forint illetéket, így a pervesztességére eső illeték összegén felüli részt az Itv. 80. § (1)
+bekezdésg)pontjaalapjánazadóhatóságnálvisszaigényelheti.
+Budapest,2026.október29. 
+dr. Orosz Andrea s.k.                       dr. Szalai Beatrix s.k.               dr. Laczó Adrienn Lilla
+s.k.
+  atanácselnöke                                   előadóbíró                                            bíró
+
+--- Page 24 ---
+FővárosiÍtélőtábla 24
+2.Mf.31.146/2026/11

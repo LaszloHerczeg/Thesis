@@ -1,959 +1,827 @@
 ﻿lemma,score
-örökhagyó,9180.55
-végrendelet,8795.84
-hagyaték,2233.43
-r,1825.30
-örökös,1754.18
-hagyatéki,1264.82
-öröklés,1144.94
-r alperes,1090.20
-kötelesrész,1079.70
-végrendeleti,1006.41
-végrendelet érvénytelenség,951.27
-közjegyző,923.70
-néhai,885.35
-törvényes örökös,819.63
-magánvégrendelet,817.48
-halál,816.97
-írásbeli magánvégrendelet,777.28
-hagyatékátadó,707.21
-hagyatékátadó végzés,693.61
-végintézkedés,693.61
-belátási,674.48
-belátási képesség,663.05
-db,603.69
-örököl,603.06
-érvénytelenség,578.73
-rendű,568.21
-leszármazó,482.97
-törvényes öröklés,474.77
-örökhagyó hagyaték,466.49
-r felperes,416.03
-rendű alperes,414.22
-végrendelet érvénytelenség megállapítás,402.04
-település,394.21
-megtámadás,389.64
-örökhagyót,385.11
-örökhagyó név,378.15
-hagyatéki eljárás,369.27
-halál eset,364.14
-öröklés jogcím,362.83
-lévő összeg,357.14
-kelt végrendelet,343.16
-együttes jelenlét,342.33
-végrendelkező,342.33
-nyrt,336.79
-szükséges belátási,336.13
-szükséges belátási képesség,336.13
-gondnokság,326.88
-örökhagyó a végrendelet,323.34
-örökhagyó halál,320.38
-gondnokság alá,307.07
-tanú együttes,306.92
-vagyon,305.51
-vitel szükséges,304.62
-vitel szükséges belátási,304.62
-ügy vitel szükséges,304.62
-érvénytelenség megállapítás,300.80
-bank nyrt,297.17
-végrendelkezik,286.03
-aláír,273.48
-érvénytelen,272.43
-tanú együttes jelenlét,271.51
-hatálytalanság,265.67
-végrendelkezés,264.08
-végrendeleti tanú,259.70
-végrendelet megtámadás,253.07
-írásszakértő,252.10
-orvosi,238.62
-végrendeleti örökös,233.25
-nap kelt végrendelet,230.62
-bank,230.20
-betétszámla,227.83
-végrendelet megtétel,220.59
-képesség,216.00
-végzés,214.91
-öröklési,212.48
-írásminta,210.08
-ügy vitel,209.42
-kelt írásbeli,206.35
-megtétel,205.77
-ideiglenes,204.41
-rokon,201.38
-végrendelet érvényesség,200.68
-végrendelet az örökhagyó,198.98
-örökhagyó törvényes,198.98
-örökhagyó törvényes örökös,198.98
-alá helyezés,198.11
-gondnokság alá helyezés,198.11
-végrendelet érvényes,194.21
-örökhagyó végrendelet,194.21
-elhuny,189.62
-végrendelet aláírás,188.87
-öröklés rend,188.87
-forint érték,187.07
-írásbeli,186.68
-szám számú,183.08
-örökhagyó ír,182.91
-végrendelet érvénytelen,182.07
-cselekvőképesség,178.57
-végakarat,178.57
-ideiglenes hatály,174.11
-ír alá,173.37
-példány,171.87
-alperes ad,165.27
-cselekvőképtelen,165.27
-hatályú hagyatékátadó,165.27
-hatályú hagyatékátadó végzés,165.27
-kelt írásbeli magánvégrendelet,165.27
-hagyatéki vagyon,165.05
-zártkert,164.77
-gyermek,164.21
-ingatlan vagyon,160.05
-ingó,158.52
-névaláírás,157.56
-testvér,156.42
-hagyaték tartozó,154.04
-végrendelet tartalom,154.04
-örökhagyó származik,154.04
-közjegyzői,153.95
-házastárs,152.07
-származik,152.01
-felperes az örökhagyó,148.61
-kötelesrész iránti,148.58
-i-ii r,146.46
-kórház,144.43
-írásbeli végrendelet,143.04
-alperes név,141.97
-hatálytalanság megállapítás,141.66
-tulajdonjog,140.15
-kötelesrész iránti igény,138.68
-illetőleg hatálytalanság,137.18
-perbeli végrendelet,136.55
-kereshetőségi,134.20
-kereshetőségi jog,134.20
-betegség,133.75
-alperes ellen végrendelet,133.52
-hagyatéki tárgyalás,132.04
-ingó és ingatlan,132.04
-nyilvántartott,130.28
-igazságügyi írásszakértő,128.77
-ideiglenes hatályú,127.83
-minőség,126.12
-végrendelet szereplő,126.05
-írásszakértői,126.05
-érvénytelenség megállapítás iránt,125.75
-ideiglenes hagyatékátadó,121.03
-ideiglenes hagyatékátadó végzés,121.03
-ideiglenes hatályú hagyatékátadó,121.03
-p,120.26
-i-ii,119.21
-betét,119.00
-hagyaték tárgy,118.87
-örökhagyó származó,118.87
-eset maga örököl,118.05
-települési,117.27
-feleség,117.22
-otthon,116.92
-hagyatéki eljárás sor,114.32
-kér az megállapítás,114.32
-törvényes öröklés rend,114.32
-végrendeleti öröklés,114.32
-vitel,114.23
-végrendelet tesz,110.03
-kötelesrész jogosult,109.85
-megjelölésű,109.85
-örökhagyó testvér,108.96
-érvénytelenségi,107.07
-hatálytalanság megállapítás eset,106.24
-java szóló,105.97
-végrendelet tétel,105.04
-adásvételi,103.20
-érvényesség,101.71
-közjegyző közjegyző,100.69
-jognyilatkozat,100.22
-korábbi végrendelet,99.06
-látogat,99.06
-örökös a felperes,99.06
-jelenlét aláír,99.03
-végrendelkezési,99.03
-örökhagyó ír alá,99.03
-örökösi,99.03
-adásvételi szerződés,98.51
-cím szám,97.79
-hányad,95.99
-alperes hagy,94.54
-törvényes öröklés jogcím,94.54
-végrendelet alkot,94.54
-örökhagyó aláírás,94.54
-örökhagyó halál eset,94.54
-megnevezésű,93.77
-megtámadási,93.74
-allográf,91.54
-felperes apa,91.54
-felperes kötelesrész,91.54
-lévő aláírás,91.54
-számú folyószámla,91.54
-örökhagyó belátási,91.54
-örökhagyó belátási képesség,91.54
-megállapítás kér,91.53
-teher mentesül,91.45
-ingatlan cím,90.60
-tulajdoni hányad,90.60
-hiányzik,90.20
-alkotás,89.15
-tanú tanú,89.15
-végrendelet alkotás,89.15
-együttes jelenlét aláír,88.03
-darab,86.90
-cím szám alatti,84.93
-törvényes örökösi,84.03
-végrendelet alap,84.03
-írásszakértői vélemény,84.03
-örökösi minőség,84.03
-megállapítás iránt,83.97
-nevez,83.97
-bíróság tárgyalás,82.38
-másodfokú bíróság tárgyalás,82.38
-személy örökhagyó,82.38
-szív,82.38
-tett végrendelet,82.38
-életjáradéki,82.38
-férfi,82.20
-végzés az örökhagyó,80.02
-megtámadás jog,79.24
-pártfogó ügyvéd,79.24
-szereplő aláírás,79.24
-alaki,78.70
-jelenlét,78.36
-felperes kereshetőségi,77.89
-felperes kereshetőségi jog,77.89
-alap az alábbi,77.02
-alperes nevez,77.02
-huny,77.02
-hátrahagyás,77.02
-magánvégrendelet érvényes,77.02
-végrendeleti öröklés jogcím,77.02
-írásbeli magánvégrendelet érvényes,77.02
-megállapítás iránt indított,76.98
-folyószámla,76.83
-lap,76.83
-vezetett,75.05
-ingóság,74.78
-alap az örökhagyó,73.53
-hagyaték átadás,73.53
-végrendelet a ptk,73.53
-végrendelet tanú,73.53
-kitagadás,73.23
-kötelesrész cím,73.23
-megjelölésű ingatlan,73.23
-szám alatt felvett,73.23
-tör,73.23
-öröklés megnyílás,73.23
-szomszéd,72.85
-ingatlan cím szám,72.22
-örökség,72.22
-egyetemleges,71.50
-átmeneti,71.01
-értékű,70.03
-felperes indítvány,69.49
-elsődleges kereseti,69.34
-megtétel átmeneti,69.34
-minőség feltüntetés,69.34
-névtulajdonos,69.34
-r alperes rész,69.34
-tanú aláír,69.34
-törvényes örökösi minőség,69.34
-örökhagyó a felperes,69.34
-örökhagyói,69.34
-felperes név,66.51
-zárójelentés,66.23
-egyenleg,65.67
-adomány,64.08
-diagnózis,64.08
-eset szóló,64.08
-festmény,64.08
-hagyomány,64.08
-halál eset szóló,64.08
-józsef,64.08
-nyomtatott,64.08
-néh,64.08
-rendszámú,64.08
-temetési költség,64.08
-viselt,64.08
-végrendelet elkészítés,64.08
-szellemi,63.47
-alábbi tényállás állapít,63.02
-elhunyt,63.02
-eset a tanú,63.02
-hagyaték képező,63.02
-jelenlét ír,63.02
-kelte hely,63.02
-magánvégrendelet tanú,63.02
-okirat kitűnik,63.02
-viszony érvénytelen,63.02
-végintézkedés hátrahagyás,63.02
-írásbeli magánvégrendelet tanú,63.02
-örökölhet,63.02
-élettárs,63.02
-megállapítás eset,62.98
-környéki,62.74
-környéki törvényszék,62.74
-illetőség,61.94
-összehasonlító,61.16
-kezelés,60.94
-bejegyzés,60.13
-érvénytelenség megállapítás iránti,59.61
-alá a végrendelet,59.43
-hagy a vagyon,59.43
-java szóló juttatás,59.43
-kelt végrendelet érvénytelenség,59.43
-kezű,59.43
-kiesett,59.43
-okirati tanú,59.43
-példány benyújt,59.43
-származás,59.43
-szóló juttatás,59.43
-szám helyrajzi,58.71
-tünet,58.71
-kórházi,57.77
-hozzátartozó,56.95
-kelte,55.75
-kizáró gondnokság,54.92
-kizáró gondnokság alá,54.92
-megtámadás jogosult,54.92
-nap kelt írásbeli,54.92
-végrendelet szereplő aláírás,54.92
-¼,54.92
-írt végrendelet,54.92
-rend,54.36
-alkot,53.26
-gondozó,53.20
-szakértelem,53.20
-kézírás,52.98
-temetési,52.98
-ferenc,52.84
-akarati,52.52
-fellebbezési határidő,52.52
-közjegyző a hagyaték,52.52
-megnyílt,52.52
-végrendeleti minőség,52.52
-érvényes végrendelet,52.52
-ír és aláír,52.52
-örökhagyó a halál,52.52
-hatályú,52.26
-pszichiátriai,52.14
-sk,51.90
-alperes tulajdonjog,51.26
-bizonyító,51.21
-megnyílás,50.97
-per meghoz,50.57
-visszavonás,50.11
-pártfogó,49.92
-gondozás,49.70
-bíróság állapít,49.55
-alap a hagyaték,49.53
-alap a végrendelet,49.53
-aláírt végrendelet,49.53
-családi állapot,49.53
-együttes jelenlét ír,49.53
-hozzátartozó java,49.53
-hozzátartozó java szóló,49.53
-jognyilatkozat megtétel,49.53
-jogosult a végrendelet,49.53
-juttatás érvénytelen,49.53
-közjegyzői díj,49.53
-nap az örökhagyó,49.53
-nevezés,49.53
-rész az örökhagyó,49.53
-szellemi képesség,49.53
-tanú a végrendelet,49.53
-végintézkedés hiány,49.53
-érvénytelenség és hatálytalanság,49.53
-örökhagyó hagyaték képező,49.53
-öröklés kiesett,49.53
-örököl vagy teher,49.53
-örökös nevezés,49.53
-vagyontárgy,48.76
-közreműködő,48.67
-különleges szakértelem,46.97
-élő,46.91
-belterület,46.77
-gyógyszer,46.77
-intézet,46.77
-tűrés,46.71
-előtte,46.36
-orvosi dokumentáció,46.36
-haszonélvezet,45.87
-aláírásminta,45.77
-amennyiben az örökhagyó,45.77
-baráti kapcsolat,45.77
-demencia,45.77
-dr b,45.77
-együttes jelen,45.77
-elsődleges kereseti kérelem,45.77
-fél viszony,45.77
-hagyaték tárgy képező,45.77
-hagyatéki tartozás,45.77
-képesség birtok,45.77
-magánokirat,45.77
-név felperes,45.77
-peres fél viszony,45.77
-rész átadott,45.77
-számla lévő,45.77
-szülő hely,45.77
-település szám,45.77
-viselés a kötelezettség,45.77
-végintézkedés megtétel,45.77
-végrendelet megtámadás jog,45.77
-érintett végrendelet,45.77
-érvénytelen tekint,45.77
-közeli,45.56
-állam által előlegezett,45.23
-indokolás ellen irányul,44.51
-alap kötelez,44.38
-előlegezett költség,44.01
-édesapa,43.47
-juttat,43.43
-kiesik,43.33
-közreműködés,42.85
-megállapítás irányuló,42.24
-felperes törvényes,41.52
-indított per meghoz,41.52
-cselekvőképes,41.10
-magánszakértő,41.10
-végzés alap,41.10
-képviselt felperes név,40.87
-lakóház,40.77
-átadott,40.77
-érvénytelenség megállapítás irányuló,40.77
-bekezdés alap kötelez,39.94
-halál követő,39.74
-zoltán,39.74
-aláírás szerepel,39.62
-eset vagyon,39.62
-fellebbezési határidő lejárta,39.62
-felperes a végrendelet,39.62
-hagyatéki ügy,39.62
-halál eset vagyon,39.62
-hiány az örökhagyó,39.62
-illetőleg a hatálytalanság,39.62
-illetőleg ez hozzátartozó,39.62
-magánvégrendelet érvénytelen,39.62
-megtámadási ok alap,39.62
-r alperes java,39.62
-szóló juttatás érvénytelen,39.62
-tanú jelenlét,39.62
-végintézkedés marad,39.62
-végrendelet a felperes,39.62
-végrendelet hiány,39.62
-végrendelet készítés,39.62
-végrendelet szöveg,39.62
-érdem tárgyalás,39.62
-érvényesített megtámadási,39.62
-örökhagyó után végintézkedés,39.62
-örökhagyó írásbeli,39.62
-öröklés jogosult,39.62
-ügy érdem tárgyalás,39.62
-családi,39.12
-arányú,37.53
-egészségi,37.53
-idős,37.53
-költségmentesség,36.94
-beszerez,36.83
-lakó,36.83
-személyes költségmentesség,36.83
-készpénz,36.75
-alperes által viselt,36.62
-bejegyzés kerül,36.62
-egymás között egyenlő,36.62
-felperes törvényes örökösi,36.62
-földhivatali,36.62
-gépírás,36.62
-hatályos ismer,36.62
-illetőleg hatálytalanság megállapítás,36.62
-illő,36.62
-iránti kereset előterjesztés,36.62
-jelenlét ír alá,36.62
-jognyilatkozat megtétel átmeneti,36.62
-kivett,36.62
-kivett lakóház,36.62
-kori,36.62
-képesség rendelkezik,36.62
-képtelen,36.62
-kötelesrész illet,36.62
-magánvégrendelet érvényesség,36.62
-nap elhuny,36.62
-nyilatkozat tekintet,36.62
-számla lévő összeg,36.62
-számú hagyatékátadó,36.62
-teher viselés,36.62
-végrendelet található,36.62
-végrendelet ír,36.62
-végrendeleti rendelkezés,36.62
-ápolási,36.62
-értelem az örökhagyó,36.62
-írásbeli magánvégrendelet érvényesség,36.62
-örökhagyó házastárs,36.62
-öröklési rend,36.62
-örökrész,36.62
-bankszámla,36.33
-tulajdonjog bejegyzés,35.68
-fellebbezés előterjesztő,35.51
-egyenlő arány,35.45
-alkotott,35.23
-magánszakértői vélemény,35.23
-alábbi tényállás,34.17
-vizsgálat alap,34.17
-alap a bíróság,34.13
-aláírt,33.41
-ingatlan-nyilvántartás,33.41
-jogi képviselet,33.26
-beszélget,33.12
-hely és idő,33.12
-készítő,33.12
-másolat,33.12
-nagyszülő,33.12
-talál az alperes,33.12
-benyújt,33.10
-egészségi állapot,32.84
-ingatlan tulajdonjog,32.84
-beszerzett,32.84
-képező ingatlan,32.05
-aggálytalan,31.26
-aláíró,31.14
-jegyez,31.07
-z,30.72
-felperes édesapa,30.58
-határidő kapcsolatos,30.58
-kötelez a pervesztes,30.58
-róla,30.58
-tartott tárgyalás,30.58
-teljesítési határidő kapcsolatos,30.58
-család,30.06
-felvesz,30.06
-hatálybalépés,30.06
-jogi képviselet kötelező,30.06
-kereseti kérelm,30.06
-képviselet kötelező,30.06
-vall,30.06
-aláírás valódiság,29.36
-baráti,29.36
-hrsz,29.36
-kóros,29.36
-megalkotás,29.36
-nyugdíj,29.36
-orvosi irat,29.36
-szám helyrajzi szám,29.36
-ápol,29.36
-felvétel,29.14
-udvar,28.98
-bíróság tájékoztat,28.65
-clxxvii,28.48
-egyedüli,28.48
-évi clxxvii,28.48
-tényállás állapít,28.14
-tárgyalás tartás,28.03
-képvisel,27.57
-tárgyalás kívül bírálhat,27.57
-ítélőtábla előtti,27.57
-ítélőtábla előtti eljárás,27.57
-alap a rendelkező,27.46
-arány örököl,27.46
-arányú tulajdonjog,27.46
-bekezdés szerint gondnokság,27.46
-bíróság az örökhagyó,27.46
-bíróság megkeres,27.46
-cselekvőképtelen személy,27.46
-cselekvőképtelen személy jognyilatkozat,27.46
-cxxx tv,27.46
-egyedüli örökös,27.46
-elbírálás szempont szükségtelen,27.46
-elmeállapot,27.46
-elrendelhet,27.46
-előterjesztett közös,27.46
-előterjesztett közös kérelem,27.46
-előtte ír,27.46
-ember halál,27.46
-fellebbezés hatálytalan,27.46
-fellebbezés tárgyalás kívüli,27.46
-fizikai állapot,27.46
-foglalt végrendelet,27.46
-gondolat,27.46
-hagyaték ideiglenes,27.46
-hagyaték megnyílta,27.46
-hagyaték teljes hatály,27.46
-hagyatéki vagyontárgy,27.46
-hagyatékátadó végzés foglalt,27.46
-halál megelőző,27.46
-hamisít,27.46
-hatályú válik,27.46
-ingatlan az örökhagyó,27.46
-irányuló bizonyítási,27.46
-irányuló bizonyítási indítvány,27.46
-kelt végintézkedés,27.46
-kelt végrendelet érvényes,27.46
-kezelés sor,27.46
-kiesett szülő,27.46
-kiesett szülő hely,27.46
-kifejezett nyilatkozat kizárhat,27.46
-kihallgat,27.46
-kizárhat,27.46
-kizárhat a törvényes,27.46
-kizárólag az örökhagyó,27.46
-közvégrendelet,27.46
-lejárta előtt előterjesztett,27.46
-leszármazó örököl,27.46
-magánvégrendelet a végrendelkező,27.46
-magánvégrendelet érvénytelenség,27.46
-magánvégrendelet érvénytelenség megállapítás,27.46
-megnyílta,27.46
-nap tett,27.46
-nyilatkozat kizárhat,27.46
-per igazságügyi,27.46
-rendelkezik ak,27.46
-rész fizet,27.46
-személy java,27.46
-személy jognyilatkozat,27.46
-személy örökös,27.46
-személy örökös nevezés,27.46
-számú hagyatékátadó végzés,27.46
-származó írásminta,27.46
-tanú aláíró,27.46
-tartalom ismer,27.46
-tekintet a hagyaték,27.46
-tesz kifejezett,27.46
-tesz kifejezett nyilatkozat,27.46
-tárgyalás kívüli,27.46
-tétel működik,27.46
-tétel működik köz,27.46
-tűrés kér kötelez,27.46
-viselt temetési,27.46
-viselt temetési költség,27.46
-vonatkozó a felperes,27.46
-végintézkedés eset,27.46
-végrendelet a peres,27.46
-végrendelet ak,27.46
-végrendelet felperes,27.46
-végrendelet megalkotás,27.46
-végrendelet tanú aláíró,27.46
-végrendelet tartalom ismer,27.46
-végrendelet tesz kifejezett,27.46
-végrendelet tétel működik,27.46
-végrendelet örökhagyó,27.46
-végrendelkezési akarat,27.46
-álló teher,27.46
-álló teher viselés,27.46
-érdemi tárgyalás,27.46
-érdemtelen,27.46
-értelem a végrendelet,27.46
-érték alap,27.46
-érvényes fogad,27.46
-érvényesség nem feltétel,27.46
-évi cxxx tv,27.46
-írathat,27.46
-írásbeli magánvégrendelet érvénytelenség,27.46
-örökhagyó egészségi,27.46
-örökhagyó egészségi állapot,27.46
-örökhagyó hagyatéki,27.46
-örökhagyó származó írásminta,27.46
-örökhagyó szó,27.46
-öröklés cím,27.46
-öröklés kiesett szülő,27.46
-öröklés kiesik,27.46
-öröklés megnyílt,27.46
-örökös az alperes,27.46
-örökös rész,27.46
-összehasonlító írásminta,27.46
-ingyenes,27.40
-hivatkozhat,27.09
-engedélyezés,26.81
-kézbesítés számított,26.81
-előtti eljárás,26.72
-kezelt,26.72
-közbenső,26.72
-megállapítás iránti kereset,26.72
-pár,26.72
-találkozik,26.72
-mentesül,26.69
-dokumentáció,26.56
-megállapítás iránti,26.56
-felhatalmazó,26.49
-felhatalmazó rendelkezés,26.49
-felhatalmazó rendelkezés szóló,26.49
-hatálybalépés összefüggő,26.49
-hatálybalépés összefüggő átmeneti,26.49
-kereset alaptalan,26.49
-kereset az megállapítás,26.49
-kihirdet,26.49
-rendelkezés szóló,26.49
-tárgyalás kívül határoz,26.49
-átmeneti és felhatalmazó,26.49
-összefüggő átmeneti,26.49
-pénz,26.47
-következtet,26.22
-indítvány teljesítés,26.07
-magánszakértői,26.07
-megjelölt ingóság,26.07
-tanú hallgat,26.07
-megkeres,25.57
-említés,25.48
-felperes nyilatkozat,25.48
-jog hiány,25.48
-közreműködő személy,25.48
-lemondás,25.48
-ptké,25.48
-tartási,25.48
-osztály,25.39
-aggályos,24.65
-meghatalmazott,24.55
-nap belül fellebbezés,24.55
-osztálya,24.55
-per beszerzett,24.55
-tájékoztat a fél,24.55
-megszerez,23.63
-alperes egyetemleges,23.49
-díj álló,23.49
-egymás közötti,23.49
-es,23.49
-ft eljárási,23.49
-ft eljárási illeték,23.49
-indítvány a bíróság,23.49
-irányuló indítvány,23.49
-kereset előterjesztés,23.49
-kezelés részesül,23.49
-kifejezett nyilatkozat,23.49
-költség álló,23.49
-méltánytalan,23.49
-számítógép,23.49
-tulajdon kerül,23.49
-fél bármelyik,23.45
-tanúkénti,23.38
-okirati,23.36
-fellebbezés van hely,23.31
-gépkocsi,23.30
-érdekelt,22.73
-fellebbezés tárgyalás,21.94
-kötelez a bíróság,21.73
-betű,21.72
-feltevés,21.72
-fia,21.72
-juttatott,21.72
-kérhet tárgyalás,21.72
-letét,21.72
-lány,21.72
-nap tartott tárgyalás,21.72
-tulajdon képező ingatlan,21.72
-végzés helybenhagy,21.72
-ezután,20.71
-különleges,20.71
-alperes perköltség,20.46
-fellebbezés kérhet,20.46
-pénzösszeg,20.46
-tud nyilatkozik,20.46
-felperes perköltség,20.40
-bíróság az ügy,20.39
-clxxvii törvény,20.39
-eredeti példány,20.39
-ismerős,20.39
-kizárható,20.39
-laikus,20.39
-száll,20.39
-évi clxxvii törvény,20.39
-eljárás az ítélet,20.04
-felperes hivatkozik,20.04
-indítványozhat,20.04
-zavar,20.04
-ft perköltség,19.89
-beszél,19.32
-készítés,19.32
-felperes kér,19.18
-közös tulajdon,19.18
-ügyvéd által képviselt,18.12
-előterjesztett kereset,17.93
-felperes terhel,17.93
-visszavon,17.93
-előterjesztő,17.64
-bíróság a felperesi,17.61
-diagnosztizál,17.61
-eljárás irat,17.61
-emlékezik,17.61
-engedélyezés iránti,17.61
-engedélyezés iránti kérelem,17.61
-felperes azon álláspont,17.61
-felperes által becsatolt,17.61
-jelen bíróság,17.61
-keltezésű,17.61
-körülmény megállapítás,17.61
-közeli időpont,17.61
-megfigyelhető,17.61
-megismerés,17.61
-működik köz,17.61
-szabad rendelkezhet,17.61
-szempont szükségtelen,17.61
-tanú a vallomás,17.61
-temetés,17.61
-tesz említés,17.61
-tény megállapítás,17.61
-törvény hatálybalépés összefüggő,17.61
-tűrés kér,17.61
-ugyanez a nap,17.61
-végzés megállapít,17.61
-zárt,17.61
-örökös az örökhagyó,17.61
-családtag,17.38
-felperes teljes személyes,17.38
-fél rész,17.38
-jelentős tény,17.38
-kereshetőségi jog hiány,17.38
-lassú,17.38
-lemond,17.38
-pillanat,17.38
-rendelkezés nem tartalmaz,17.38
-szabad bizonyítás,17.38
-tartalmú nyilatkozat,17.38
-életszerűtlen,17.38
-bírálhat,16.90
-fővárosi ítélőtáblá,16.90
-igény érvényesítés,16.90
-bizonyítás elrendelés,16.70
-dönthet,16.70
-fél a fellebbezés,16.70
-hiteles,16.70
-közös kérelem,16.70
-mindegyik,16.70
-pertárgy érték,16.70
-pont megjelölt,16.70
-rész ad,16.70
-társasházi,16.70
-valódiság,16.70
-egyértelmű megállapítható,16.44
-j,16.44
-szorul,16.44
-alap ad,16.37
-határidő lejárta,16.37
-végzés foglalt,16.37
-feltüntetés,15.69
-illetékfeljegyzési,15.69
-illetékfeljegyzési jog,15.69
-munkadíj álló perköltség,15.53
-nap tartott,15.53
-felperes álláspont,14.49
-marasztalás kér,14.49
-életkor,14.49
-előzetes végrehajthatóság,14.21
-jogi képviselő közreműködés,14.21
-képviselő közreműködés,14.21
-meglét,13.70
-rendelkezhet,13.70
-jogvita elbírálás,13.44
-valamelyik,13.44
-alap elfogad,13.36
-alperes a kereseti,13.36
-elrendel,13.36
-felperes terjeszt,13.36
-felperes terjeszt elő,13.36
-felperes tulajdonjog,13.36
-felperes által előterjesztett,13.36
-joghatás,13.36
-jogvita elbírálás szempont,13.36
-kiadmány,13.36
-kitűnő,13.36
-nyilvánít,13.36
-orvos,13.36
-pervitel,13.36
-étkezés,13.36
-alapított fellebbezés,13.03
-alapított fellebbezés közvetlen,13.03
-anyagi jogszabály megsértés,13.03
-bizonyítás elv,13.03
-előadva,13.03
-előterjesztett bizonyítási,13.03
-előterjesztett bizonyítási indítvány,13.03
-felkért,13.03
-fellebbezés közvetlen,13.03
-feltételezhető,13.03
-fokozatos,13.03
-hirtelen,13.03
-jogszabály megsértés,13.03
-jogszabály megsértés alapított,13.03
-kiesés,13.03
-közvetlen a kúria,13.03
-kúria bírál,13.03
-megsértés alapított fellebbezés,13.03
-per jelentős,13.03
-per jelentős tény,13.03
-szabad bizonyítás elv,13.03
-szakértő rendel,13.03
-tartozó vagyontárgy,13.03
-tekintet az ítélőtábla,13.03
-tulajdonosváltozás,13.03
-törvény hatálybalépés,13.03
-tűrés kötelez,13.03
-viszonyított,13.03
-írhat,13.03
-ítélkezés alap,13.03
-alperesi képviselő,12.94
-elnevezésű,12.94
-rögzítve,12.94
-törvényszék a dr,12.94
-költség megfizetés vonatkozik,12.07
-megfizetés vonatkozik,12.07
-csatolt okirat,10.96
-tárgyalás tart,10.96
-alperesi indítvány,10.35
-befejező,10.35
-fellebbezés folytán eljárt,10.35
-folytán eljárt,10.35
-gondozási,10.35
-ingatlan vonatkozás,10.35
-kereseti kérelem elutasítás,10.35
-minimális,10.35
-per a bíróság,10.35
-perköltség való marasztalás,10.35
-törvény eltérő,10.35
-valódi,10.35
-x,10.35
-ágnes,10.35
-alap az állam,10.02
-alperes egymás,10.02
-bh,10.02
-bíróság nem vizsgál,10.02
-engedélyezés kapcsolatos,10.02
-keltezés,10.02
-kezelő,10.02
-kifejtett indok,10.02
-kormányhivatal,10.02
-körülmény mérlegelés,10.02
-megállapítás figyelem,10.02
-pf,10.02
-rendelkezés érvénytelenség,10.02
-részletfizetés engedélyezés kapcsolatos,10.02
-sajátosság,10.02
-sor tett,10.02
-személyes költségmentesség folytán,10.02
-támadható,10.02
-tény állítás,10.02
-végzés az alperes,10.02
-évtized,10.02
-ítélkezés,10.02
-felperes jogi,8.96
-felsorolás,8.96
-javasol,8.96
-közreműködés nélkül eljáró,8.96
-rögzítés kerül,8.96
-tűnik,8.96
-alperes elsődleges,7.77
-alperes hivatkozik,7.77
-birtok lévő,7.77
-bizonyul,7.77
-bíróság elutasít,7.77
-felperes jogi képviselő,7.77
-hiteléül,7.77
-hivatal elutasít,7.77
-kiadmány hiteléül,7.77
-költségmentesség folytán,7.77
-külön-külön,7.77
-megsértés alapított,7.77
-minősülő,7.77
-nyer bizonyítás,7.77
+végrendelet,9645.52
+örökhagyó,9453.44
+hagyaték,2206.10
+néhai,1837.33
+örökös,1573.15
+hagyatéki,1339.86
+r,1262.21
+r alperes,1247.95
+végrendeleti,1180.30
+öröklés,1077.94
+közjegyző,1071.89
+végrendelet érvénytelenség,1056.46
+belátási,998.14
+belátási képesség,991.11
+magánvégrendelet,923.13
+kötelesrész,903.86
+írásbeli magánvégrendelet,881.54
+halál,846.21
+törvényes örökös,743.18
+örököl,682.71
+rendű,681.41
+végintézkedés,674.59
+hagyatékátadó,594.39
+hagyatékátadó végzés,586.13
+érvénytelenség,582.22
+törvényes öröklés,577.06
+rendű alperes,530.83
+hagyatéki eljárás,512.04
+gondnokság,493.59
+végrendelet érvénytelenség megállapítás,488.98
+özvegyi,467.22
+gondnokság alá,448.02
+örökhagyó hagyaték,418.79
+örökhagyó halál,411.35
+törvényes,410.25
+szükséges belátási,401.45
+szükséges belátási képesség,401.45
+végrendelkezés,399.92
+végrendelkező,398.57
+vitel szükséges,391.22
+ügy vitel szükséges,391.22
+vitel szükséges belátási,375.13
+érvénytelenség megállapítás,369.77
+település,369.46
+végrendeleti tanú,359.17
+érvénytelen,349.57
+végrendelkezik,344.21
+öröklés jogcím,342.07
+vagyon,326.37
+együttes jelenlét,319.93
+db,309.29
+örökhagyót,309.28
+tanú együttes,302.62
+alá helyezés,300.81
+gondnokság alá helyezés,294.41
+kelt végrendelet,291.44
+ügy vitel,287.23
+leszármazó,282.40
+tanú együttes jelenlét,269.04
+örökhagyó származik,268.84
+r felperes,264.15
+örökhagyó a végrendelet,261.90
+hatálytalanság,253.05
+települési,248.79
+írásszakértő,248.16
+örökhagyó név,247.82
+ideiglenes hatály,247.64
+végrendelet aláírás,246.93
+tulajdonjog,244.85
+képesség,243.14
+érvénytelenség megállapítás iránt,241.79
+végrendelet érvényes,239.45
+megtámadás,236.88
+írásbeli,224.79
+özvegyi haszonélvezeti,223.04
+özvegyi haszonélvezeti jog,223.04
+írásszakértői,221.80
+ingatlan cím,221.27
+végrendelet az örökhagyó,219.79
+végrendelet érvénytelen,217.00
+öröklési,217.00
+kelt írásbeli magánvégrendelet,214.74
+cselekvőképtelen,214.64
+végrendelet érvényesség,214.05
+halál eset,213.65
+végrendeleti örökös,211.59
+özvegyi jog,208.69
+származik,203.95
+alperes ellen végrendelet,201.49
+aláír,200.55
+lévő összeg,193.45
+végrendelet készítés,193.02
+ír alá,191.75
+cselekvőképesség,191.53
+névaláírás,189.79
+túlélő,185.86
+túlélő házastárs,185.86
+végrendelet megtétel,185.61
+tartási szerződés,184.84
+végrendelet megtámadás,177.69
+öröklés rend,174.51
+kelt írásbeli,169.25
+hagyaték tárgy,168.63
+végrendelet szereplő,165.44
+örökhagyó ír,165.44
+végrendelkezési,164.56
+vitel,164.22
+megállapítás iránt,163.43
+örökhagyó törvényes,162.38
+örökhagyó törvényes örökös,162.38
+haszonélvezeti,159.07
+törvényes öröklés jogcím,157.40
+haszonélvezeti jog,156.95
+betétszámla,155.02
+írásminta,153.61
+írásszakértői vélemény,151.66
+megtétel,151.38
+felperes az örökhagyó,150.25
+érvényes,149.12
+végrendeleti öröklés,145.42
+nap kelt végrendelet,144.76
+szereplő aláírás,141.65
+megállapítás iránt indított,141.26
+néh,140.81
+elhuny,139.19
+bank,138.76
+hagyatéki vagyon,138.21
+igazságügyi írásszakértő,138.21
+örökhagyó végrendelet,137.87
+tulajdoni,136.52
+végrendelet lévő,136.30
+alperes ad,135.94
+p,135.12
+hagyatéki tárgyalás,134.90
+lakóház,134.89
+végakarat,134.40
+tulajdoni hányad,133.59
+írásbeli végrendelet,131.62
+közjegyzői,131.32
+lévő aláírás,131.17
+ingatlan vagyon,128.37
+alaki,125.77
+hanyatlás,125.18
+megjelölésű,123.91
+hrsz,123.27
+ideiglenes,121.96
+hagyatéki eljárás sor,121.63
+hányad,121.08
+szellemi hanyatlás,119.49
+szám alatt felvett,119.49
+kötelesrész iránti,119.25
+örökhagyó származó,119.25
+végrendelet tartalom,115.20
+ideiglenes hagyatékátadó,114.67
+ideiglenes hagyatékátadó végzés,114.67
+szellemi állapot,113.80
+kötelesrész iránti igény,113.29
+érvényesség,113.07
+végrendelet szereplő aláírás,111.88
+egyetemleges,110.95
+felperes a végrendelet,110.29
+ingó,110.28
+hiányzik,108.88
+hagyaték átadás,108.80
+alperes özvegyi,108.11
+örökhagyó belátási,108.11
+örökhagyó belátási képesség,108.11
+hatályú hagyatékátadó,107.92
+hatályú hagyatékátadó végzés,107.92
+örökhagyó aláírás,107.92
+java szóló,107.32
+hatálytalanság megállapítás,103.40
+jogcím,102.90
+képesség tartós,102.42
+visszavonás,102.42
+hagyaték tartozó,102.40
+ideiglenes hatályú,102.01
+képesség hiány,101.36
+végrendeleti öröklés jogcím,100.17
+nap kelt írásbeli,98.72
+örökhagyó ír alá,98.72
+bejegyzés,98.46
+orvosi,98.10
+vagyontárgy,96.98
+jelenlét aláír,96.51
+alkotás,96.00
+betét,95.40
+tanú tanú,95.40
+törvényes öröklés rend,94.43
+végrendelet tanú,94.43
+feleség,93.43
+perbeli végrendelet,92.93
+végrendelet alaki,92.93
+alperes hagy,92.14
+illetőleg hatálytalanság,92.14
+kezű,92.14
+végintézkedés hiány,92.14
+belátási képesség tartós,91.04
+cselekvőképtelenség,91.04
+kötelesrész jogosult,91.04
+adásvételi,90.76
+testvér,90.57
+eset maga örököl,89.61
+cselekvőképes,89.44
+felperes kötelesrész,89.44
+örökhagyó élet,89.44
+készítés,89.02
+vételár,88.92
+megtámadási,87.69
+élettárs,87.24
+nyilvántartott,87.02
+férj,86.64
+illetőség,85.65
+végrendelet tesz,85.56
+részítélet,85.49
+haszonélvezet,85.15
+udvar,84.74
+elhunyt,83.78
+felvett,83.47
+örökhagyó testvér,83.47
+ideiglenes hatályú hagyatékátadó,83.20
+hatálytalanság megállapítás eset,82.72
+szellemi,82.23
+kereshetőségi,81.88
+kereshetőségi jog,81.88
+együttes jelenlét aláír,80.94
+hátrahagyás,80.94
+alperes az örökhagyó,80.54
+végrendelet alkotás,80.54
+végrendelet tétel,80.54
+örökös a felperes,80.54
+özvegy,80.54
+érvénytelenségi,80.45
+nap kelt,79.53
+összehasonlító,79.22
+adásvételi szerződés,78.39
+ingó és ingatlan,78.25
+betegség,76.98
+egyenlő arány,76.76
+példány,76.08
+jelenlét,75.13
+győri ítélőtábla,75.05
+elsődleges kereseti,74.35
+végrendelet elkészítés,74.35
+örökség,74.35
+magánvégrendelet érvényes,74.20
+teher mentesül,74.20
+írásbeli magánvégrendelet érvényes,74.20
+végrendelet lévő aláírás,73.97
+örökhagyó édesanya,73.97
+érvénytelenség megállapítás iránti,73.72
+eredeti példány,72.44
+végrendelet hiány,72.39
+akarati,71.55
+rész az örökhagyó,71.55
+megállapítás kér,71.48
+győri,70.76
+végrendelet alap,70.40
+örökösi,70.40
+belterület,69.65
+ingóság,69.43
+jegyez,69.22
+belátási képesség hiány,68.28
+eljáró közjegyző,68.28
+rendszámú,68.28
+temetési költség,68.28
+amennyiben az örökhagyó,68.15
+végrendelet alkot,68.15
+örökhagyó halál eset,68.15
+minőség,67.11
+hagyaték ideiglenes,65.81
+huny,65.81
+viszony érvénytelen,65.81
+örökhagyó a halál,65.81
+kizáró gondnokság,65.59
+kizáró gondnokság alá,65.59
+lap,64.49
+közreműködő,64.38
+jelenlét ír,64.00
+végrendelet a ptk,64.00
+kér az megállapítás,64.00
+érvénytelenség megállapítás irányuló,63.27
+tűrés,63.21
+valószínűség,63.12
+hagyaték tartozik,62.59
+hrsz alatti,62.59
+józsef,62.59
+megjelölésű ingatlan,62.59
+végrendeleti rendelkezés,62.59
+felperes név,62.52
+aláíró,62.33
+alá a végrendelet,61.95
+megtétel átmeneti,61.95
+minőség feltüntetés,61.95
+névtulajdonos,61.95
+örökösi minőség,61.95
+egyenlő,61.29
+beszerzés,60.56
+forgalmi,60.10
+értékű,60.06
+cím szám,59.91
+elsődleges kereseti kérelem,59.62
+hagyatéki hitelezői,59.62
+hagyatéki hitelezői igény,59.62
+képesség teljes hiányzik,59.62
+magánvégrendelet érvényesség,59.62
+végrendelkezés időpont,59.62
+végrendelkezési szándék,59.62
+írásbeli magánvégrendelet érvényesség,59.62
+örökhagyói,59.62
+magánvégrendelet érvénytelen,59.23
+másolat,58.51
+jognyilatkozat megtétel,57.60
+kelte hely,57.60
+okirat kitűnik,57.60
+tanú jelenlét,57.60
+végintézkedés hátrahagyás,57.60
+ír és aláír,57.60
+kórház,57.41
+fia,57.10
+ingatlan tulajdonjog,57.10
+földhivatal,57.03
+alperes özvegyi haszonélvezeti,56.90
+halál időpont,56.90
+kötelesrész cím,56.90
+érvényes ismer,56.90
+öröklési igény,56.90
+ingatlan-nyilvántartás,56.88
+megállapítás irányuló,56.61
+i-ii,55.72
+kórházi,55.29
+mérték hiányzik,54.56
+kel,54.38
+baráti,53.66
+hagyaték tárgy képező,53.66
+kér a hagyaték,53.66
+szellemi képesség,53.66
+szóló juttatás,53.66
+törvényes örökösi,53.66
+örökhagyó a felperes,53.66
+kelte,53.54
+cím szám alatti,53.47
+ingatlan cím szám,53.37
+pf,52.92
+pszichiátriai,52.19
+sk,51.95
+helyrajzi szám,51.89
+egészségi,51.86
+aláírás az örökhagyó,51.21
+kézírás,51.21
+lévő névaláírás,51.21
+megtámadás jog,51.21
+r alperes rész,51.21
+vagyon örökös,51.21
+végrendelet érvényes ismer,51.21
+örökrész,51.21
+közjegyző a hagyaték,51.20
+végrendeleti minőség,51.20
+végzés az örökhagyó,51.20
+megállapítás eset,51.20
+zárójelentés,50.66
+alperes nevez,49.56
+illetőleg a hatálytalanság,49.56
+tanú aláíró,49.56
+beszerzett,49.27
+édesapa,48.46
+pártfogó ügyvéd,48.43
+bíróság állapít,48.21
+tünet,47.94
+eset a tanú,47.88
+szakértelem,47.84
+alap az örökhagyó,47.70
+együttes jelenlét ír,47.70
+hagyaték képező,47.70
+ingatlan az örökhagyó,47.70
+java szóló juttatás,47.70
+jelenlét ír alá,47.70
+közvégrendelet,47.70
+okirati tanú,47.70
+r alperes java,47.70
+érték alap,47.70
+örökhagyó házastárs,47.70
+felperes kereshetőségi,47.68
+felperes kereshetőségi jog,47.68
+közreműködés,47.41
+egészségi állapot,46.88
+szám helyrajzi,46.76
+felperes java,46.56
+vezetett,46.17
+minta,45.95
+megtámadás jogosult,45.52
+szükséglet biztosít,45.52
+tanú aláír,45.52
+törvényes örökösi minőség,45.52
+írt végrendelet,45.52
+előtte,45.50
+laikus,45.28
+halál követő,45.13
+elkészítés,44.40
+rend,44.08
+örökölt,44.03
+halál megelőző,43.37
+végintézkedés marad,43.37
+írásbeli magánvégrendelet érvénytelen,43.37
+örökhagyó után végintézkedés,43.37
+szomszéd,42.78
+nyugdíj,42.70
+folyószámla,42.62
+megnevezésű,41.92
+pártfogó,41.86
+emlékezik,41.75
+bíróság a végrendelet,41.74
+jognyilatkozat megtétel átmeneti,41.74
+kategorikus,41.74
+kezű ír,41.74
+képesség rendelkezik,41.74
+magánvégrendelet tanú,41.74
+érvényes végrendelet,41.74
+írásbeli magánvégrendelet tanú,41.74
+örököl vagy teher,41.74
+örökölhet,41.74
+orvosi dokumentáció,41.70
+hiteles,41.09
+jogi képviselet kötelező,41.03
+képviselet kötelező,41.03
+ügyvéd által képviselt,40.43
+egyenleg,40.40
+lány,39.85
+aláírt végrendelet,39.83
+aláíró tanú,39.83
+baráti kapcsolat,39.83
+családi állapot,39.83
+földhivatal megkeresés,39.83
+győri ítélőtábla pf,39.83
+juttatás érvénytelen,39.83
+kelt végrendelet érvénytelenség,39.83
+kiesett,39.83
+korlátozott haszonélvezet,39.83
+leépülés,39.83
+peres fél viszony,39.83
+szellemi leépülés,39.83
+szerkesztő,39.83
+végrendelet ír,39.83
+öröklés cím,39.83
+örökölt vagyontárgy,39.83
+kijelent,39.55
+alperes tulajdonjog,39.26
+forgalmi érték,39.07
+kezelt,39.01
+felperes indítvány,38.94
+barát,38.92
+intézet,38.92
+aláírás valódiság,37.53
+iránt indított,37.28
+felvesz,36.51
+orvosszakértői,36.22
+temetési,36.22
+rokon,36.13
+előtte ír,35.77
+eset vagyon,35.77
+hagyaték ideiglenes hatály,35.77
+halál eset vagyon,35.77
+hiány az örökhagyó,35.77
+magánvégrendelet érvénytelenség,35.77
+megnyílt,35.77
+megtámadási ok alap,35.77
+rend ez határoz,35.77
+végrendelet szöveg,35.77
+végrendelet tanú aláíró,35.77
+érvényesített megtámadási,35.77
+örökös rész,35.77
+iránt indított per,35.52
+felperes törvényes,35.46
+közeli,35.46
+eredeti aláírás,35.07
+győri törvényszék,35.07
+említés,34.81
+találkozik,34.66
+aggálytalan,34.43
+megkeres,34.23
+alap a hagyaték,34.14
+alperes a végrendelet,34.14
+aláírás a tanú,34.14
+gépírás,34.14
+hozzátartozó java,34.14
+hozzátartozó java szóló,34.14
+igazságügyi írásszakértői,34.14
+jogosult a végrendelet,34.14
+készítő,34.14
+közjegyzői díj,34.14
+közreműködő személy,34.14
+ruház,34.14
+számú hagyatékátadó,34.14
+tanú a végrendelet,34.14
+véve az általa,34.14
+általa örökölt,34.14
+általa örökölt vagyontárgy,34.14
+értelem az örökhagyó,34.14
+örökhagyó hagyaték képező,34.14
+öröklés kiesett,34.14
+öröklési rend,34.14
+örököséül,34.14
+felperes terhel,34.04
+fellebbezés előterjesztő,33.98
+megszerez,33.98
+ítélőtábla előtti,33.98
+megállapítás iránti,33.74
+másodfokú bíróság tárgyalás,33.70
+bíróság tárgyalás,33.43
+ingatlanvagyon,33.43
+látogat,33.43
+munkadíj álló perköltség,33.43
+hitelezői,33.36
+hitelezői igény,33.36
+társasházi,32.78
+ítélőtábla pf,32.12
+jogi képviselet,31.88
+olvas,31.18
+körzeti,30.96
+készpénz,30.73
+nagyszülő,30.65
+diagnózis,30.63
+álló perköltség,30.15
+hely és idő,29.95
+arányú,29.68
+ítélőtábla előtti eljárás,29.35
+kihallgat,29.19
+idős,28.75
+benyújtott fellebbezés,28.69
+aggályos,28.68
+ingatlan-nyilvántartási,28.55
+tűrés kötelez,28.55
+arányú tulajdonjog,28.45
+bekezdés szerint gondnokság,28.45
+cselekvőképtelen személy,28.45
+cselekvőképtelen személy jognyilatkozat,28.45
+előtte ír alá,28.45
+felperes a hagyaték,28.45
+hagyaték a törvényes,28.45
+hagyaték törvényes,28.45
+hatály átad,28.45
+hiány az öröklés,28.45
+illetőleg ez hozzátartozó,28.45
+kelt végrendelet érvénytelen,28.45
+letét helyez,28.45
+magánvégrendelet érvénytelenség megállapítás,28.45
+rendj a törvény,28.45
+személy jognyilatkozat,28.45
+személyes letét,28.45
+személyes letét helyez,28.45
+számú hagyatékátadó végzés,28.45
+szóló juttatás érvénytelen,28.45
+súlyos betegség,28.45
+tartási szerződés köt,28.45
+tárgyalás kívül határoz,28.45
+törvény az irányadó,28.45
+vagyon a haszonélvezet,28.45
+végintézkedés alap,28.45
+végrendelet felperes,28.45
+végrendelet feltüntetve,28.45
+zárt irat,28.45
+érdem tárgyalás,28.45
+értelem a végrendelet,28.45
+írásbeli magánvégrendelet érvénytelenség,28.45
+örökhagyó egészségi,28.45
+öröklés jogosult,28.45
+öröklés rendj,28.45
+örököl törvény,28.45
+ügy érdem tárgyalás,28.45
+határidő kapcsolatos,28.14
+teljesítési határidő kapcsolatos,28.14
+előtti eljárás,27.91
+ingatlan fennálló,27.86
+letét,27.86
+alkot,27.73
+különvagyon,27.65
+megnyílás,27.65
+orvosszakértői vélemény,27.57
+tulajdonjog bejegyzés,27.57
+korlátozó,27.35
+aláírás időpont,27.28
+feltüntetés,27.16
+név felperes,26.69
+orvosszakértő,26.69
+helyrajzi számú ingatlan,26.64
+képviselt felperes név,26.55
+képviselt felperes,26.18
+kóros,26.13
+per kirendelt,26.13
+képtelen,26.10
+körzeti földhivatal,26.10
+hozzátartozó,25.96
+alperes java,25.88
+fellebbezési határidő lejárta,25.79
+bekezdés alap kötelez,25.22
+tulajdoni illetőség,25.13
+per beszerzett,25.07
+bíróság megkeres,25.02
+kereset az megállapítás,25.02
+nap kel,25.01
+törvényszék dr,24.98
+nevez,24.86
+egyetemleges kötelez,24.51
+z,24.23
+szakkérdés,24.12
+szenved,24.05
+fellebbezési határidő,24.02
+valódiság,23.77
+jog bejegyzés,23.38
+nap elhuny,23.38
+győr,23.35
+alap az alábbi,23.10
+képvisel,23.09
+másodlagos kereseti,23.09
+kiadmány,22.95
+kizárás,22.75
+megyei bíróság,22.62
+alap kötelez,22.38
+fellebbezés kérhet,22.29
+tesz említés,22.29
+dokumentáció,22.24
+bizonyító,21.60
+ambuláns,21.44
+felperes név felperes,21.44
+fél viszony,21.44
+kereseti kérelem elutasítás,21.39
+alábbi tényállás állapít,21.34
+beszerez,21.31
+orvos,21.31
+felperes tulajdonjog,20.88
+bizonyul,20.85
+érdektelen,20.54
+juttat,20.52
+indítványozhat,20.49
+átadott,20.44
+terhel az bizonyítás,20.10
+ellenkérelm az elsőfokú,19.89
+határidő lejárta,19.89
+illetékfeljegyzési,19.54
+illetékfeljegyzési jog,19.54
+másodlagos kereseti kérelem,19.54
+pertárgy érték,19.54
+tulajdon képez,19.54
+tulajdon kerül,19.50
+érvénytelenség eset,19.50
+fellebbezés hatálytalan,19.48
+java történő,19.48
+lejárta előtt előterjesztett,19.48
+működik köz,19.48
+rendj,19.48
+száll,19.48
+meghoz a következő,19.23
+eljárás az ítélet,19.01
+ingatlan vonatkozás,19.01
+kötelez a pervesztes,19.01
+származás,19.01
+indított per meghoz,18.53
+felső,18.52
+pk,18.44
+közös kérelem,18.26
+per meghoz,18.14
+közbenső,18.04
+alábbi tényállás,17.91
+nagymértékben,17.78
+helyező,17.76
+osztálya,17.76
+tartott tárgyalás,17.76
+tárgyalás kívül bírálhat,17.76
+vizsgálat alap,17.76
+jogi képviselő közreműködés,17.71
+képviselő közreműködés,17.71
+mindaz,17.71
+betű,17.59
+zoltán,17.59
+tényállás állapít,17.21
+képező ingatlan,16.83
+megszerzés,16.83
+nap tartott tárgyalás,16.83
+perköltségviselés,16.83
+kitűnik,16.76
+alap ad,16.72
+eljárás irat,16.72
+felperes által előlegezett,16.72
+kereset alaptalan,16.72
+zárt,16.72
+fellebbezési érvelés,16.64
+kiesik,16.64
+tanúkénti,16.61
+alperes előadás,16.54
+emelet,16.54
+szám alatti lakos,16.51
+pénzösszeg,16.39
+zavar,16.06
+elsőfokú határozat,15.98
+engedélyezés iránti,15.98
+ismeretlen,15.98
+hiteléül,15.85
+kiadmány hiteléül,15.85
+végett,15.74
+kérelem elutasítás,15.72
+tanú hallgat,15.72
+bankszámla,15.39
+alapított fellebbezés,15.32
+alapított fellebbezés közvetlen,15.32
+anyagi jogszabály megsértés,15.32
+clxxvii,15.32
+előterjesztett közös,15.32
+fellebbezés közvetlen,15.32
+feltüntetve,15.32
+jogszabály megsértés,15.32
+jogszabály megsértés alapított,15.32
+kizárható,15.32
+közvetlen a kúria,15.32
+kúria bírál,15.32
+megsértés alapított fellebbezés,15.32
+tulajdonosváltozás,15.32
+végzés megállapít,15.32
+átvezetés,15.32
+évi clxxvii,15.32
+évtized,15.32
+díj álló,15.08
+egymás közötti,15.08
+vélemény beszerzés,15.08
+ft perköltség,15.00
+egyetemleges fizet,14.73
+feltételez,14.34
+tárgy képező ingatlan,14.34
+bíró a kiadmány,14.26
+ismerős,14.26
+illetékfeljegyzési jog folytán,14.21
+terjeszt elő fellebbezés,14.15
+közreműködés nélkül eljáró,14.07
+bármikor,13.90
+jel,13.90
+mentesül,13.68
+igazságügyi szakértői,13.50
+érvényesül,13.23
+szorul,12.83
+csatolt okirat,12.76
+elhelyezett,12.62
+lemondás,12.62
+ítélőtábla a dr,12.62
+fejenként,12.57
+viszonyított,12.57
+elő fellebbezés,12.51
+jogvita elbírálás,12.51
+sors,12.51
+aláírás követő,12.43
+fellebbezés tárgyalás kívüli,12.43
+ft eljárási,12.43
+ft eljárási illeték,12.43
+keltezésű,12.43
+kérhet tárgyalás,12.43
+tárgyalás kívüli,12.43
+engedélyezés iránti kérelem,12.29
+felperes fellebbezési ellenkérelm,12.29
+nap dr,12.29
+alátámasztás,12.02
+előterjesztett kereset,11.57
+fél rész,11.57
+nap tartott,11.57
+róla,11.57
+alperesi képviselő,11.43
+köz,11.12
+rendelkezhet,11.12
+meglét,11.05
+alap megállapított,10.80
+elmondott,10.71
+valamelyik,10.71
+családtag,10.66
+istván,10.66
+joghatás,10.66
+keletkezés,10.66
+keltezés,10.66
+meggyőző,10.66
+nevezetesen,10.66
+pervitel,10.66
+tulajdoni lap,10.66
+tény állítás,10.66
+beszélget,10.52
+bizonyítás elrendelés,10.52
+felperes édesapa,10.52
+meghatalmazott,10.52
+értékesít,10.52
+amennyiben a fellebbezés,10.52
+bizonyíték kör,10.52
+egyedüli,10.52
+felsorolás,10.52
+hivatal elutasít,10.52
+tekintet az ítélőtábla,10.52
+számú állásfoglalás,10.16
+x,10.16
+rajta,9.73
+végig,9.73
+akkori,9.26
+bíróság nem vizsgál,9.26
+kívüli elbírálás,9.26
+nyílt,9.26
+tárgyalás kívüli elbírálás,9.26
+alperes személyes,9.26
+illetékes,9.26
+mentes,9.26
+számú részítélet,9.26
+alap elfogad,9.02
+feljelentés tesz,9.02
+beszerzett igazságügyi,8.89
+pártfogó ügyvédi,8.89
+erzsébet,8.88
+utaló,8.59
+dr v,8.10
+rögzítés kerül,8.10
+ítélet megállapít,8.10
+fokozatos,8.03
+mérlegelve,8.03
+előlegezett szakértői díj,7.62
+felperes előadás,7.62
+igazságügyi szakértői vélemény,7.62
+számítógép,7.62
+benyújtott fellebbezés folytán,7.52
+tárgyalás megtartás,7.52
+ítélkezés alap,7.52
+felperes fellebbezési,6.94
+sor felmerült,6.94
+megsértés alapított,6.35
+mindennapi,6.35
+ítélkezés,6.35

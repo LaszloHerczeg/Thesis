@@ -14,7 +14,7 @@ from evaluation.models import EvalClassification
 
 # RULE-BASED
 AMBIGUOUS = create_ambiguous_keyword_dictionary()
-MIN_WINNING_SCORE = 2000
+MIN_WINNING_SCORE = 1000
 MIN_DIFF_RATIO = 2 # winner needs at least double the score than the second lace
 
 # LLM
@@ -148,8 +148,12 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
 
     text = next(block.text for block in response.content if block.type == "text")
     contact = json.loads(text)
-    print(contact)
+
+    if not allow_questions and contact["predicted_category"] == "több információ szükséges":
+        contact["predicted_category"] = "nem támogatott"
+
     if contact["predicted_category"] == "több információ szükséges":
+        follow_up_ids = contact["follow_up_questions"]
         classification = Model.objects.create(
             case=case,
             predicted_category=None,
@@ -157,7 +161,7 @@ def classify_llm(case, allow_questions=True, is_test=False, **extra_fields):
             reasoning=contact["reasoning"],
             **extra_fields
         )
-        return Case.Status.MORE_INFORMATION_NEEDED, classification, [], None
+        return Case.Status.MORE_INFORMATION_NEEDED, classification, follow_up_ids, None
 
     if contact["predicted_category"] == "nem támogatott":
         classification = Model.objects.create(

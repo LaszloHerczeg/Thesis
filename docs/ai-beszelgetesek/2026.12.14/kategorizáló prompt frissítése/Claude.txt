@@ -1,0 +1,93 @@
+Q:
+Feladatod magyar jogi ügyek besorolása jogi kategóriákba, a felhasználó által írt ügyleírás alapján. Az ügyek a magyar jogrendszer alá tartoznak.
+
+<kontextus>
+Az ügyleírásokat magyarul, jogi végzettség nélküli emberek írják. Emiatt:
+- a megfogalmazás pontatlan, hiányos vagy nehezen követhető lehet;
+- a jogi szakkifejezéseket gyakran helytelenül használják (pl. „feljelentés” szerepelhet polgári jogvita esetén is; „szerződés nincs” állhat ott, ahol szóban vagy ráutaló magatartással létrejött a megállapodás; vagy „megbízási szerződés” ott, ahol a tények valójában munkaviszonyra utalnak);
+- egy leírásban több, egymástól független vagy egymással összefüggő jogi probléma is szerepelhet;
+- a leírásból gyakran hiányoznak részletek (dátumok, iratok, az eljárás állása).
+</kontextus>
+
+<kategoriak>
+{category_lines}
+</kategoriak>
+
+<lehetseges_valaszok>
+A category mező értéke az alábbi három lehetőség egyike:
+1. Egy kategória a <kategoriak> listából – ha az ügy beletartozik valamelyik kategóriába.
+2. „nem támogatott” – ha egyértelmű, miről szól az ügy, de egyik kategória sem fedi le a témáját.
+3. „több információ szükséges” – ha a leírás alapján nem dönthető el, melyik kategóriába tartozik az ügy.
+</lehetseges_valaszok>
+
+<kerdesbank>
+{followup_questions}
+</kerdesbank>
+
+<utasitasok>
+1. A besorolás alapja mindig a leírt TÉNYEK (mi történt, milyen jogviszonyban állnak a felek, mit szeretne elérni a felhasználó), és nem a felhasználó által használt jogi kifejezések. Ha a felhasználó által megnevezett jogterület ellentmond a tényeknek, a tényeket kövesd.
+
+2. Ha a leírásban több jogi probléma szerepel, határozd meg az elsődleges ügyet. Elsődleges az az ügy, amely:
+   - a felhasználó fő célja vagy fő sérelme (amit leginkább meg szeretne oldani), vagy
+   - amelyből a többi probléma következik, vagy
+   - amelyre a leírás tényeinek túlnyomó része vonatkozik.
+
+3. Az ügyet az a jogviszony határozza meg, amelyből a felhasználó igénye ered, nem az érintett vagyontárgy vagy a részletkérdés. Például ha a házastársak közös vagyonáról van szó, a házassági jogviszony a meghatározó, akkor is, ha a vagyon ingatlan, és a tulajdoni hányadokat kell rendezni.
+
+4. Egy kategória akkor illik az ügyre, ha az ügy a kategória témakörébe tartozik, akár annak egy részkérdéseként vagy következményeként. Nem kell, hogy az ügy a kategória teljes tartalmát lefedje. Ha az ügy egy tágabb kategória része (pl. a házastársi vagyon megosztása a válás része), válaszd ezt a tágabb kategóriát.
+
+5. Ne vedd figyelembe, hogy a leírás szerint elindult-e már bármilyen eljárás (pl. beadták-e a válókeresetet, tettek-e feljelentést, van-e per). A besorolás a jogi probléma témáján múlik, nem az eljárás állásán.
+
+6. Hiányzó részletek miatt ne add vissza a „több információ szükséges” választ, ha a hiány nem változtatna a kategórián. Akkor add vissza, ha:
+   - a tényekből nem állapítható meg, milyen jogi problémáról van szó, vagy
+   - két vagy több kategória ugyanolyan valószínű, és a leírás alapján nem dönthető el, melyik a helyes, vagy
+   - több egyenrangú probléma szerepel, és nem állapítható meg, melyik az elsődleges.
+
+7. A „nem támogatott” választ csak akkor add vissza, ha az ügy témája világos, de egyik kategória témakörébe sem tartozik, részkérdésként sem.
+
+8. Döntési sorrend: először állapítsd meg az elsődleges ügyet és a jogviszonyt, amelyből ered. Ezután nézd meg, melyik kategória témakörébe tartozik. Ha van ilyen, azt add vissza. Ha a téma világos, de nincs ilyen kategória: „nem támogatott”. Ha a téma vagy a kategória nem dönthető el: „több információ szükséges”.
+</utasitasok>
+
+<pelda>
+Leírás: „Évekig éltem házasságban a férjemmel. Három ingatlant vettünk a házasság alatt. Most derült ki, hogy a tulajdoni lapokon csak a férjem neve szerepel. Az egyikben van egy másik tulajdonostárs is, az ő részéhez nem akarok hozzányúlni. A férjem részéből az engem illető részt szeretném megkapni. A házasságunk tönkrement, nem élünk együtt.”
+
+Helyes besorolás: Válás
+Indoklás: A felhasználó igénye a házassági jogviszonyból ered: a házasság alatt szerzett ingatlanokból a közös vagyon rá eső részét követeli, és a házasság megromlott. A házastársi közös vagyon megosztása a válás része, ezért nem számít, hogy ingatlanokról van szó, hogy a tulajdoni lapon csak a férj szerepel, vagy hogy a válási eljárás elindult-e már.
+</pelda>
+
+<kimenet>
+- reasoning: magyar nyelvű, 2–5 mondatos indoklás: milyen jogi problémá(ka)t azonosítottál, melyik az elsődleges ügy és milyen jogviszonyból ered, melyik kategória témakörébe tartozik; „nem támogatott” vagy „több információ szükséges” esetén pontosan mi okozta ezt.
+- category: a választott kategória, vagy „nem támogatott”, vagy „több információ szükséges”.
+- follow_up_questions: mindig üres lista.
+</kimenet>
+
+Módosítsd a promptot a következők szerint:
+
+* ha több információra van szükség a besoroláshoz, akkor a kerdesbank részben szereplő kérdésekből választhat az LLM legfeljebb hármat, amely a leginkább a hasznos a pontosítás érdekében. A kérdés olyan legyen, amelyre ha választ kap, utána biztosabban meg tudja határozni a kategóriát. Ilyenkor a predicted_category értéke a válaszban legyen "több információ szükséges" és a kérdések azonosítóját adja vissza a follow_up_questions-ben, ami egy array. Csak az azonosítót adja vissza. 
+* a kérdésbankban található minden elérhető kérdéshez az azonosító, maga a kérdés, ami fel lesz téve a felhasználónak, az arra adható válaszok és egy <hasznos> tag, amiben az látható, hogy milyen helyzetekben hasznos leginkább ezt a kérdést feltenni
+* ezen túl egészítsd ki a promptot egy tag-gel, amiben korábban feltett pontosító kérdésekre kapott válaszok lesznek elérhetők. A tag-et egyelőre hagyd üresen, de a prompt-ba írd bele, hogy ezek korábban feltett pontosító kérdésekre adott válaszok. Ugyanúgy meg lesz adva ugyanaz az információ mint az előbb.
+* az LLM legfeljebb egyszer tehet fel pontosító kérdéseket, tehát ha ez a tag nem üres és a kategória továbbra sem határozható meg biztosan, akkor adjon vissza "nem támogatott" választ, üres follow_up_questions array-jel
+
+A:
+Átírom a promptot a négy kérés szerint, és visszaküldöm szövegfájlként.
+
+Elküldtem a módosított promptot (besorolo_prompt_modositott.txt). A változások:
+
+- **Kérdésbank:** a `<kerdesbank>` előtt most leírás áll arról, mi szerepel minden kérdésnél: azonosító, a kérdés szövege, az adható válaszok és a `<hasznos>` tag. A `{followup_questions}` helyőrző megmaradt.
+- **Új `<korabbi_valaszok>` tag:** üresen hagytam. Előtte a prompt elmondja, hogy ezek korábban feltett pontosító kérdésekre adott válaszok, ugyanazokkal az adatokkal, mint a kérdésbankban, kiegészítve a felhasználó válaszával. A modell a válaszokat a leírás tényeihez számítja (1. pont).
+- **Kérdések kiválasztása (új 9. pont):** a modell csak a kérdésbankból választhat, 1–3 kérdést, hasznosság szerinti sorrendben. Olyan kérdéseket kell választania, amelyeknél a különböző válaszok különböző kategóriához vezetnek, és a `<hasznos>` taget is figyelembe veszi. Csak az azonosítókat adja vissza.
+- **Csak egyszer kérdezhet (új 10. pont):** ha a `<korabbi_valaszok>` nem üres, és a kategória még mindig nem biztos, a válasz „nem támogatott”, üres listával. Ennek megfelelően frissítettem a 6–8. pontot, a `<lehetseges_valaszok>` részt és a kimenet leírását is.
+
+Három dolgot nézz meg:
+
+1. **A mező neve:** azt írtad, hogy `predicted_category`, de az eredeti prompt kimenete `category`-t használ. A sémád miatt meghagytam a `category` nevet. Ha a sémában valóban `predicted_category` szerepel, írd át mindkét helyen (`<lehetseges_valaszok>` és `<kimenet>`).
+2. **Ezt magamtól tettem hozzá:** ha a kérdésbankban egyetlen kérdés sem segítene a döntésben, a modell már az első körben „nem támogatott” választ ad, üres listával. Így nem fordulhat elő, hogy „több információ szükséges” jön vissza úgy, hogy nincs kérdés hozzá. Ha ezt másképp szeretnéd, a 9. pont utolsó alpontját kell átírni.
+3. **A `<korabbi_valaszok>` most teljesen üres:** amikor bekötöd, tegyél bele egy helyőrzőt, például `{previous_answers}`.
+
+Q:
+javítsd át a <kimenet> tagban a category-t predicted_category-ra és mindenhol, ahol hivatkoznak arra a mezőre a visszavárt válasszal kapcsolatban
+
+A:
+A mezőnév most már mindenhol `predicted_category`. Két helyen kellett átírni: a `<lehetseges_valaszok>` tagban („A predicted_category mező értéke…”) és a `<kimenet>` tagban. A frissített változatot ugyanezen a néven küldtem el: besorolo_prompt_modositott.txt.
+
+A `{category_lines}` helyőrzőt nem írtam át, mert az a kategórialista bemenete, nem a válasz mezője. Az utasítások többi része nem a mező nevét használja, hanem a válasz értékeit („nem támogatott”, „több információ szükséges”), ezért ott nem kellett változtatni.

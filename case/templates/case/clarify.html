@@ -9,7 +9,11 @@
 {% block content %}
 
   <h1>Ügy pontosítása</h1>
-  <p>A leírásában néhány kifejezés több jogi területre is utalhat. Kérjük, válassza ki, mire gondolt.</p>
+  {% if is_rule %}
+    <p>A leírásában néhány kifejezés több jogi területre is utalhat. Kérjük, válassza ki, mire gondolt.</p>
+  {% else %}
+    <p>Az ügy pontos besorolásához kérjük, válaszoljon az alábbi kérdésekre.</p>
+  {% endif %}
 
   <form method="post">
         {% csrf_token %}

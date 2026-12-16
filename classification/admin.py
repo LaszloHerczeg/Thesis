@@ -1,7 +1,17 @@
 from django.contrib import admin
 
-from classification.models import Classification, Rule
+from classification.models import Classification, Rule, CaseForFollowUp, FollowUp
 
+
+@admin.register(CaseForFollowUp)
+class CaseForFollowUpAdmin(admin.ModelAdmin):
+    list_display = ("pk", "description", "created_at")
+    ordering = ("pk",)
+
+@admin.register(FollowUp)
+class FollowUpAdmin(admin.ModelAdmin):
+    list_display = ("pk", "question", "options", "useful_when", "category__name", "created_at", "updated_at")
+    ordering = ("-updated_at", "-created_at", "pk")
 
 @admin.register(Rule)
 class RuleAdmin(admin.ModelAdmin):

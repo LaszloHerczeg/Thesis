@@ -5,10 +5,10 @@ from django.shortcuts import render, redirect, get_object_or_404
 from django.views import generic
 from django.views.decorators.http import require_POST
 
-from case.forms import CaseSearchForm, CaseForm, ClarifyForm
+from case.forms import CaseSearchForm, CaseForm, ClarifyForm, NONE
 from case.models import Case
 from classification.services import AMBIGUOUS, process_case
-from classification.models import ClassificationMode, Classification
+from classification.models import ClassificationMode, Classification, FollowUp
 from matching.models import Recommendation
 from matching.services import matching
 
@@ -61,13 +61,25 @@ def redirect_after_processing(request, case, status, classification, unresolved)
         return redirect("case:classification_fallback", case_pk=case.pk)
 
     if status == Case.Status.MORE_INFORMATION_NEEDED:
-        request.session["clarify_rule"] = {
-            "case_pk": str(case.pk),
-            "keywords": {kw: AMBIGUOUS[kw] for kw in unresolved},
-        }
+        if case.mode == ClassificationMode.RULE:
+            questions = [
+                {"key": kw,
+                 "label": f"Mire gondolt a „{kw}” kifejezésnél?",
+                 "choices": [[p, p.capitalize()] for p in AMBIGUOUS[kw]] + [[NONE, "Egyik sem"]]}
+                for kw in unresolved
+            ]
+        else:
+            followups = FollowUp.objects.in_bulk(unresolved)
+            questions = [
+                {"key": fid,
+                 "label": followups[fid].question,
+                 "choices": [[o, o.capitalize()] for o in followups[fid].options]}
+                for fid in unresolved if fid in followups
+            ]
+        request.session["clarify"] = {"case_pk": str(case.pk), "questions": questions}
         return redirect("case:clarify", case_pk=case.pk)
 
-    return redirect("case:classification_result", case_pk=case.pk, classification_pk=classification.pk,)
+    return redirect("case:classification_result", case_pk=case.pk, classification_pk=classification.pk)
 
 class CaseListView(LoginRequiredMixin, generic.ListView):
     # TODO: implement time filter
@@ -169,21 +181,29 @@ def classification_result(request, case_pk, classification_pk, ):
                    'recommendation_list': recommendation_list,
                    "chart_data": chart_data})
 
-@login_required()
+@login_required
 def clarify(request, case_pk):
-    data = request.session.get("clarify_rule")
+    data = request.session.get("clarify")
     if not data or data["case_pk"] != str(case_pk):
         return redirect("index")
 
-    case = get_object_or_404(Case, id=case_pk, user=request.user)
-    form = ClarifyForm(request.POST or None, keywords=data["keywords"])
+    case = get_object_or_404(Case, pk=case_pk, user=request.user)
+    is_rule = case.mode == ClassificationMode.RULE
+    form = ClarifyForm(request.POST or None, questions=data["questions"])
 
     if request.method == "POST" and form.is_valid():
-        chosen = form.chosen_phrases()
-        answered_none = len(chosen) < len(form.cleaned_data)
-        del request.session["clarify_rule"]
+        answers = form.answers()
+        del request.session["clarify"]
 
-        status, classification, _ = process_case(case, extra_phrases=chosen, allow_questions=False)
+        if is_rule:
+            chosen = [v for v in answers.values() if v != NONE]
+            answered_none = len(chosen) < len(answers)
+            extra = {"extra_phrases": chosen}
+        else:
+            answered_none = any(v == "Nem tudom" for v in answers.values())
+            extra = {"follow_up_answers": answers}
+
+        status, classification, _ = process_case(case, allow_questions=False, **extra)
 
         if status == Case.Status.NOT_SUPPORTED and answered_none:
             case.failure_reason = Case.FailureReason.DONT_KNOW
@@ -191,7 +211,7 @@ def clarify(request, case_pk):
 
         return redirect_after_processing(request, case, status, classification, [])
 
-    return render(request, "case/clarify.html", {"form": form})
+    return render(request, "case/clarify.html", {"form": form, "is_rule": is_rule})
 
 @login_required()
 def classification_fallback(request, case_pk):

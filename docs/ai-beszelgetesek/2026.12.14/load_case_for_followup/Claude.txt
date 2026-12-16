@@ -1,0 +1,167 @@
+Q:
+Van egy django projectem, aminek a root mappájából a következő elérési úton vannak különböző jogi ügyleírások .txt formátumban:
+/classification/data/txt/<jog_nev>, ahol classification egy app és a <jog_nev> egy, az adott jogi ügytípusra utaló mappanév. Egy mappában csak egy adott jogi ügytípushoz kapcsolódó jogi ügyek leírásai vannak.
+Készíts egy management commandot, amely a /classification/management/commands útvonalon lesz és:
+
+* a neve load_case_for_followup.py
+* a command két argumentumot vár: 
+   * a mappanevet: a command az adott mappából az összes txt fájlt beolvassa és elmenti külön-külön object-ként az adatbázis megfelelő modelljébe
+   * a jogi kategória megnevezését az adatbázisban: az adott mappában szereplő ügyleírásokhoz ez a kategória lesz elmentve az adatbázisban. Argumentumként a Category objektum name adattagját kell megadni.
+* 1 .txt fájl egy CaseForFollowUp objektum lesz az adatbázisban, melynek 3 adattagja van:
+   * description (TextField): a .txt fájl tartalma
+   * category (ForeignKey): az agrumentumként megadott kategória name adattagja alapján állítódjon be a Category objektum.
+   * created_at: ezt az adatbázis automatikusan beállítja
+* a szkript először ellenőrizze le, hogy a megadott mappanév és kategórianév létezik-e. ha nem, akkor listázza ki az elérhető opciókat, azaz a txt fájlon belül közvetlenül elérhető összes mappa nevét és a Category modellben szereplő összes objektum nevét
+* a szkript, miután megggyőződött, hogy a megadott mappanév és kategórianév létezik, törölje az adatbázisból az összes olyan CaseForFollowUp objektumot, amelynek a category adattagjának name adattagja megegyezik az aktuálisan megadottal, ezzel biztosítva, hogy hogy nem lesznek duplikáltak.
+* a Category modell a /case/models.py útvonalon érhető el, ahol a case egy app
+* a CaseForFollowUp modell a /classification/models.py fájlban érhető el, ahol a classification egy app
+* a classification/data/ elérési útvonalat a settings.py-ból importálja, amiben a következő sor érhető el: DATA_DIR = BASE_DIR / "classification" / "data"
+* a commandline-on hívja fel a felhasználó figyelmét, hogy az adatbázisban az összes olyan korábbi betöltött CaseForFollowUp objektum törlésre kerül, amely  a megadott kategóriához tartozik. az elfogadáshoz a felhasználónak meg kell adnia egy pozitív választ ("y") vagy negatív válasszal ("n") visszaléphet
+* sikeres futtatás után írja ki, hogy hány db CaseForFollowUp objektum került mentésre
+
+A:
+Elkészítem a management commandot a megadott specifikáció szerint.
+
+Elkészült a `load_case_for_followup.py` command. Másold a `classification/management/commands/` mappába. Ha még nincsenek meg, hozz létre egy üres `__init__.py` fájlt a `management/` és a `commands/` mappában is, különben a Django nem találja meg a parancsot.
+
+**Futtatás:**
+```bash
+python manage.py load_case_for_followup munkajog "Munkajog"
+```
+
+A parancs a specifikációt követi: a `settings.DATA_DIR / "txt"` alól olvas, a hibás mappa- vagy kategórianévnél kilistázza a választható mappákat és kategóriákat, `y`/`n` megerősítést kér, majd kiírja, hány objektumot mentett.
+
+Néhány dolgot a specifikáción felül tettem bele, hogy ne veszhessen el adat:
+
+- **Előbb olvas, aztán töröl:** a fájlokat a törlés előtt olvassa be. Ha valamelyik nem olvasható, a parancs leáll, és a régi adatok megmaradnak.
+- **Egy tranzakcióban fut:** a törlés és a mentés együtt történik, vagy egyik sem.
+- **Üres mappánál leáll:** ha a mappában nincs `.txt` fájl, nem fut tovább, így nem törli feleslegesen a kategória meglévő ügyeit.
+- **Kihagyja az üres fájlokat:** a csak szóközt tartalmazó fájlokat figyelmeztetéssel átugorja. Ha ezeket is menteni szeretnéd, töröld a `continue` sort.
+- **Kiírja, mennyit fog törölni:** a megerősítő kérdésben a törlendő objektumok darabszáma is szerepel.
+- **Kezeli a nem egyértelmű kategóriát:** ha a `Category.name` mező nem egyedi, és több kategóriának is ugyanaz a neve, hibát jelez, és nem találgat.
+- **Elfogadja a BOM-ot:** a fájlokat UTF-8-ként olvassa, a BOM-mal mentett fájlokat is.
+
+A szintaxisát ellenőriztem, de a projekted nélkül nem tudtam Django alatt lefuttatni.
+
+Q:
+Készítsd egy olyan management commandot, amely:
+
+* ugyanott van helyileg, mint az előző
+* a fájl neve generate_followup_questions.py
+* paraméterként az adatbázisban szereplő egyik kategória nevét várja
+* ha nem megfelelő a megadott név, akkor felsorolja az elérhető neveket
+* egy AI call-t hajt végre az Anthropic API-on keresztül, ahol:
+   * a prompt-ot és a schema-t a következőképpen kapja meg: system_prompt, schema = build_prompt_and_schema_followup(). a build_prompt_and_schema_followup függvény a /classification/prompt.py-ban érhető el, ahol a classification egy app
+   * a model "claude-haiku-5-5"
+   * nincs maximum token
+
+
+```
+messages=[
+    {"role": "user",
+     "content": f"{case_lines}\nKészítsd el ehhez az ügytípushoz a pontosító kérdéseket."},
+]
+```
+
+, ahol a case_lines a következőképpen kapható meg: 
+
+```
+cases = CaseForFollowUp.objects.filter(category=category)
+
+case_lines = "\n".join(f"<ugyleiras>\n{case.description}\n</ugyleiras>\n" for case in cases)
+```
+
+, ahol a CaseForFollowUp egy modell a classification/models.py fájlból, ahol classification egy app és a category az argumentumként megadott kategórianév alapján kapott kategória objektum. A Category modell a case/models.py fájlban érhető el, ahol a case egy app.
+A kapott válasz sémája a következő:
+
+```
+    schema = {
+  "type": "object",
+  "properties": {
+    "questions_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": { "type": "string" },
+          "options": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "useful_when": { "type": "string" }
+        },
+        "required": ["question", "options", "useful_when"],
+        "additionalProperties": False
+      }
+    }
+  },
+  "required": ["questions_list"],
+  "additionalProperties": False
+}
+```
+
+A kapott válaszon iteráljon végig a szkript és az összes questions_list-ben kapott objektumot mentse le a classification/models-ben található FollowUp modellbe. A modellben található attribútumok a következők:
+
+* question (TextField): a jsonban kapott question field
+* options (JSONField, default=list): a jsonban kapott options listában lévő elemek
+* category (ForeignKey): a paraméterként kapott kategórianév alapján meghatározott kategória objektum
+* created_at: a db állítja be automatikusan
+* updated_at: a db állítja be automatikusan
+
+A szkript a sikeres futtatás után írja ki, hogy hány pontosító kérdés került elmentésre és hogy mely kategóriához (a kategória nevének kiírásával)
+A commandhoz állíts be egy kapcsolót, amellyel az összes, a paraméterként megadott kategóriához kapcsolódó FollowUp objektum törlésre kerül, ha az API hívás sikeres volt és kaptunk is vissza sikeresen kérdéseket. Ilyenkor a felhasználó figyelmeztetve legyen, hogy hány FollowUp objektum kerül majd törlésre, de még az API hívása előtt. 'y' válasz esetén a szkript továbbfut, 'n' válasz esetén a szkript megáll
+
+A:
+Elkészült a `generate_followup_questions.py` command, az előzővel egy helyre, a `classification/management/commands/` mappába kell tenni.
+
+**Futtatás:**
+```bash
+python manage.py generate_followup_questions "Munkajog"
+python manage.py generate_followup_questions "Munkajog" --delete-existing
+```
+
+Hibás kategórianévnél kilistázza az elérhető kategóriákat. A `--delete-existing` kapcsolóval még az API hívás előtt kiírja, hány FollowUp objektum fog törlődni, és `y`/`n` választ kér. A törlésre csak akkor kerül sor, ha az API hívás sikeres volt, és jött vissza menthető kérdés. A végén kiírja, hány kérdés mentődött és melyik kategóriához.
+
+Néhány dolog, ami eltér a leírásodtól vagy kiegészíti azt:
+
+- **Maximális token:** a `max_tokens` paramétert az Anthropic API-ban kötelező megadni, így kihagyni nem lehet. A modell legnagyobb kimeneti értékét adtam meg, ami a Claude Haiku 5.5-nél 128K token, így a gyakorlatban nincs korlát. Ekkora értéknél a Python SDK nem engedi a sima hívást, mert túl hosszú lehet, ezért a parancs streamelve kéri le a választ (`messages.stream`), majd a kész üzenetet dolgozza fel.
+- **Strukturált kimenet:** a sémát az `output_config={"format": {"type": "json_schema", "schema": ...}}` paraméterrel adja át. Ez a jelenlegi, béta fejléc nélküli forma. Régebbi `anthropic` csomag ezt a paramétert még nem ismeri, ezért ha `TypeError` hibát kapsz, frissítsd: `pip install -U anthropic`.
+- **API kulcs:** a `settings.ANTHROPIC_API_KEY` értékét használja, ha az nincs megadva, akkor az `ANTHROPIC_API_KEY` környezeti változót.
+- **`useful_when`:** a válaszban megjön, de nem menti, mert a FollowUp modellnek nincs ilyen mezője. Ha kell, vegyél fel egy mezőt a modellbe, és egy sorral hozzáadom.
+- **Hibakezelés:** az adatbázis nem változik, ha bármelyik alábbi eset előfordul:
+  - API hiba,
+  - a modell megtagadja a választ,
+  - a válasz túllépi a tokenkorlátot,
+  - a válasz nem érvényes JSON,
+  - a kérdéslista üres.
+
+  Ha a kategóriához nincs ügyleírás, a parancs már az API hívás előtt leáll. A törlés és a mentés egy tranzakcióban fut.
+- **Nincs mit törölni:** ha a `--delete-existing` kapcsolót megadod, de a kategóriához még nincs FollowUp objektum, nem kérdez rá, csak jelzi, hogy nincs mit törölni.
+
+A szintaxisát ellenőriztem, de a projekted és az `anthropic` csomag nélkül nem tudtam ténylegesen lefuttatni.
+
+Q:
+```
+useful_when = models.TextField(blank=True, null=True)
+```
+
+felvettem ezt az attribútumot. ide mentse el a kapott useful_when értékeket
+
+A:
+A command mostantól a `useful_when` mezőbe is elmenti a válaszban kapott értéket. Ezt a sort tettem a `_build_followups` metódusba:
+
+```python
+useful_when = item.get("useful_when")
+useful_when = useful_when.strip() if isinstance(useful_when, str) and useful_when.strip() else None
+...
+FollowUp(
+    question=question.strip(),
+    options=[str(option) for option in options],
+    useful_when=useful_when,
+    category=category,
+)
+```
+
+A szöveg elejéről és végéről levágja a szóközöket. Ha az érték hiányzik vagy üres, `None` kerül a mezőbe, ezt a `null=True` beállításod megengedi.
+
+A szintaxist itt is ellenőriztem, de a projekted nélkül nem tudtam ténylegesen lefuttatni. Ha még nem tetted meg, a modellváltozás után futtasd le a `makemigrations` és a `migrate` parancsot, mielőtt használod a commandot.

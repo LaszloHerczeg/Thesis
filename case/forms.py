@@ -77,15 +77,15 @@ class CaseForm(forms.ModelForm):
 
 
 class ClarifyForm(forms.Form):
-    def __init__(self, *args, keywords, **kwargs):
+    def __init__(self, *args, questions, **kwargs):
         super().__init__(*args, **kwargs)
-        for i, (keyword, phrases) in enumerate(keywords.items()):
-            choices = [(p, p.capitalize()) for p in phrases] + [(NONE, "Egyik sem")]
+        self.questions = questions
+        for i, q in enumerate(questions):
             self.fields[f"q{i}"] = forms.ChoiceField(
-                label=f"Mire gondolt a „{keyword}” kifejezésnél?",
-                choices=choices,
+                label=q["label"],
+                choices=q["choices"],
                 widget=forms.RadioSelect,
             )
 
-    def chosen_phrases(self):
-        return [v for v in self.cleaned_data.values() if v != NONE]
+    def answers(self):
+        return {q["key"]: self.cleaned_data[f"q{i}"] for i, q in enumerate(self.questions)}

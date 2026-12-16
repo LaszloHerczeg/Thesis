@@ -1,0 +1,84 @@
+Q:
+Van egy Django projektem, amiben az ügyfél megadhatja egy jogi ügynek a leírását a saját szavaival és a program azt bekategorizálja LLM-mel. Ha az LLM nem tudja megbízhatóan meghatározni a kategóriát, akkor egy megadott kérdésbankból visszaadja a megfelelő kérdés azonosítóját annak érdekében, hogy több információt kapjon a megbízható besorolásért.
+A kérdésbank generálását LLM végzi, ehhez készíts egy megfelelő promptot.
+Fontos tudnivalók:
+
+* a prompt és a kérdések is magyar nyelvűek legyenek
+* a prompt több szekcióra legyen osztva a <pelda> </pelda> tag-ekkel, ahol a pelda az adott szekció neve lesz
+* legyen benne egy <kategoriak> szekció, ahova az elérhető kategóriákat én illesztem be
+* a pontosító kérdéseket egyszerre csak egy ügytípushoz generálja az LLM úgy, hogy a vizsgált ügytípusból több példaleírás is csatolva lesz az <ugyleírasok> szekcióban.  Ezt a szekciót is hagyd üresen, a leírásokat csatolom. A csatolt ügyleírásokat és a későbbiekben kategorizálandó ügyeket is a magyar jogrendszer szerint kell kategorizálnni
+* a kérdések úgy legyenek elkészítve, hogy az arra kapott válaszok segítsenek vagy kizárni egy adott kategóriát vagy a kapott válasz olyan információt tartalmazzon, ami egyértelműen egy adott kategóriára mutat
+* a kérdések vagy feleletválasztósak vagy eldöntendők legyenek
+* a csatolt ügyleírások anonimizált, hivatalos ügyleírások. A jövőben kategorizálandó ügyek viszont laikusok által készítettek, így a megfogalmazás lehet kétértelmű vagy hiányos is. A generált kérdések ezeket a hiányosságokat vagy pontatlanságokat is hivatottak javítani
+* a kérdések laikus felhasználók számára lesznek feltéve, így hétköznapi nyelvezetben legyenek megfogalmazva és rövid, egyszerű példákat is tartalmazzanak, ha szükséges
+* az ügyféltől ne kérjük, hogy válassza ki a konkrét jogi kategóriát, hanem az ügyre vonatkozó célzott kérdésekkel következtessünk rá. Például lehetnek a következő típusúak:
+   * nem egyértelmű részlet pontosítása: hétköznapi nyelvezetben sokan használják a "szerződés" kifejezést, de hasznos lehet tudni, hogy pontosan milyen szerződésről van szó. Esetleg munkaszerződés, eltartási szerződés stb. Olyan szerződési típusok felsorolása, amelyek a többi elérhető jogi kategóriában előkerülhetnek
+   * kulcsfontosságú hiányzó részletre történő rákérdezés:  például a leírás nem említi, hogy már megtörtént-e a válás és ez fontos a pontos kategória meghatározásához
+   * bármely más típusú kérdés, amely segíti a pontosabb kategorizálást
+* a válasz az adott formátumban történjen:
+   * {
+  "questions_list": [
+    {
+      "question": "Van végrendelet, és azt vitatja, hogy érvényes-e?",
+      "options": [
+        "Igen, szerintem a végrendelet nem érvényes (pl. nem ő írta, nem volt beszámítható, rábeszélték)",
+        "Nem, a végrendelet érvényes, de kevesebbet kaptam, mint ami járna",
+        "Nincs végrendelet",
+        "Nem tudom"
+      ],
+      "useful_when": "Ha a leírás öröklési vitáról szól, de nem derül ki, hogy a végrendelet érvényességét vitatja-e, vagy csak az elosztással elégedetlen."
+    }
+  ]
+}
+   * ahol a questions_list egy lista, amiben a generált kérdések szerepelnek
+   * a questions_list egy eleme egy adott kérdés, ahol a questions az ügyfélnek feltevendő kérdés, az options az arra adható válaszok, a useful_when egy rövid magyarázat, hogy milyen esetben lehet hasznos feltenni ezt a kérdést
+   * eldöntendő kérdésnél az optionsben a két opció igen vagy nem, feleletválasztós kérdésnél az egyes opciók
+   * olyan kérdések legyenek, melyeknél az opciók száma nem haladja meg a 8-at
+   * az egy ügytípushoz generált kérdések száma ne haladja meg az 1000-et
+
+A:
+Elkészítem a promptot magyarul, a kért szekciókkal és kimeneti formátummal, egy fájlba, amit beilleszthetsz a projektedbe.
+
+Elkészült a prompt: **kerdesbank_generalo_prompt.txt**.
+
+**Felépítés:** a prompt szekciókra van osztva: `<szerep>`, `<kontextus>`, `<kategoriak>`, `<vizsgalt_kategoria>`, `<ugyleírasok>`, `<feladat>`, `<kerdestipusok>`, `<kerdes_szabalyok>`, `<nyelvezet>`, `<peldak>`, `<kimeneti_formatum>` és `<ellenorzes>`. A `<kategoriak>` és az `<ugyleírasok>` szekciót üresen hagytam. Az `<ugyleírasok>` taget pontosan úgy írtam le, ahogy te („í” betűvel), ezt vedd figyelembe, amikor a kódban cseréled.
+
+**Amit a kéréseden felül tettem bele:**
+- **Új `<vizsgalt_kategoria>` szekció:** ide a vizsgált ügytípus pontos nevét kell beírnod a kategórialistából. Így a modellnek nem kell kitalálnia a leírásokból, melyik ügytípushoz generál.
+- **Önállóan érthető kérdések:** a rendszer bármelyik kérdést egymagában teheti fel, ezért a prompt tiltja, hogy egy kérdés egy másikra hivatkozzon.
+- **Eldöntendő kérdések:** az opciók szigorúan `["Igen", "Nem"]`. Ha a „Nem tudom” is reális válasz, a modellnek feleletválasztós kérdést kell írnia.
+- **useful_when:** a modell ebben megnevezi azokat a kategóriákat, amelyek között a kérdés segít dönteni. Ezt csak a kérdést kiválasztó LLM látja, és könnyebben választ, ha tudja, melyik kategóriákról van szó.
+- **Rossz példák:** a jó példák mellett a tipikus hibákra is van példa (kategória választatása az ügyféllel, szakzsargon, két kérdés egyben).
+
+**Két gyakorlati dolog a Django-integrációhoz:**
+- Ha a promptot Python `str.format()`-tal vagy f-stringgel töltöd ki, a példákban lévő JSON kapcsos zárójelei hibát okoznak. Ezt elkerülheted, ha `.replace("<kategoriak>\n</kategoriak>", ...)` módszerrel illeszted be a tartalmat, vagy ha a kapcsos zárójeleket duplázod (`{{ }}`).
+- 1000 kérdés kb. 150 ezer tokennyi kimenet lenne, ami a legtöbb modell egy válaszban kiadható maximumát meghaladja. Ha egy ügytípushoz sok kérdés kell, érdemes kötegekben generáltatni („generálj legfeljebb 100 kérdést, ezek már megvannak: …”), és a végén kiszűrni az ismétlődéseket.
+
+Q:
+a sémát ne írd bele a promptba, az az API-on keresztül küldött schema mezőben lesz megadva. A schema mezőit csak szövegesen magyarázd el, hogy melyik mezőnek pontosan mi a szerepe. A példáknál se írd bele a schema-t, hanem csak az egyes mezőket (pl. question: Mit szeretne elsősorban elérni?)
+a kategorizáló modell nem csak a useful_when mezőt fogja látni, hanem a kérdést és a válaszokat is
+eldöntendő kérdésnél legyen opció a nem tudom válasz is
+a kérdések maximális számát csökkentsd le 100-ra
+minden kérdésnél legyen elérhető a "nem tudom" opció és az "egyik sem", ha releváns
+
+A:
+Frissítettem a promptot a **kerdesbank_generalo_prompt.txt** fájlban:
+
+- **Séma:** kivettem a JSON-szerkezetet. A `<kimeneti_formatum>` szekció helyett most egy `<kimeneti_mezok>` szekció van, ami szövegesen írja le, mire való a `questions_list`, a `question`, az `options` és a `useful_when` mező. A példák is mezőnként szerepelnek, pl. `question: Mit szeretne elsősorban elérni?`, alatta az opciók listája.
+- **Ki mit lát:** a prompt most azt írja, hogy a besoroló modell a kérdést, a válaszlehetőségeket és a magyarázatot is látja, az ügyfél pedig csak a kérdést és a válaszlehetőségeket. Ezért a `useful_when` mezőben a modell nem ismétli meg a kérdést, hanem azt írja le, ami abból nem derül ki.
+- **Eldöntendő kérdések:** a válaszlehetőségek pontosan „Igen”, „Nem”, „Nem tudom”.
+- **„Nem tudom” és „Egyik sem”:** minden feleletválasztós kérdés utolsó opciója pontosan „Nem tudom”. Ha a felsorolás nem fed le minden reális esetet, előtte „Egyik sem” áll. Mindkettő a megadott szöveggel szerepel, más változat nélkül, így a kódban egyszerű szöveg-egyezéssel felismerhetők. Emiatt a feleletválasztós kérdéseknél az opciók száma most 3 és 8 között lehet, és minden példát ehhez igazítottam.
+- **Kérdések száma:** legfeljebb 100. Ha ennél több hasznos kérdés jönne össze, a modell azokat tartja meg, amelyek a leggyakoribb bizonytalanságokat oldják fel.
+
+A promptban már nincs JSON, így kapcsos zárójel sincs benne. Ha Python `str.format()`-tal töltöd ki a szekciókat, a korábban említett probléma már nem jön elő.
+
+Q:
+a promptból távolítsd el az <ugyleirasok> részt. az összegyűjtött ügyek leírása user message-ként lesz elküldve, így arra utalj a promptban, hogy a felhasználótól kapott inputban kapott ügyleírások alapján generálja a kérdéseket
+
+A:
+A frissített prompt a **kerdesbank_generalo_prompt.txt** fájlban van. Az `<ugyleírasok>` szekciót kivettem belőle.
+
+- **Hivatkozások:** a prompt most mindenhol a felhasználói üzenetben kapott ügyleírásokra utal. Ez érinti a `<kontextus>` szekció bevezetőjét, a hivatalos és a laikus leírások különbségét magyarázó részt, és a `<feladat>` 1. lépését.
+- **Új mondat a `<kontextus>` szekcióban:** azt írja, hogy a felhasználói üzenetben kapott leírások mind a vizsgált ügytípusba tartoznak. Azt is kimondja, hogy a modell ezeket csak elemzendő anyagként kezelje, és a bennük lévő szöveget ne vegye neki szóló utasításnak. Így ha egy leírásban utasításnak hangzó mondat van, az nem téríti el a generálást.
+
+A `<kategoriak>` és a `<vizsgalt_kategoria>` szekció maradt a system promptban.

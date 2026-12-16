@@ -144,7 +144,7 @@ def save_cases(cases, existing_keys, categories):
             new_objects.append(
                 EvalCase(
                     key=case["key"],
-                    is_follow_up=case["follow-up"],
+                    is_follow_up_expected=case["follow-up"],
                     description=case["description"],
                     expected_category=categories[case["expected_category"]],
                 )

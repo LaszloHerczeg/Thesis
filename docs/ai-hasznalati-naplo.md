@@ -180,38 +180,35 @@ A jövőben vagy átdolgozom a megközelítést vagy más megoldást választok 
 
 ### 2026.12.02 — [Magyar nyelvű prompt generálása LLM-alapú besoroláshoz]
 
-- **Eszköz:** Haiku 5.5. High
+- **Eszköz:** Opus 5.5. High
 - **Kategória:** `szövegezés`
 - **Fájl:** 2026.12.02 / Prompt generálása
 - **Mit kezdtem vele:** Pontosabb prompt generálása az LLM-alapú besoroláshoz. A visszakérdezés funkció nincs implementálva, ezért a follow_up_questions rész csak placeholder-ként van ott. A jövőben a prompt bővítésre és inkrementálisan javításra kerül a tapasztalatok és az eredmények alapján.
 - **Átvett tartalom:** Teljes
 
-### ÉÉÉÉ.HH.NN — [rövid cím]
+### 2026.12.14 — [Management command - Összegyűjtött ügyleírások betöltése adatbázisba]
 
-- **Eszköz:**
-- **Kategória:** `megértés` / `ötletelés` / `kód` / `szövegezés` /
-  `fordítás` / `irodalomkutatás`
-- **Fájl:**
-- **Mit kezdtem vele:**
-- **Átvett tartalom:**
+- **Eszköz:** Opus 5.5. High
+- **Kategória:** `kód`
+- **Fájl:** 2026.12.14 / load_case_for_followup
+- **Mit kezdtem vele:** Egy kérdésbankot fogok generálni az ügyleírások alapján LLM-mel. Ehhez management command segítségével betöltöm az ügyleírásokat az adatbázisba, majd egy másik management command segítségével generálok kérdésbankot.
+- **Átvett tartalom:** Teljes kód
 
-### ÉÉÉÉ.HH.NN — [rövid cím]
+### 2026.12.14 — [Prompt - Pontosító kérdések generálása]
 
-- **Eszköz:**
-- **Kategória:** `megértés` / `ötletelés` / `kód` / `szövegezés` /
-  `fordítás` / `irodalomkutatás`
-- **Fájl:**
-- **Mit kezdtem vele:**
-- **Átvett tartalom:**
+- **Eszköz:** Opus 5.5. High
+- **Kategória:** `szövegezés`
+- **Fájl:** 2026.12.14 / follow-up prompt
+- **Mit kezdtem vele:** A kérdésbank generálásához szükséges prompt első verziójának generálása
+- **Átvett tartalom:** Teljes
 
-### ÉÉÉÉ.HH.NN — [rövid cím]
+### 2026.12.14 — [Besoroló prompt frissítése]
 
-- **Eszköz:**
-- **Kategória:** `megértés` / `ötletelés` / `kód` / `szövegezés` /
-  `fordítás` / `irodalomkutatás`
-- **Fájl:**
-- **Mit kezdtem vele:**
-- **Átvett tartalom:**
+- **Eszköz:** Opus 5.5. High
+- **Kategória:** `szövegezés`
+- **Fájl:** 2026.12.14 / kategorizáló prompt frissítése
+- **Mit kezdtem vele:** A kategorizáló prompt frissítése, hogy visszakérdezésre is legyen lehetőség
+- **Átvett tartalom:** Teljes
 
 ### ÉÉÉÉ.HH.NN — [rövid cím]
 
